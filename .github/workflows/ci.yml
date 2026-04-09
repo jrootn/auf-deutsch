@@ -24,3 +24,33 @@ jobs:
         run: pytest
       - name: Build
         run: python -m build
+      - name: Smoke test built wheel
+        run: |
+          python -m venv /tmp/auf-smoke-venv
+          /tmp/auf-smoke-venv/bin/pip install dist/*.whl
+          AUF_DATA_DIR=/tmp/auf-smoke-data AUF_SKIP_STARTUP_AUDIO=1 /tmp/auf-smoke-venv/bin/python - <<'PY'
+          import asyncio
+          from starlette.requests import Request
+          import auf_deutsch.app as app_module
+
+          async def main():
+              await app_module.startup()
+              request = Request({
+                  "type": "http",
+                  "http_version": "1.1",
+                  "method": "GET",
+                  "scheme": "http",
+                  "path": "/",
+                  "raw_path": b"/",
+                  "query_string": b"",
+                  "headers": [],
+                  "client": ("127.0.0.1", 12345),
+                  "server": ("127.0.0.1", 8000),
+              })
+              response = await app_module.home(request)
+              body = response.body.decode("utf-8")
+              assert response.status_code == 200
+              assert "Auf Deutsch" in body
+
+          asyncio.run(main())
+          PY

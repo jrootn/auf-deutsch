@@ -12,6 +12,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="auf-deutsch",
         description="Run the Auf Deutsch local learning app.",
+        epilog="Troubleshooting: try --skip-audio or set AUF_DATA_DIR=/writable/path on restricted systems.",
     )
     parser.add_argument("--host", default="127.0.0.1", help="Host interface to bind to.")
     parser.add_argument("--port", type=int, default=8000, help="Port to listen on.")

@@ -34,12 +34,13 @@ setup(
         ],
     },
     install_requires=[
-        "fastapi>=0.111",
-        "uvicorn>=0.30",
-        "jinja2>=3.1",
-        "gtts>=2.5",
-        "itsdangerous>=2.2",
-        "python-multipart>=0.0.9",
+        "fastapi>=0.111,<1.0",
+        "starlette>=0.37,<1.0",
+        "uvicorn>=0.30,<1.0",
+        "jinja2>=3.1,<4.0",
+        "gtts>=2.5,<3.0",
+        "itsdangerous>=2.2,<3.0",
+        "python-multipart>=0.0.9,<1.0",
     ],
     extras_require={
         "dev": [

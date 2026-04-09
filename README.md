@@ -80,6 +80,16 @@ Useful overrides:
 
 The app works best online if you want generated pronunciation audio, because `gTTS` uses Google text-to-speech. The rest of the learning flow still works with `--skip-audio`.
 
+## Troubleshooting
+
+If first run fails or the app starts in a restricted environment:
+
+- try `auf-deutsch --skip-audio`
+- set `AUF_DATA_DIR=/some/writable/path`
+- set `AUF_DB_PATH=/some/writable/path/progress.db` if you want the database somewhere specific
+
+The package includes a compatibility wrapper for current FastAPI/Starlette template rendering, so fresh installs should not depend on older `TemplateResponse` behavior.
+
 ## Project Layout
 
 ```text
