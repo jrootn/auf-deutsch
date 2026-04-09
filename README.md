@@ -16,14 +16,14 @@ Auf Deutsch is an open source, local-first German learning app focused on self-s
 ### Install from GitHub
 
 ```bash
-pip install "git+https://github.com/<your-github-user>/auf-deutsch.git"
+pip install "git+https://github.com/jrootn/auf-deutsch.git"
 auf-deutsch
 ```
 
 ### Install from a local checkout
 
 ```bash
-git clone https://github.com/<your-github-user>/auf-deutsch.git
+git clone https://github.com/jrootn/auf-deutsch.git
 cd auf-deutsch
 pip install .
 auf-deutsch
@@ -32,7 +32,7 @@ auf-deutsch
 ### Contributor setup
 
 ```bash
-git clone https://github.com/<your-github-user>/auf-deutsch.git
+git clone https://github.com/jrootn/auf-deutsch.git
 cd auf-deutsch
 python -m venv .venv
 source .venv/bin/activate
@@ -100,11 +100,7 @@ This repo is set up for GitHub use with:
 - CI workflow for tests and build checks
 - a PyPI publish workflow using GitHub Actions trusted publishing
 
-Before publishing under your own GitHub account, replace:
-
-- `<your-github-user>` in this README
-- the project URLs in `setup.py`
-- the placeholder maintainer email in `setup.py`
+GitHub repository: `https://github.com/jrootn/auf-deutsch`
 
 ## PyPI Release Readiness
 

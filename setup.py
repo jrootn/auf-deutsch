@@ -19,9 +19,9 @@ setup(
     long_description=README,
     long_description_content_type="text/markdown",
     license="MIT",
-    url="https://github.com/<your-github-user>/auf-deutsch",
-    maintainer="Auf Deutsch contributors",
-    maintainer_email="opensource@example.invalid",
+    url="https://github.com/jrootn/auf-deutsch",
+    maintainer="jrootn",
+    maintainer_email="jerardhjosekutty@yahoo.com",
     python_requires=">=3.10",
     package_dir={"": "src"},
     packages=find_packages(where="src"),
@@ -56,9 +56,9 @@ setup(
         ]
     },
     project_urls={
-        "Homepage": "https://github.com/<your-github-user>/auf-deutsch",
-        "Source": "https://github.com/<your-github-user>/auf-deutsch",
-        "Issues": "https://github.com/<your-github-user>/auf-deutsch/issues",
+        "Homepage": "https://github.com/jrootn/auf-deutsch",
+        "Source": "https://github.com/jrootn/auf-deutsch",
+        "Issues": "https://github.com/jrootn/auf-deutsch/issues",
     },
     keywords=["german", "language-learning", "fastapi", "education", "srs"],
     classifiers=[
