@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "core_prepositions_d1",
+  "pack_id": "core_prepositions",
+  "title": "Planning the day with chunks",
+  "situation": "Two friends talk about time, transport, and where they will meet.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Lina", "de": "Hast du am Montag um acht Uhr Zeit?", "en": "Do you have time on Monday at eight o'clock?"},
+    {"speaker": "Mert", "de": "Ja, ich komme mit dem Bus in die Stadt.", "en": "Yes, I am coming into town by bus."},
+    {"speaker": "Lina", "de": "Super. Treffen wir uns an der Ecke beim Cafe?", "en": "Great. Shall we meet on the corner at the cafe?"},
+    {"speaker": "Mert", "de": "Gern. Ich arbeite vorher noch von zu Hause.", "en": "Gladly. I am still working from home before that."},
+    {"speaker": "Lina", "de": "Kein Problem. Ich bin bis Freitag sehr flexibel.", "en": "No problem. I am very flexible until Friday."},
+    {"speaker": "Mert", "de": "Perfekt, dann bis Montag!", "en": "Perfect, then see you on Monday!"}
+  ],
+  "target_phrase_ids": [
+    "core_prepositions_001",
+    "core_prepositions_003",
+    "core_prepositions_007",
+    "core_prepositions_008",
+    "core_prepositions_009",
+    "core_prepositions_010"
+  ]
+}

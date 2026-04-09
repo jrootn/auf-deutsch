@@ -1,0 +1,55 @@
+{
+  "story_id": "am_wochenmarkt",
+  "title_de": "Am Wochenmarkt",
+  "title_en": "At the Weekly Market",
+  "level": "A1",
+  "pack_ids": ["food_basics", "numbers_basics"],
+  "situation": "Nora buys ingredients for dinner at a busy market.",
+  "cover_emoji": "🧺",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Am Samstag geht Nora auf den Wochenmarkt. Sie möchte eine Suppe kochen und braucht frische Zutaten. Am ersten Stand sieht sie viel Obst und Gemüse.",
+      "en": "On Saturday Nora goes to the weekly market. She wants to cook a soup and needs fresh ingredients. At the first stall she sees lots of fruit and vegetables.",
+      "highlighted_phrases": [
+        {"phrase_id": "food_basics_005", "de": "eine Suppe"},
+        {"phrase_id": "food_basics_002", "de": "Obst"},
+        {"phrase_id": "food_basics_001", "de": "Gemüse"}
+      ]
+    },
+    {
+      "de": "Sie sagt: 'Ich brauche Zwiebeln und Tomaten.' Dann fragt sie: 'Haben Sie frische Kräuter?' Die Verkäuferin nickt und zeigt auf einen kleinen Korb.",
+      "en": "She says, 'I need onions and tomatoes.' Then she asks, 'Do you have fresh herbs?' The seller nods and points to a small basket.",
+      "highlighted_phrases": [
+        {"phrase_id": "food_basics_007", "de": "Ich brauche Zwiebeln und Tomaten"},
+        {"phrase_id": "food_basics_008", "de": "Haben Sie frische Kräuter"}
+      ]
+    },
+    {
+      "de": "Zu Hause kocht Nora die Suppe. Sie ist froh, weil sie jetzt wichtige Wörter für Essen und Einkaufen kennt.",
+      "en": "At home Nora cooks the soup. She is happy because she now knows important words for food and shopping.",
+      "highlighted_phrases": [
+        {"phrase_id": "cooking_basics_001", "de": "kocht"},
+        {"phrase_id": "food_basics_005", "de": "Suppe"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Stand", "en": "stall / stand", "note": "Useful at markets and festivals."},
+    {"de": "der Korb", "en": "basket", "note": "A common object for shopping and ingredients."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Was möchte Nora kochen?",
+      "question_en": "What does Nora want to cook?",
+      "answer_de": "Sie möchte eine Suppe kochen.",
+      "answer_en": "She wants to cook a soup."
+    },
+    {
+      "question_de": "Welche Zutaten kauft sie?",
+      "question_en": "Which ingredients does she buy?",
+      "answer_de": "Sie kauft Zwiebeln, Tomaten und frische Kräuter.",
+      "answer_en": "She buys onions, tomatoes, and fresh herbs."
+    }
+  ]
+}

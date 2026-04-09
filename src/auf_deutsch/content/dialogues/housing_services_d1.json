@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "housing_services_d1",
+  "pack_id": "housing_services",
+  "title": "Calling the landlord",
+  "situation": "A tenant calls about a repair and a technician appointment.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Mieter", "de": "Guten Tag, ich habe ein Problem mit dem Internetanschluss.", "en": "Good day, I have a problem with the internet connection."},
+    {"speaker": "Vermieter", "de": "Oh, das tut mir leid. Haben Sie schon mit dem Techniker gesprochen?", "en": "Oh, I am sorry. Have you already spoken with the technician?"},
+    {"speaker": "Mieter", "de": "Noch nicht. Können wir einen Termin vereinbaren?", "en": "Not yet. Can we arrange an appointment?"},
+    {"speaker": "Vermieter", "de": "Ja, natürlich. Der Techniker kann am Dienstag kommen.", "en": "Yes, of course. The technician can come on Tuesday."},
+    {"speaker": "Mieter", "de": "Perfekt. Ich bin zu Hause und warte auf ihn.", "en": "Perfect. I am at home and waiting for him."},
+    {"speaker": "Vermieter", "de": "Gut, dann kümmern wir uns darum.", "en": "Good, then we will take care of it."}
+  ],
+  "target_phrase_ids": [
+    "housing_services_003",
+    "housing_services_006",
+    "housing_services_007",
+    "housing_services_012",
+    "verb_patterns_a2_001",
+    "verb_patterns_a2_009"
+  ]
+}

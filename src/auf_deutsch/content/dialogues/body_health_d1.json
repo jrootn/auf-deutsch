@@ -1,0 +1,15 @@
+{
+  "dialogue_id": "body_health_d1",
+  "pack_id": "body_health",
+  "title": "At the pharmacy",
+  "situation": "You feel ill and ask for help at a pharmacy.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Apothekerin", "de": "Guten Tag. Kann ich Ihnen helfen?", "en": "Good day. Can I help you?"},
+    {"speaker": "Du", "de": "Ja, mein Kopf tut weh und ich habe Fieber.", "en": "Yes, my head hurts and I have a fever."},
+    {"speaker": "Apothekerin", "de": "Verstehe. Brauchen Sie Medikamente?", "en": "I see. Do you need medicine?"},
+    {"speaker": "Du", "de": "Ja, bitte. Ich brauche Medikamente.", "en": "Yes, please. I need medicine."},
+    {"speaker": "Apothekerin", "de": "Wenn es schlimmer wird, brauchen Sie einen Arzt.", "en": "If it gets worse, you need a doctor."}
+  ],
+  "target_phrase_ids": ["body_health_001", "body_health_004", "body_health_007", "body_health_005"]
+}

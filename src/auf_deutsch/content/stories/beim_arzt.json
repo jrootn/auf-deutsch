@@ -1,0 +1,56 @@
+{
+  "story_id": "beim_arzt",
+  "title_de": "Beim Arzt",
+  "title_en": "At the Doctor's",
+  "level": "A1",
+  "pack_ids": ["body_health", "dates_calendar"],
+  "situation": "Nora wakes up ill and has to go to the doctor.",
+  "cover_emoji": "🏥",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Heute ist Dienstag. Nora fühlt sich nicht gut. Ihr Kopf tut weh und sie hat Fieber. Sie ruft ihre Arbeit an und sagt: 'Ich bin krank.'",
+      "en": "Today is Tuesday. Nora does not feel well. Her head hurts and she has a fever. She calls work and says, 'I am sick.'",
+      "highlighted_phrases": [
+        {"phrase_id": "dates_calendar_002", "de": "Heute ist Dienstag"},
+        {"phrase_id": "body_health_001", "de": "Kopf tut weh"},
+        {"phrase_id": "body_health_004", "de": "hat Fieber"},
+        {"phrase_id": "body_health_003", "de": "Ich bin krank"}
+      ]
+    },
+    {
+      "de": "Danach sucht sie Hilfe. 'Ich brauche einen Arzt', sagt sie in der Praxis. Die Rezeptionistin antwortet: 'Der Termin ist am Montag schwierig, aber heute um elf Uhr geht es.' Nora ist erleichtert.",
+      "en": "After that she looks for help. 'I need a doctor,' she says at the practice. The receptionist answers, 'Monday is difficult for appointments, but today at eleven works.' Nora is relieved.",
+      "highlighted_phrases": [
+        {"phrase_id": "body_health_005", "de": "Ich brauche einen Arzt"},
+        {"phrase_id": "dates_calendar_007", "de": "Der Termin ist am Montag"}
+      ]
+    },
+    {
+      "de": "Auf dem Weg fragt Nora noch: 'Wo ist die Apotheke?' Nach dem Termin braucht sie Medikamente. Die Apotheke ist neben dem Supermarkt, also findet sie sie schnell.",
+      "en": "On the way Nora also asks, 'Where is the pharmacy?' After the appointment she needs medicine. The pharmacy is next to the supermarket, so she finds it quickly.",
+      "highlighted_phrases": [
+        {"phrase_id": "body_health_006", "de": "Wo ist die Apotheke"},
+        {"phrase_id": "body_health_007", "de": "braucht sie Medikamente"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die Praxis", "en": "medical practice / surgery", "note": "Arztpraxis is a doctor's office."},
+    {"de": "erleichtert", "en": "relieved", "note": "A useful feeling word after a stressful moment."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wie geht es Nora am Anfang?",
+      "question_en": "How is Nora at the beginning?",
+      "answer_de": "Sie ist krank, ihr Kopf tut weh und sie hat Fieber.",
+      "answer_en": "She is sick, her head hurts, and she has a fever."
+    },
+    {
+      "question_de": "Was braucht Nora?",
+      "question_en": "What does Nora need?",
+      "answer_de": "Sie braucht einen Arzt und später Medikamente.",
+      "answer_en": "She needs a doctor and later medicine."
+    }
+  ]
+}

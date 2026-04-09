@@ -1,0 +1,151 @@
+{
+  "pack_id": "modal_verbs",
+  "pack_name": "Modal Verbs",
+  "level": "A1",
+  "situation": "Expressing ability, obligation, permission, wishes, and polite requests in short useful sentences",
+  "cover_emoji": "🚦",
+  "phrases": [
+    {
+      "id": "modal_verbs_001",
+      "de": "können",
+      "en": "can / to be able to",
+      "literal": "can",
+      "usage": "Use for ability and possibility.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich kann morgen kommen.", "en": "I can come tomorrow."}
+      ],
+      "variations": [
+        {"de": "ich kann, du kannst, er kann", "en": "common present pattern"}
+      ],
+      "related_ids": [],
+      "grammar_note": "After a modal verb, the second verb goes to the end in the infinitive.",
+      "tags": ["verbs", "modal", "ability"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_002",
+      "de": "müssen",
+      "en": "must / to have to",
+      "literal": "must",
+      "usage": "Use for obligation and necessity.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich muss heute lange arbeiten.", "en": "I have to work a long time today."}
+      ],
+      "variations": [],
+      "related_ids": [],
+      "grammar_note": "Strongly practical for work, appointments, and health situations.",
+      "tags": ["verbs", "modal", "obligation"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_003",
+      "de": "wollen",
+      "en": "to want",
+      "literal": "to want",
+      "usage": "Use for direct wishes and plans.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich will heute früh schlafen.", "en": "I want to sleep early today."}
+      ],
+      "variations": [
+        {"de": "Wir wollen am Wochenende wandern.", "en": "We want to go hiking at the weekend."}
+      ],
+      "related_ids": [],
+      "grammar_note": "More direct than möchten. Good with real plans or strong wishes.",
+      "tags": ["verbs", "modal", "wishes"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_004",
+      "de": "möchten",
+      "en": "would like",
+      "literal": "would like",
+      "usage": "The polite everyday form for requests and wishes.",
+      "register": "polite",
+      "examples": [
+        {"de": "Ich möchte einen Tee, bitte.", "en": "I would like a tea, please."}
+      ],
+      "variations": [
+        {"de": "Möchtest du mitkommen?", "en": "Would you like to come along?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "möchten behaves like a modal-style form and sounds softer than wollen.",
+      "tags": ["verbs", "modal", "polite"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_005",
+      "de": "dürfen",
+      "en": "may / to be allowed to",
+      "literal": "may",
+      "usage": "Use for permission and polite checks.",
+      "register": "neutral/polite",
+      "examples": [
+        {"de": "Darf ich hier sitzen?", "en": "May I sit here?"}
+      ],
+      "variations": [
+        {"de": "Man darf hier nicht rauchen.", "en": "You are not allowed to smoke here."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Often appears in questions: Darf ich ... ?",
+      "tags": ["verbs", "modal", "permission"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_006",
+      "de": "sollen",
+      "en": "should / is supposed to",
+      "literal": "should",
+      "usage": "Useful for advice, instructions, and expected actions.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Soll ich dir helfen?", "en": "Should I help you?"}
+      ],
+      "variations": [
+        {"de": "Du sollst viel Wasser trinken.", "en": "You should drink a lot of water."}
+      ],
+      "related_ids": [],
+      "grammar_note": "sollen can mean advice or something another person expects.",
+      "tags": ["verbs", "modal", "advice"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_007",
+      "de": "brauchen",
+      "en": "to need",
+      "literal": "to need",
+      "usage": "Practical for shopping, health, and help.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich brauche heute Ruhe.", "en": "I need rest today."}
+      ],
+      "variations": [
+        {"de": "Brauchst du Hilfe?", "en": "Do you need help?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "At A1, use brauchen mostly with nouns. Later you can learn brauchen zu + infinitive.",
+      "tags": ["verbs", "need", "daily life"],
+      "level": "A1"
+    },
+    {
+      "id": "modal_verbs_008",
+      "de": "lassen",
+      "en": "to let / have something done",
+      "literal": "to let",
+      "usage": "Useful early in fixed phrases like Lass uns ...",
+      "register": "neutral",
+      "examples": [
+        {"de": "Lass uns heute zu Hause bleiben.", "en": "Let's stay home today."}
+      ],
+      "variations": [
+        {"de": "Ich lasse das Fenster offen.", "en": "I leave the window open."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Very common in the phrase Lass uns ... for suggestions.",
+      "tags": ["verbs", "modal-like", "suggestions"],
+      "level": "A1"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a1_doctor",
+  "title": "At the Doctor's Reception",
+  "level": "A1",
+  "cover_emoji": "🩺",
+  "situation": "You are checking in for an appointment and confirming your time.",
+  "focus": "appointments, names, and simple confirmation",
+  "estimated_minutes": 6,
+  "recommended_order": 20,
+  "related_pack_ids": ["appointments", "body_health", "alphabet_spelling"],
+  "tips": [
+    "Listen for the name and the time.",
+    "Reception conversations often repeat key information.",
+    "Do not try to catch every word; catch the purpose."
+  ],
+  "lines": [
+    {"speaker": "Mitarbeiterin", "de": "Guten Morgen. Haben Sie einen Termin?", "en": "Good morning. Do you have an appointment?"},
+    {"speaker": "Du", "de": "Ja, ich heiße Sara Demir und ich habe um neun Uhr einen Termin.", "en": "Yes, my name is Sara Demir and I have an appointment at nine o'clock."},
+    {"speaker": "Mitarbeiterin", "de": "Einen Moment, bitte. Ah ja, Frau Demir. Bitte setzen Sie sich kurz.", "en": "One moment, please. Ah yes, Ms Demir. Please sit down for a moment."},
+    {"speaker": "Du", "de": "Danke. Muss ich noch etwas ausfüllen?", "en": "Thank you. Do I still need to fill anything out?"},
+    {"speaker": "Mitarbeiterin", "de": "Nein, heute nicht. Der Arzt kommt gleich.", "en": "No, not today. The doctor will come in a moment."}
+  ],
+  "questions": [
+    {
+      "question_de": "Wie heißt die Patientin?",
+      "question_en": "What is the patient's name?",
+      "hint": "The name comes right after 'ich heiße'.",
+      "answer_de": "Sie heißt Sara Demir.",
+      "answer_en": "Her name is Sara Demir.",
+      "explanation": "A1 listening often gets easier when you wait for known chunks like 'ich heiße...'"
+    },
+    {
+      "question_de": "Um wie viel Uhr ist der Termin?",
+      "question_en": "At what time is the appointment?",
+      "hint": "Listen for the clock expression with 'um ... Uhr'.",
+      "answer_de": "Der Termin ist um neun Uhr.",
+      "answer_en": "The appointment is at nine o'clock.",
+      "explanation": "The time is embedded inside the self-introduction sentence."
+    },
+    {
+      "question_de": "Muss die Person heute ein Formular ausfüllen?",
+      "question_en": "Does the person need to fill out a form today?",
+      "hint": "The answer comes after 'Muss ich noch etwas ausfüllen?'",
+      "answer_de": "Nein, heute muss sie nichts ausfüllen.",
+      "answer_en": "No, today she does not need to fill anything out.",
+      "explanation": "Reception replies often begin with a direct yes/no answer."
+    }
+  ]
+}

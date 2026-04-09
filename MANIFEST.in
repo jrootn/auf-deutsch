@@ -1,0 +1,5 @@
+include LICENSE
+include README.md
+recursive-include src/auf_deutsch/content *.json
+recursive-include src/auf_deutsch/templates *.html
+recursive-include src/auf_deutsch/static *

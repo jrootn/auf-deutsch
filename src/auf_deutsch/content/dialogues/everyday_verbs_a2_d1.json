@@ -1,0 +1,24 @@
+{
+  "dialogue_id": "everyday_verbs_a2_d1",
+  "pack_id": "everyday_verbs_a2",
+  "title": "Sorting out today's tasks",
+  "situation": "Two colleagues talk about what still needs to be printed, signed, confirmed, and discussed.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Kollege", "de": "Was musst du heute noch erledigen?", "en": "What do you still have to take care of today?"},
+    {"speaker": "Du", "de": "Ich muss zuerst das Formular ausdrucken und dann unterschreiben.", "en": "First I have to print out the form and then sign it."},
+    {"speaker": "Kollege", "de": "Kannst du auch den Termin mit dem Kunden bestätigen?", "en": "Can you also confirm the appointment with the client?"},
+    {"speaker": "Du", "de": "Ja. Danach überprüfe ich noch die Daten.", "en": "Yes. After that I will also check the details."},
+    {"speaker": "Kollege", "de": "Gut. Die Bescheinigung kannst du morgen beantragen.", "en": "Good. You can apply for the certificate tomorrow."},
+    {"speaker": "Du", "de": "Perfekt, und am Nachmittag besprechen wir alles zusammen.", "en": "Perfect, and in the afternoon we will discuss everything together."}
+  ],
+  "target_phrase_ids": [
+    "everyday_verbs_a2_001",
+    "everyday_verbs_a2_003",
+    "everyday_verbs_a2_004",
+    "everyday_verbs_a2_005",
+    "everyday_verbs_a2_006",
+    "everyday_verbs_a2_007",
+    "everyday_verbs_a2_010"
+  ]
+}

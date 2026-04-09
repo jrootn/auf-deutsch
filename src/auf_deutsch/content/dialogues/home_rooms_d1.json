@@ -1,0 +1,24 @@
+{
+  "dialogue_id": "home_rooms_d1",
+  "pack_id": "home_rooms",
+  "title": "Showing a room",
+  "situation": "A flatmate shows a new tenant around the apartment.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Nora", "de": "Hier ist die Küche, und dort ist das Wohnzimmer.", "en": "Here is the kitchen, and over there is the living room."},
+    {"speaker": "Alex", "de": "Schön. Wo ist das Badezimmer?", "en": "Nice. Where is the bathroom?"},
+    {"speaker": "Nora", "de": "Das Badezimmer ist neben dem Schlafzimmer.", "en": "The bathroom is next to the bedroom."},
+    {"speaker": "Alex", "de": "Und wo kann ich meine Sachen hinstellen?", "en": "And where can I put my things?"},
+    {"speaker": "Nora", "de": "Im Zimmer gibt es einen Schrank und ein Bett. Der Tisch steht am Fenster.", "en": "There is a wardrobe and a bed in the room. The table is by the window."},
+    {"speaker": "Alex", "de": "Perfekt, danke!", "en": "Perfect, thanks!"}
+  ],
+  "target_phrase_ids": [
+    "home_rooms_001",
+    "home_rooms_002",
+    "home_rooms_003",
+    "home_rooms_004",
+    "home_rooms_008",
+    "home_rooms_009",
+    "home_rooms_010"
+  ]
+}

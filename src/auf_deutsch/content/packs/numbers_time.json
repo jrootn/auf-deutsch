@@ -1,0 +1,312 @@
+{
+  "pack_id": "numbers_time",
+  "pack_name": "Numbers & Time",
+  "level": "A1",
+  "situation": "Telling the time, talking about days and dates, using numbers in everyday life",
+  "cover_emoji": "🕐",
+  "phrases": [
+    {
+      "id": "numbers_time_001",
+      "de": "Es ist drei Uhr.",
+      "en": "It's three o'clock.",
+      "literal": "It is three clock.",
+      "usage": "Tell the time on the hour. Simple and essential.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Es ist sieben Uhr morgens.", "en": "It's seven o'clock in the morning."},
+        {"de": "Es ist Mitternacht — null Uhr.", "en": "It's midnight — twelve o'clock."}
+      ],
+      "variations": [
+        {"de": "Es ist drei.", "en": "It's three. (very casual, context makes the time of day clear)"}
+      ],
+      "related_ids": ["numbers_time_002", "numbers_time_003"],
+      "grammar_note": "Uhr = clock/o'clock. Unlike English, 'Uhr' comes after the number: 'drei Uhr' not 'Uhr drei'.",
+      "tags": ["time", "clock", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_002",
+      "de": "Es ist halb vier.",
+      "en": "It's half past three.",
+      "literal": "It is half four.",
+      "usage": "Half past the hour — but careful! German 'halb vier' means half WAY TO four, so it's 3:30, not 4:30.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Es ist halb acht — also sieben Uhr dreißig.", "en": "It's half past seven — so 7:30."},
+        {"de": "Wir treffen uns um halb zwölf.", "en": "We're meeting at half past eleven."}
+      ],
+      "variations": [
+        {"de": "Es ist sieben Uhr dreißig.", "en": "It's seven thirty. (digital-clock style, always clear)"}
+      ],
+      "related_ids": ["numbers_time_001", "numbers_time_003"],
+      "grammar_note": "KEY TRAP: 'halb vier' = 3:30, not 4:30. It means 'half of four' — halfway to four. To avoid confusion, use the digital format: 'sieben Uhr dreißig'.",
+      "tags": ["time", "clock", "tricky"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "numbers_time_003",
+      "de": "Es ist Viertel nach zwei.",
+      "en": "It's quarter past two.",
+      "literal": "It is quarter after two.",
+      "usage": "Quarter past the hour. Pair with 'Viertel vor' for quarter to.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Es ist Viertel nach drei.", "en": "It's quarter past three."},
+        {"de": "Es ist Viertel vor sechs.", "en": "It's quarter to six."}
+      ],
+      "variations": [
+        {"de": "Es ist zwei Uhr fünfzehn.", "en": "It's 2:15. (digital style, always unambiguous)"}
+      ],
+      "related_ids": ["numbers_time_001", "numbers_time_002"],
+      "grammar_note": "nach = after (past). vor = before (to). 'Viertel nach zwei' = 2:15. 'Viertel vor drei' = 2:45.",
+      "tags": ["time", "clock", "quarter"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "numbers_time_004",
+      "de": "Um wie viel Uhr?",
+      "en": "At what time?",
+      "literal": "At how much clock?",
+      "usage": "Ask what time something happens. You'll hear this constantly when making plans.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Um wie viel Uhr beginnt der Film?", "en": "At what time does the film start?"},
+        {"de": "Um wie viel Uhr treffen wir uns?", "en": "At what time are we meeting?"}
+      ],
+      "variations": [
+        {"de": "Wann?", "en": "When? (simpler, works in most contexts)"}
+      ],
+      "related_ids": ["numbers_time_001"],
+      "grammar_note": "'um' = at (for specific times). Always say 'um drei Uhr' (at three o'clock), not just 'bei drei Uhr'.",
+      "tags": ["question", "time", "planning"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_005",
+      "de": "Heute ist Montag.",
+      "en": "Today is Monday.",
+      "literal": "Today is Monday.",
+      "usage": "Name the days of the week. Essential for making plans and understanding schedules.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Heute ist Mittwoch, also Mitte der Woche.", "en": "Today is Wednesday, so mid-week."},
+        {"de": "Am Freitag bin ich nicht da.", "en": "On Friday I'm not there."}
+      ],
+      "variations": [
+        {"de": "Welcher Tag ist heute?", "en": "What day is today?"}
+      ],
+      "related_ids": ["numbers_time_006"],
+      "grammar_note": "Days: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. 'Am Montag' = on Monday (dative with 'an').",
+      "tags": ["days", "week", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_006",
+      "de": "Am Wochenende bin ich frei.",
+      "en": "I'm free at the weekend.",
+      "literal": "At the weekend I am free.",
+      "usage": "Talk about weekend plans. 'Am Wochenende' is the standard way to say 'at the weekend'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Was machst du am Wochenende?", "en": "What are you doing at the weekend?"},
+        {"de": "Am Samstag gehe ich ins Kino.", "en": "On Saturday I'm going to the cinema."}
+      ],
+      "variations": [
+        {"de": "Am Samstag / Am Sonntag", "en": "On Saturday / On Sunday"}
+      ],
+      "related_ids": ["numbers_time_005"],
+      "grammar_note": "am = an + dem (dative). Used before days and time periods: am Montag, am Wochenende, am Morgen.",
+      "tags": ["weekend", "days", "plans"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_007",
+      "de": "Welches Datum ist heute?",
+      "en": "What's today's date?",
+      "literal": "Which date is today?",
+      "usage": "Ask for the date. Useful when filling in forms, booking things, or just checking.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Welches Datum ist heute? — Heute ist der fünfte März.", "en": "What's today's date? — Today is the fifth of March."},
+        {"de": "Den Wievielten haben wir heute?", "en": "What date is it today? (colloquial alternative)"}
+      ],
+      "variations": [
+        {"de": "Der Wievielte ist heute?", "en": "What's the date today? (colloquial)"}
+      ],
+      "related_ids": ["numbers_time_008"],
+      "grammar_note": "",
+      "tags": ["date", "calendar", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_008",
+      "de": "Heute ist der erste März.",
+      "en": "Today is the first of March.",
+      "literal": "Today is the first March.",
+      "usage": "Say a date. German ordinal numbers are formed with endings: der erste, der zweite, der dritte...",
+      "register": "neutral",
+      "examples": [
+        {"de": "Heute ist der zwanzigste Januar.", "en": "Today is the twentieth of January."},
+        {"de": "Ich bin am fünfzehnten April geboren.", "en": "I was born on the fifteenth of April."}
+      ],
+      "variations": [
+        {"de": "Heute ist der 1. März.", "en": "Today is 1st March. (written form)"}
+      ],
+      "related_ids": ["numbers_time_007"],
+      "grammar_note": "Ordinals 1–19 add -te: erste, zweite, dritte, vierte... Ordinals 20+ add -ste: zwanzigste, dreißigste. The dot after a number in German means ordinal: '1.' = 'erste'.",
+      "tags": ["date", "ordinals", "calendar"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "numbers_time_009",
+      "de": "Ich bin dreißig Jahre alt.",
+      "en": "I am thirty years old.",
+      "literal": "I am thirty years old.",
+      "usage": "Say your age. Replace 'dreißig' with your age.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie alt bist du? — Ich bin fünfundzwanzig.", "en": "How old are you? — I'm twenty-five."},
+        {"de": "Er ist erst zehn Jahre alt.", "en": "He's only ten years old."}
+      ],
+      "variations": [
+        {"de": "Wie alt sind Sie?", "en": "How old are you? (formal)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "German compounds numbers: 25 = fünfundzwanzig (five-and-twenty). Always the ones digit first, then 'und', then the tens.",
+      "tags": ["age", "numbers", "introduction"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_010",
+      "de": "Das ist zu teuer.",
+      "en": "That's too expensive.",
+      "literal": "That is too expensive.",
+      "usage": "React to a price. Useful in markets and shops where prices are negotiable.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Fünfzig Euro? Das ist zu teuer!", "en": "Fifty euros? That's too expensive!"},
+        {"de": "Haben Sie etwas Günstigeres?", "en": "Do you have something cheaper?"}
+      ],
+      "variations": [
+        {"de": "Das ist sehr teuer.", "en": "That's very expensive."},
+        {"de": "Das ist günstig!", "en": "That's a bargain / cheap!"}
+      ],
+      "related_ids": ["numbers_time_011"],
+      "grammar_note": "zu = too (before adjective). teuer = expensive. günstig = cheap/affordable.",
+      "tags": ["price", "reaction", "shopping"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_011",
+      "de": "Ich brauche zwei davon.",
+      "en": "I need two of those.",
+      "literal": "I need two of-that.",
+      "usage": "Specify a quantity. 'davon' = of those/of it, avoiding repetition of the noun.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich brauche drei davon, bitte.", "en": "I need three of those, please."},
+        {"de": "Können Sie mir fünf davon geben?", "en": "Can you give me five of those?"}
+      ],
+      "variations": [
+        {"de": "Geben Sie mir zwei, bitte.", "en": "Give me two, please."}
+      ],
+      "related_ids": [],
+      "grammar_note": "davon = of that/of those (da + von). It replaces 'von + noun': instead of 'zwei von den Äpfeln', say 'zwei davon'.",
+      "tags": ["quantity", "numbers", "shopping"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "numbers_time_012",
+      "de": "Moment mal, bitte.",
+      "en": "One moment, please.",
+      "literal": "Moment just, please.",
+      "usage": "Buy yourself a second to think, look something up, or just pause a conversation.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Moment mal, ich schaue kurz nach.", "en": "One moment, I'll just look it up."},
+        {"de": "Einen Moment, bitte!", "en": "Just a moment, please!"}
+      ],
+      "variations": [
+        {"de": "Einen Augenblick, bitte.", "en": "One moment, please. (slightly more formal)"},
+        {"de": "Warte kurz!", "en": "Wait a sec! (very casual, to friends)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "",
+      "tags": ["pause", "time", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_013",
+      "de": "Ich habe einen Termin um zehn Uhr.",
+      "en": "I have an appointment at ten o'clock.",
+      "literal": "I have an appointment at ten clock.",
+      "usage": "Tell someone about a scheduled appointment. Essential at doctors, offices, salons.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich habe einen Termin um halb neun.", "en": "I have an appointment at half past eight."},
+        {"de": "Ich habe einen Arzttermin.", "en": "I have a doctor's appointment."}
+      ],
+      "variations": [
+        {"de": "Ich bin um zehn Uhr verabredet.", "en": "I have an appointment at ten. (literally 'arranged')"}
+      ],
+      "related_ids": ["numbers_time_001", "numbers_time_004"],
+      "grammar_note": "'einen' = a/an (accusative masculine: der Termin → einen Termin). um = at (for times).",
+      "tags": ["appointment", "time", "planning"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_014",
+      "de": "Wie viele sind das?",
+      "en": "How many is that?",
+      "literal": "How many are those?",
+      "usage": "Ask how many of something there are. Works in shops, transport, or any context.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Wie viele Leute kommen?", "en": "How many people are coming?"},
+        {"de": "Wie viel kostet alles zusammen?", "en": "How much is everything together?"}
+      ],
+      "variations": [
+        {"de": "Wie viel ist das?", "en": "How much is that? (uncountable/price)"}
+      ],
+      "related_ids": ["numbers_time_011"],
+      "grammar_note": "'wie viele' = how many (countable nouns). 'wie viel' = how much (uncountable or price).",
+      "tags": ["quantity", "question", "numbers"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "numbers_time_015",
+      "de": "In einer Stunde.",
+      "en": "In one hour.",
+      "literal": "In one hour.",
+      "usage": "Say when something will happen. Replace 'einer Stunde' with any time expression.",
+      "register": "neutral",
+      "examples": [
+        {"de": "In zehn Minuten bin ich da.", "en": "I'll be there in ten minutes."},
+        {"de": "In zwei Stunden fährt der Zug.", "en": "The train leaves in two hours."}
+      ],
+      "variations": [
+        {"de": "In einer halben Stunde.", "en": "In half an hour."},
+        {"de": "In fünf Minuten.", "en": "In five minutes."}
+      ],
+      "related_ids": ["numbers_time_001", "numbers_time_004"],
+      "grammar_note": "'in + dative' for future time. 'in einer Stunde' (einer = dative feminine of 'eine': die Stunde). 'in zehn Minuten' (no article needed with numbers).",
+      "tags": ["future", "time", "practical"],
+      "level": "A1",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "pack_id": "shopping",
+  "pack_name": "Shopping",
+  "level": "A1",
+  "situation": "Buying clothes and everyday items, asking prices, paying in shops",
+  "cover_emoji": "🛍️",
+  "phrases": [
+    {
+      "id": "shopping_001",
+      "de": "Ich suche eine Jacke.",
+      "en": "I'm looking for a jacket.",
+      "literal": "I search a jacket.",
+      "usage": "Tell a shop assistant what you're looking for. Replace 'eine Jacke' with any item.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich suche ein Geschenk für meinen Vater.", "en": "I'm looking for a gift for my father."},
+        {"de": "Ich suche Schuhe in Größe 42.", "en": "I'm looking for shoes in size 42."}
+      ],
+      "variations": [
+        {"de": "Haben Sie Jacken?", "en": "Do you have jackets?"}
+      ],
+      "related_ids": ["shopping_002", "shopping_003"],
+      "grammar_note": "suchen = to look for/search. 'Ich suche' = I'm looking for. Note: German already means 'looking for' — no preposition needed.",
+      "tags": ["shopping", "searching", "start"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_002",
+      "de": "Haben Sie das in einer anderen Größe?",
+      "en": "Do you have this in a different size?",
+      "literal": "Have you that in a different size?",
+      "usage": "Ask for a different size. One of the most useful phrases in any clothes shop.",
+      "register": "polite",
+      "examples": [
+        {"de": "Haben Sie das in Größe 38?", "en": "Do you have this in size 38?"},
+        {"de": "Haben Sie das in kleiner?", "en": "Do you have this in smaller?"}
+      ],
+      "variations": [
+        {"de": "Gibt es das in einer größeren Größe?", "en": "Is there this in a larger size?"}
+      ],
+      "related_ids": ["shopping_001", "shopping_003"],
+      "grammar_note": "Größe = size (die Größe). 'in einer anderen Größe' = in a different size (dative after 'in' for static/unchanging state).",
+      "tags": ["size", "clothes", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_003",
+      "de": "Das ist zu klein.",
+      "en": "That's too small.",
+      "literal": "That is too small.",
+      "usage": "Say a size doesn't fit. Also works with: zu groß (too big), zu lang (too long), zu kurz (too short).",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das ist leider zu klein. Haben Sie es größer?", "en": "That's unfortunately too small. Do you have it bigger?"},
+        {"de": "Die Hose ist zu lang.", "en": "The trousers are too long."}
+      ],
+      "variations": [
+        {"de": "Das passt nicht.", "en": "That doesn't fit."},
+        {"de": "Das passt gut!", "en": "That fits well!"}
+      ],
+      "related_ids": ["shopping_002", "shopping_004"],
+      "grammar_note": "zu + adjective = too + adjective. klein = small, groß = big, lang = long, kurz = short, eng = tight, weit = loose.",
+      "tags": ["size", "fit", "clothes"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_004",
+      "de": "Kann ich das anprobieren?",
+      "en": "Can I try this on?",
+      "literal": "Can I that try-on?",
+      "usage": "Ask to try on clothes before buying. Always ask — you can't always just take items to a fitting room.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Darf ich das anprobieren?", "en": "May I try this on? (slightly more polite)"},
+        {"de": "Wo ist die Umkleidekabine?", "en": "Where is the fitting room?"}
+      ],
+      "variations": [
+        {"de": "Darf ich das anprobieren?", "en": "May I try this on?"}
+      ],
+      "related_ids": ["shopping_005"],
+      "grammar_note": "anprobieren = to try on (separable verb: 'probiere an'). Modal 'kann' sends it to the end: 'Kann ich ... anprobieren?'",
+      "tags": ["fitting room", "clothes", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_005",
+      "de": "Wo ist die Umkleidekabine?",
+      "en": "Where is the fitting room?",
+      "literal": "Where is the changing cabin?",
+      "usage": "Find the fitting room. Essential in any clothes shop.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Entschuldigung, wo ist die Umkleidekabine?", "en": "Excuse me, where is the fitting room?"},
+        {"de": "Die Kabinen sind hinten rechts.", "en": "The fitting rooms are at the back on the right."}
+      ],
+      "variations": [
+        {"de": "Wo kann ich das anprobieren?", "en": "Where can I try it on?"}
+      ],
+      "related_ids": ["shopping_004"],
+      "grammar_note": "",
+      "tags": ["fitting room", "directions", "clothes"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_006",
+      "de": "Haben Sie das in Blau?",
+      "en": "Do you have this in blue?",
+      "literal": "Have you that in blue?",
+      "usage": "Ask for a different colour. Replace 'Blau' with any colour.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Haben Sie das auch in Schwarz?", "en": "Do you have this in black as well?"},
+        {"de": "Gibt es das in Rot?", "en": "Does this come in red?"}
+      ],
+      "variations": [
+        {"de": "Gibt es das in einer anderen Farbe?", "en": "Does this come in another colour?"}
+      ],
+      "related_ids": ["shopping_002"],
+      "grammar_note": "Colours after 'in' don't add endings: 'in Blau', 'in Rot', 'in Schwarz'. Common colours: rot (red), blau (blue), grün (green), gelb (yellow), schwarz (black), weiß (white), grau (grey).",
+      "tags": ["colour", "clothes", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_007",
+      "de": "Nein danke, ich schaue nur.",
+      "en": "No thanks, I'm just browsing.",
+      "literal": "No thanks, I look only.",
+      "usage": "What to say when a shop assistant asks if you need help but you just want to browse.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Kann ich Ihnen helfen? — Nein danke, ich schaue nur.", "en": "Can I help you? — No thanks, I'm just browsing."},
+        {"de": "Ich schaue mich nur um.", "en": "I'm just looking around."}
+      ],
+      "variations": [
+        {"de": "Ich schaue mich nur um, danke.", "en": "I'm just looking around, thanks."}
+      ],
+      "related_ids": ["shopping_001"],
+      "grammar_note": "'nur' = just/only. 'schauen' = to look. 'Ich schaue nur' = I'm just looking.",
+      "tags": ["browsing", "response", "shop"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_008",
+      "de": "Ich nehme es.",
+      "en": "I'll take it.",
+      "literal": "I take it.",
+      "usage": "Decide to buy something. Short, natural, universally understood.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das gefällt mir gut. Ich nehme es!", "en": "I really like it. I'll take it!"},
+        {"de": "Ich nehme beide.", "en": "I'll take both."}
+      ],
+      "variations": [
+        {"de": "Das nehme ich.", "en": "I'll take that. (same meaning, different word order)"},
+        {"de": "Ich kaufe es.", "en": "I'll buy it."}
+      ],
+      "related_ids": ["shopping_009"],
+      "grammar_note": "",
+      "tags": ["buying", "decision", "purchase"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_009",
+      "de": "Wo ist die Kasse?",
+      "en": "Where is the checkout?",
+      "literal": "Where is the cash desk?",
+      "usage": "Find where to pay. 'die Kasse' = the till/checkout/cash desk.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Entschuldigung, wo ist die Kasse?", "en": "Excuse me, where is the checkout?"},
+        {"de": "Die Kasse ist dort drüben.", "en": "The checkout is over there."}
+      ],
+      "variations": [
+        {"de": "Wo kann ich zahlen?", "en": "Where can I pay?"}
+      ],
+      "related_ids": ["shopping_008", "shopping_010"],
+      "grammar_note": "die Kasse = the checkout/till (feminine noun). 'drüben' = over there.",
+      "tags": ["payment", "checkout", "navigation"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_010",
+      "de": "Kann ich mit Karte zahlen?",
+      "en": "Can I pay by card?",
+      "literal": "Can I with card pay?",
+      "usage": "Ask to pay by card. Germany still uses a lot of cash — always worth checking.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Nehmen Sie Karte?", "en": "Do you take card?"},
+        {"de": "Nur bar, leider.", "en": "Cash only, unfortunately."}
+      ],
+      "variations": [
+        {"de": "Nehmen Sie Karte?", "en": "Do you accept card? (shorter)"}
+      ],
+      "related_ids": ["shopping_009"],
+      "grammar_note": "zahlen = to pay. bar zahlen = to pay cash. mit Karte zahlen = to pay by card.",
+      "tags": ["payment", "card", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_011",
+      "de": "Haben Sie etwas Günstigeres?",
+      "en": "Do you have something cheaper?",
+      "literal": "Have you something cheaper?",
+      "usage": "Ask for a more affordable option. Polite and direct — totally acceptable in German shops.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das ist etwas teuer. Haben Sie etwas Günstigeres?", "en": "That's a bit expensive. Do you have something cheaper?"},
+        {"de": "Haben Sie auch einfachere Modelle?", "en": "Do you also have simpler models?"}
+      ],
+      "variations": [
+        {"de": "Gibt es das günstiger?", "en": "Is there a cheaper version?"}
+      ],
+      "related_ids": ["shopping_001"],
+      "grammar_note": "'etwas Günstigeres' = something cheaper. After 'etwas', the adjective is capitalised and takes -es: etwas Schönes (something nice), etwas Billiges (something cheap).",
+      "tags": ["price", "alternatives", "question"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "shopping_012",
+      "de": "Das gefällt mir.",
+      "en": "I like this.",
+      "literal": "That pleases me.",
+      "usage": "Say you like something. Note the structure: the thing liked is the subject, not you.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das gefällt mir sehr gut!", "en": "I like this very much!"},
+        {"de": "Das Kleid gefällt mir, aber die Farbe nicht.", "en": "I like the dress, but not the colour."}
+      ],
+      "variations": [
+        {"de": "Das finde ich schön.", "en": "I find this nice. / I like this."},
+        {"de": "Das gefällt mir nicht.", "en": "I don't like this."}
+      ],
+      "related_ids": ["shopping_008"],
+      "grammar_note": "KEY PATTERN: gefallen works like 'to please'. 'Das gefällt mir' = literally 'That pleases me'. 'mir' is dative (to me). The item is the subject — so it's not 'Ich gefalle das'!",
+      "tags": ["preference", "opinion", "clothes"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "shopping_013",
+      "de": "Haben Sie eine Tüte?",
+      "en": "Do you have a bag?",
+      "literal": "Have you a bag?",
+      "usage": "Ask for a shopping bag. In Germany many shops charge for bags or don't provide them automatically.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Kann ich eine Tüte haben?", "en": "Can I have a bag?"},
+        {"de": "Ich habe meine eigene Tasche, danke.", "en": "I have my own bag, thanks."}
+      ],
+      "variations": [
+        {"de": "Kann ich eine Tasche haben?", "en": "Can I have a bag?"}
+      ],
+      "related_ids": ["shopping_009"],
+      "grammar_note": "die Tüte = plastic bag. die Tasche = bag/handbag. Both words work for shopping bags in everyday speech.",
+      "tags": ["bag", "shopping", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "shopping_014",
+      "de": "Ich möchte das zurückgeben.",
+      "en": "I'd like to return this.",
+      "literal": "I would-like that to-give-back.",
+      "usage": "Return an item. Have your receipt ready. German shops are obligated to exchange but not always to refund.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich möchte das umtauschen.", "en": "I'd like to exchange this."},
+        {"de": "Haben Sie den Kassenbon?", "en": "Do you have the receipt?"}
+      ],
+      "variations": [
+        {"de": "Ich möchte das umtauschen.", "en": "I'd like to exchange this."}
+      ],
+      "related_ids": ["shopping_008"],
+      "grammar_note": "zurückgeben = to give back/return (separable: 'gebe zurück'). möchte = would like (polite modal).",
+      "tags": ["return", "exchange", "purchase"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "shopping_015",
+      "de": "Was kostet das insgesamt?",
+      "en": "What does everything cost in total?",
+      "literal": "What costs that in-total?",
+      "usage": "Ask for the total when buying multiple items. Same as 'Was kostet alles zusammen?'",
+      "register": "neutral",
+      "examples": [
+        {"de": "Was kostet das insgesamt? — Das macht vierzig Euro.", "en": "What's the total? — That comes to forty euros."},
+        {"de": "Was kostet alles zusammen?", "en": "What does everything cost together?"}
+      ],
+      "variations": [
+        {"de": "Was kostet alles zusammen?", "en": "What does everything come to?"}
+      ],
+      "related_ids": ["shopping_009", "shopping_010"],
+      "grammar_note": "insgesamt = in total. zusammen = together. Both work in this context.",
+      "tags": ["price", "total", "payment"],
+      "level": "A1",
+      "difficulty": 1
+    }
+  ]
+}

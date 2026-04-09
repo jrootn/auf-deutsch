@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a1_language_course",
+  "title": "First Day in the Language Course",
+  "level": "A1",
+  "cover_emoji": "🗣️",
+  "situation": "A learner arrives in class, asks for repetition, and hears what homework to do.",
+  "focus": "classroom survival, repeat requests, homework details",
+  "estimated_minutes": 6,
+  "recommended_order": 35,
+  "related_pack_ids": ["classroom_study", "alphabet_spelling", "help_clarify"],
+  "tips": [
+    "At A1, listen first for the classroom task and the problem the learner has.",
+    "The key detail is often repeated with a simpler sentence after a question.",
+    "Focus on what needs to be done after class."
+  ],
+  "lines": [
+    {"speaker": "Lehrerin", "de": "Guten Morgen. Heute üben wir das Alphabet und stellen uns kurz vor.", "en": "Good morning. Today we are practising the alphabet and introducing ourselves briefly."},
+    {"speaker": "Du", "de": "Entschuldigung, ich habe das nicht verstanden. Können Sie das bitte wiederholen?", "en": "Excuse me, I did not understand that. Can you please repeat that?"},
+    {"speaker": "Lehrerin", "de": "Ja, natürlich. Zuerst buchstabieren wir unsere Namen.", "en": "Yes, of course. First we spell our names."},
+    {"speaker": "Du", "de": "Und was ist die Hausaufgabe?", "en": "And what is the homework?"},
+    {"speaker": "Lehrerin", "de": "Bitte machen Sie die Übung auf Seite zehn und schreiben Sie fünf Sätze.", "en": "Please do the exercise on page ten and write five sentences."}
+  ],
+  "questions": [
+    {
+      "question_de": "Was übt der Kurs heute zuerst?",
+      "question_en": "What is the course practising first today?",
+      "hint": "The answer comes in the first and third lines.",
+      "answer_de": "Zuerst üben sie das Alphabet und buchstabieren ihre Namen.",
+      "answer_en": "First they practise the alphabet and spell their names.",
+      "explanation": "The class focus is repeated more clearly after the learner asks again."
+    },
+    {
+      "question_de": "Warum fragt der Lernende noch einmal nach?",
+      "question_en": "Why does the learner ask again?",
+      "hint": "Listen for the repair phrase.",
+      "answer_de": "Weil er oder sie es nicht verstanden hat.",
+      "answer_en": "Because he or she did not understand it.",
+      "explanation": "The phrase 'Ich habe das nicht verstanden' signals the problem directly."
+    },
+    {
+      "question_de": "Was ist die Hausaufgabe?",
+      "question_en": "What is the homework?",
+      "hint": "The final line gives two tasks.",
+      "answer_de": "Die Übung auf Seite zehn machen und fünf Sätze schreiben.",
+      "answer_en": "Do the exercise on page ten and write five sentences.",
+      "explanation": "The homework includes one workbook task and one writing task."
+    }
+  ]
+}

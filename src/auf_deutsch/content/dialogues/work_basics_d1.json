@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "work_basics_d1",
+  "pack_id": "work_basics",
+  "title": "The new colleague",
+  "situation": "It's your first week at a German company. A colleague stops by your desk to introduce herself and ask how you're settling in.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Kollegin", "de": "Hallo! Ich bin Sandra. Ich arbeite hier seit drei Jahren — willkommen im Team!", "en": "Hello! I'm Sandra. I've been working here for three years — welcome to the team!"},
+    {"speaker": "Du", "de": "Danke! Ich bin seit Montag hier. Ich gewöhne mich noch an alles.", "en": "Thanks! I've been here since Monday. I'm still getting used to everything."},
+    {"speaker": "Kollegin", "de": "Das kenne ich! Brauchst du Hilfe mit dem System? Es ist etwas kompliziert am Anfang.", "en": "I know that feeling! Do you need help with the system? It's a bit complicated at first."},
+    {"speaker": "Du", "de": "Ja, gerne! Ich habe eine Frage — wo finde ich die Projektunterlagen?", "en": "Yes, please! I have a question — where do I find the project documents?"},
+    {"speaker": "Kollegin", "de": "Alles ist im gemeinsamen Laufwerk. Moment mal, ich zeige es dir kurz.", "en": "Everything is on the shared drive. Just a moment, I'll show you quickly."},
+    {"speaker": "Du", "de": "Super, vielen Dank! Du hast mir sehr geholfen.", "en": "Great, many thanks! You've helped me a lot."}
+  ],
+  "target_phrase_ids": ["work_basics_003", "work_basics_007", "work_basics_011", "work_basics_015"]
+}

@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "opinions_d1",
+  "pack_id": "opinions",
+  "title": "Talking about a film",
+  "situation": "You and a German friend have just watched the same film and are comparing your thoughts over coffee.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Freund", "de": "Na, wie fandest du den Film? Ich fand ihn ziemlich gut.", "en": "So, how did you find the film? I thought it was pretty good."},
+    {"speaker": "Du", "de": "Ehrlich gesagt fand ich ihn etwas langweilig. Ich bin anderer Meinung.", "en": "Honestly I found it a bit boring. I have a different opinion."},
+    {"speaker": "Freund", "de": "Wirklich? Was hat dir denn nicht gefallen?", "en": "Really? What didn't you like about it then?"},
+    {"speaker": "Du", "de": "Die Geschichte war zu langsam. Aber ich finde, die Schauspieler waren ausgezeichnet.", "en": "The story was too slow. But I think the actors were excellent."},
+    {"speaker": "Freund", "de": "Da hast du recht — die waren wirklich toll. Was würdest du lieber sehen?", "en": "You're right about that — they really were great. What would you rather watch?"},
+    {"speaker": "Du", "de": "Ich bevorzuge Komödien. Mir ist es wichtig, dass ich lache!", "en": "I prefer comedies. It's important to me that I laugh!"}
+  ],
+  "target_phrase_ids": ["opinions_003", "opinions_007", "opinions_010", "opinions_014"]
+}

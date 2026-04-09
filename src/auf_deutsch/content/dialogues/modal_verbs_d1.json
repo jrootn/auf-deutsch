@@ -1,0 +1,22 @@
+{
+  "dialogue_id": "modal_verbs_d1",
+  "pack_id": "modal_verbs",
+  "title": "Making a simple plan",
+  "situation": "Two friends decide what they can and want to do after work.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Lena", "de": "Kannst du heute Abend etwas machen?", "en": "Can you do something this evening?"},
+    {"speaker": "Omar", "de": "Ich kann, aber ich muss zuerst einkaufen.", "en": "I can, but I have to shop first."},
+    {"speaker": "Lena", "de": "Kein Problem. Wir könnten später essen gehen.", "en": "No problem. We could go out to eat later."},
+    {"speaker": "Omar", "de": "Gern. Ich möchte heute nicht kochen.", "en": "Gladly. I do not want to cook today."},
+    {"speaker": "Lena", "de": "Darf ich noch Sara fragen?", "en": "May I ask Sara as well?"},
+    {"speaker": "Omar", "de": "Ja, klar. Lass uns um sieben Uhr treffen.", "en": "Yes, of course. Let's meet at seven."}
+  ],
+  "target_phrase_ids": [
+    "modal_verbs_001",
+    "modal_verbs_002",
+    "modal_verbs_004",
+    "modal_verbs_005",
+    "modal_verbs_008"
+  ]
+}

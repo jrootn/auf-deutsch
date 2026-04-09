@@ -1,0 +1,47 @@
+{
+  "exercise_id": "a2_train_announcement",
+  "title": "Platform Change Announcement",
+  "level": "A2",
+  "cover_emoji": "📢",
+  "situation": "A public station announcement explains a delay and a platform change.",
+  "focus": "public announcements, delays, platform changes, key information extraction",
+  "estimated_minutes": 7,
+  "recommended_order": 140,
+  "related_pack_ids": ["travel_problems_a2", "transport"],
+  "tips": [
+    "In announcements, focus on the train, the problem, and the new platform.",
+    "The most important information often comes after words like Achtung or bitte beachten Sie.",
+    "Do not try to catch every word first. Catch action, place, and time."
+  ],
+  "lines": [
+    {"speaker": "Ansage", "de": "Achtung auf Gleis sechs. Der Regionalexpress nach Köln hat wegen einer technischen Störung etwa fünfzehn Minuten Verspätung.", "en": "Attention on platform six. The regional express to Cologne is about fifteen minutes late because of a technical problem."},
+    {"speaker": "Ansage", "de": "Bitte beachten Sie außerdem: Das Gleis hat sich geändert.", "en": "Please also note: the platform has changed."},
+    {"speaker": "Ansage", "de": "Der Zug fährt heute abweichend von Gleis neun ab.", "en": "Today the train departs exceptionally from platform nine."}
+  ],
+  "questions": [
+    {
+      "question_de": "Welches Problem hat der Zug?",
+      "question_en": "What problem does the train have?",
+      "hint": "Listen for the word after the destination.",
+      "answer_de": "Der Zug hat etwa fünfzehn Minuten Verspätung.",
+      "answer_en": "The train is about fifteen minutes late.",
+      "explanation": "The delay is the first key message before the platform update."
+    },
+    {
+      "question_de": "Was hat sich geändert?",
+      "question_en": "What has changed?",
+      "hint": "The second line says it directly.",
+      "answer_de": "Das Gleis hat sich geändert.",
+      "answer_en": "The platform has changed.",
+      "explanation": "This is a classic station announcement phrase at A2."
+    },
+    {
+      "question_de": "Von welchem Gleis fährt der Zug jetzt ab?",
+      "question_en": "From which platform does the train now depart?",
+      "hint": "The final number is the new platform.",
+      "answer_de": "Der Zug fährt jetzt von Gleis neun ab.",
+      "answer_en": "The train now departs from platform nine.",
+      "explanation": "The new platform is the practical detail the traveller needs."
+    }
+  ]
+}

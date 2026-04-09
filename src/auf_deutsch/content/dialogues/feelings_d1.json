@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "feelings_d1",
+  "pack_id": "feelings",
+  "title": "A friend checks in",
+  "situation": "Your German flatmate notices you look tired and a bit down. She comes to check how you're doing.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Mitbewohnerin", "de": "Hey, alles okay bei dir? Du siehst müde aus.", "en": "Hey, is everything okay? You look tired."},
+    {"speaker": "Du", "de": "Ehrlich gesagt — es geht mir nicht gut. Ich bin krank und total erschöpft.", "en": "Honestly — I'm not doing well. I'm ill and completely exhausted."},
+    {"speaker": "Mitbewohnerin", "de": "Oh nein, das tut mir leid! Hast du Hunger? Ich koche etwas.", "en": "Oh no, I'm sorry to hear that! Are you hungry? I'll cook something."},
+    {"speaker": "Du", "de": "Ja, ich bin hungrig. Das ist sehr nett von dir, danke!", "en": "Yes, I'm hungry. That's very kind of you, thank you!"},
+    {"speaker": "Mitbewohnerin", "de": "Kein Problem! Mir ist auch kalt heute — machen wir das Fenster zu?", "en": "No problem! I'm cold today too — shall we close the window?"},
+    {"speaker": "Du", "de": "Ja, bitte! Das macht mir Spaß — wir kochen zusammen!", "en": "Yes, please! I enjoy it — we're cooking together!"}
+  ],
+  "target_phrase_ids": ["feelings_001", "feelings_005", "feelings_004", "feelings_002", "feelings_003", "feelings_011"]
+}

@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a2_bank_card_problem",
+  "title": "Card Problem at the Bank",
+  "level": "A2",
+  "cover_emoji": "🏦",
+  "situation": "A customer says the bank card is not working and asks what to do next.",
+  "focus": "bank help, cash withdrawal, checking details",
+  "estimated_minutes": 7,
+  "recommended_order": 158,
+  "related_pack_ids": ["payments_bank_post_a2", "public_services_a2", "everyday_verbs_a2"],
+  "tips": [
+    "Listen for the concrete problem first, then the next step the employee suggests.",
+    "Bank conversations often include identity checks or account details.",
+    "The final line often tells you what the customer can do immediately."
+  ],
+  "lines": [
+    {"speaker": "Du", "de": "Guten Morgen. Meine Karte funktioniert seit gestern nicht mehr.", "en": "Good morning. My card has not been working since yesterday."},
+    {"speaker": "Mitarbeiter", "de": "Haben Sie heute schon versucht, Geld abzuheben oder mit Karte zu bezahlen?", "en": "Have you already tried withdrawing cash or paying by card today?"},
+    {"speaker": "Du", "de": "Ja, beides. Am Automaten und im Supermarkt hat es nicht geklappt.", "en": "Yes, both. It did not work at the machine or in the supermarket."},
+    {"speaker": "Mitarbeiter", "de": "Dann überprüfen wir zuerst Ihre Daten und bestellen bei Bedarf eine neue Karte.", "en": "Then we will first check your details and order a new card if necessary."},
+    {"speaker": "Du", "de": "Kann ich heute trotzdem Geld abheben?", "en": "Can I still withdraw money today?"},
+    {"speaker": "Mitarbeiter", "de": "Ja, am Schalter geht das mit Ihrem Ausweis.", "en": "Yes, you can do that at the counter with your ID."}
+  ],
+  "questions": [
+    {
+      "question_de": "Seit wann funktioniert die Karte nicht mehr?",
+      "question_en": "Since when has the card stopped working?",
+      "hint": "The first line gives the time phrase.",
+      "answer_de": "Seit gestern funktioniert die Karte nicht mehr.",
+      "answer_en": "The card has not been working since yesterday.",
+      "explanation": "This is the key problem detail the customer reports immediately."
+    },
+    {
+      "question_de": "Was macht der Mitarbeiter zuerst?",
+      "question_en": "What does the employee do first?",
+      "hint": "It is not ordering the new card yet.",
+      "answer_de": "Er überprüft zuerst die Daten.",
+      "answer_en": "He first checks the details.",
+      "explanation": "The employee starts with verification before any replacement action."
+    },
+    {
+      "question_de": "Wie kann die Person heute trotzdem Geld bekommen?",
+      "question_en": "How can the person still get money today?",
+      "hint": "Listen for the location and the required document.",
+      "answer_de": "Am Schalter mit dem Ausweis.",
+      "answer_en": "At the counter with the ID card.",
+      "explanation": "The practical immediate solution comes in the last line."
+    }
+  ]
+}

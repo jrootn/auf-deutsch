@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a2_team_meeting",
+  "title": "Short Team Meeting",
+  "level": "A2",
+  "cover_emoji": "💼",
+  "situation": "A colleague explains a schedule change during a short meeting.",
+  "focus": "work updates, reasons, and timing",
+  "estimated_minutes": 7,
+  "recommended_order": 120,
+  "related_pack_ids": ["work_basics", "making_plans", "phone_texting"],
+  "tips": [
+    "Follow the timeline: first the old plan, then the change, then the reason.",
+    "A2 listening often hides the main point inside a longer sentence.",
+    "Notice who has to do what next."
+  ],
+  "lines": [
+    {"speaker": "Kollegin", "de": "Ich wollte euch nur kurz sagen, dass der Termin mit dem Kunden verschoben wurde.", "en": "I just wanted to tell you briefly that the appointment with the client has been moved."},
+    {"speaker": "Kollege", "de": "Auf wann denn?", "en": "To when?"},
+    {"speaker": "Kollegin", "de": "Auf Donnerstag um halb elf, weil der Kunde morgen nicht in der Stadt ist.", "en": "To Thursday at half past ten, because the client is not in town tomorrow."},
+    {"speaker": "Du", "de": "Gut zu wissen. Soll ich dann die Unterlagen erst am Mittwoch schicken?", "en": "Good to know. Should I then send the documents only on Wednesday?"},
+    {"speaker": "Kollegin", "de": "Ja, das reicht. Dann sind die Infos noch aktuell.", "en": "Yes, that is enough. Then the information will still be current."}
+  ],
+  "questions": [
+    {
+      "question_de": "Was wurde geändert?",
+      "question_en": "What was changed?",
+      "hint": "The key noun appears in the first line.",
+      "answer_de": "Der Termin mit dem Kunden wurde verschoben.",
+      "answer_en": "The appointment with the client was moved.",
+      "explanation": "The first line gives the central update before the details."
+    },
+    {
+      "question_de": "Wann findet der Termin jetzt statt?",
+      "question_en": "When does the appointment take place now?",
+      "hint": "Listen for both day and time after 'Auf wann denn?'",
+      "answer_de": "Er ist jetzt am Donnerstag um halb elf.",
+      "answer_en": "It is now on Thursday at 10:30.",
+      "explanation": "'halb elf' means 10:30, not 11:30."
+    },
+    {
+      "question_de": "Warum reicht Mittwoch für die Unterlagen?",
+      "question_en": "Why is Wednesday enough for the documents?",
+      "hint": "The final line gives the reason.",
+      "answer_de": "Weil die Informationen dann noch aktuell sind.",
+      "answer_en": "Because the information will still be current then.",
+      "explanation": "The answer uses a practical work reason, not just the new date."
+    }
+  ]
+}

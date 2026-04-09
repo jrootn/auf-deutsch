@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "directions_basics_d1",
+  "pack_id": "directions_basics",
+  "title": "Finding the pharmacy",
+  "situation": "You ask a passer-by how to get to a pharmacy.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Du", "de": "Entschuldigung, wie komme ich zur Apotheke?", "en": "Excuse me, how do I get to the pharmacy?"},
+    {"speaker": "Passant", "de": "Gehen Sie geradeaus.", "en": "Go straight ahead."},
+    {"speaker": "Passant", "de": "An der Ampel links und dann rechts.", "en": "Left at the traffic light and then right."},
+    {"speaker": "Du", "de": "Ist es weit?", "en": "Is it far?"},
+    {"speaker": "Passant", "de": "Nein, es ist neben dem Supermarkt.", "en": "No, it is next to the supermarket."},
+    {"speaker": "Du", "de": "Danke schön!", "en": "Thank you very much!"}
+  ],
+  "target_phrase_ids": ["directions_basics_008", "directions_basics_001", "directions_basics_004", "directions_basics_003", "directions_basics_007", "directions_basics_006"]
+}

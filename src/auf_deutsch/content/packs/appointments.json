@@ -1,0 +1,413 @@
+{
+  "pack_id": "appointments",
+  "pack_name": "Appointments",
+  "level": "A2",
+  "situation": "Making, changing, and cancelling appointments at a doctor, office, salon, or with friends",
+  "cover_emoji": "📅",
+  "phrases": [
+    {
+      "id": "appointments_001",
+      "de": "Ich möchte einen Termin vereinbaren.",
+      "en": "I'd like to make an appointment.",
+      "literal": "I would-like an appointment to-arrange.",
+      "usage": "The standard opener for making any appointment — doctor, dentist, hairdresser, office.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Guten Tag, ich möchte einen Termin beim Arzt vereinbaren.", "en": "Good day, I'd like to make an appointment with the doctor."},
+        {"de": "Ich würde gerne einen Termin für nächste Woche vereinbaren.", "en": "I'd like to make an appointment for next week."}
+      ],
+      "variations": [
+        {"de": "Ich hätte gerne einen Termin.", "en": "I'd like an appointment. (slightly more casual)"},
+        {"de": "Kann ich einen Termin haben?", "en": "Can I have an appointment?"}
+      ],
+      "related_ids": ["appointments_002", "appointments_006"],
+      "grammar_note": "vereinbaren = to arrange/agree upon. 'möchte' = would like (polite form of mögen). 'einen Termin vereinbaren' is the standard phrase — more formal than 'einen Termin machen'.",
+      "tags": ["appointment", "making", "opener"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_002",
+      "de": "Wann wäre es möglich?",
+      "en": "When would it be possible?",
+      "literal": "When would it be possible?",
+      "usage": "Politely ask for available times. 'wäre' (subjunctive) is softer than 'ist'. Very natural in formal settings.",
+      "register": "polite/formal",
+      "examples": [
+        {"de": "Wann wäre der nächste freie Termin?", "en": "When would be the next available appointment?"},
+        {"de": "Wann wäre es Ihnen recht?", "en": "When would be convenient for you?"}
+      ],
+      "variations": [
+        {"de": "Wann haben Sie noch frei?", "en": "When do you still have availability?"}
+      ],
+      "related_ids": ["appointments_001", "appointments_019"],
+      "grammar_note": "'wäre' = would be (Konjunktiv II of 'sein'). Konjunktiv II is used for politeness and hypotheticals. 'wäre es möglich?' = would it be possible? is a very polite construction.",
+      "tags": ["scheduling", "polite", "availability"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_003",
+      "de": "Passt es Ihnen am Dienstag?",
+      "en": "Does Tuesday suit you?",
+      "literal": "Fits it you on Tuesday?",
+      "usage": "Suggest a specific day. 'passen' for schedules is more natural than 'funktionieren'.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Passt es Ihnen am Dienstagvormittag?", "en": "Does Tuesday morning suit you?"},
+        {"de": "Ja, Dienstag passt gut.", "en": "Yes, Tuesday works well."}
+      ],
+      "variations": [
+        {"de": "Wie sieht es bei Ihnen am Dienstag aus?", "en": "How does Tuesday look for you?"}
+      ],
+      "related_ids": ["appointments_004", "appointments_016"],
+      "grammar_note": "passen = to suit/fit (for schedules). 'Passt es Ihnen?' = Does it suit you? (formal). 'Passt dir?' = Does it suit you? (casual). 'Ihnen' is dative formal 'you'.",
+      "tags": ["scheduling", "suggestion", "day"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_004",
+      "de": "Leider kann ich da nicht.",
+      "en": "Unfortunately I can't make it then.",
+      "literal": "Unfortunately can I there not.",
+      "usage": "Decline a suggested time. Short, clear, and polite. Follow up with an alternative.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Leider kann ich da nicht — haben Sie etwas später?", "en": "Unfortunately I can't then — do you have something later?"},
+        {"de": "Dienstag passt mir leider nicht.", "en": "Unfortunately Tuesday doesn't work for me."}
+      ],
+      "variations": [
+        {"de": "Das passt mir leider nicht.", "en": "That unfortunately doesn't suit me."}
+      ],
+      "related_ids": ["appointments_003", "appointments_005"],
+      "grammar_note": "'leider' = unfortunately. 'da nicht können' = can't make it then ('da' refers to the time just mentioned). Very German: the modal verb 'kann' comes second.",
+      "tags": ["declining", "unavailable", "polite"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_005",
+      "de": "Könnten wir es auf nächste Woche verschieben?",
+      "en": "Could we move it to next week?",
+      "literal": "Could we it to next week shift?",
+      "usage": "Propose rescheduling. Polite and solution-focused.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Könnten wir es auf Donnerstag verschieben?", "en": "Could we move it to Thursday?"},
+        {"de": "Ich müsste den Termin leider verschieben.", "en": "I would unfortunately need to reschedule the appointment."}
+      ],
+      "variations": [
+        {"de": "Können wir einen neuen Termin finden?", "en": "Can we find a new time?"}
+      ],
+      "related_ids": ["appointments_007", "appointments_008"],
+      "grammar_note": "verschieben = to postpone/move (inseparable). 'könnten' = could (Konjunktiv II). 'auf nächste Woche' = to next week (accusative after 'auf' for movement in time).",
+      "tags": ["rescheduling", "polite", "request"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_006",
+      "de": "Um wie viel Uhr soll es sein?",
+      "en": "What time should it be?",
+      "literal": "At how much clock shall it be?",
+      "usage": "Ask what time is preferred. 'soll' = should/shall — asking about the other person's preference.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wann soll der Termin sein?", "en": "When should the appointment be?"},
+        {"de": "Um neun Uhr morgens, wenn das geht.", "en": "At nine in the morning, if that's okay."}
+      ],
+      "variations": [
+        {"de": "Welche Uhrzeit passt Ihnen?", "en": "What time suits you?"}
+      ],
+      "related_ids": ["appointments_003"],
+      "grammar_note": "'soll' = should/shall (modal verb expressing expectation or arrangement). 'Um wie viel Uhr' = at what time (literally 'at how much clock').",
+      "tags": ["time", "scheduling", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_007",
+      "de": "Ich muss leider absagen.",
+      "en": "I'm afraid I have to cancel.",
+      "literal": "I must unfortunately cancel.",
+      "usage": "Cancel an appointment. 'absagen' = to cancel (a meeting/appointment specifically). Always soften with 'leider'.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Ich muss unseren Termin leider absagen — kann ich einen neuen Termin machen?", "en": "I'm afraid I have to cancel our appointment — can I make a new one?"},
+        {"de": "Ich sage leider ab.", "en": "I'm afraid I'm cancelling. (separable form)"}
+      ],
+      "variations": [
+        {"de": "Ich kann leider nicht kommen.", "en": "I'm afraid I can't come."}
+      ],
+      "related_ids": ["appointments_005", "appointments_008"],
+      "grammar_note": "absagen = to cancel (separable: 'sage ab'). Use for appointments and invitations. 'kündigen' = to cancel a contract/membership (different word!). 'stornieren' = to cancel a booking (hotel, flight).",
+      "tags": ["cancellation", "polite", "essential"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_008",
+      "de": "Darf ich den Termin verschieben?",
+      "en": "May I reschedule the appointment?",
+      "literal": "May I the appointment shift?",
+      "usage": "Politely request to move an appointment. 'dürfen' (may) is more formal/polite than 'können' (can).",
+      "register": "polite",
+      "examples": [
+        {"de": "Ich müsste den Termin leider verschieben — wäre das möglich?", "en": "I would unfortunately need to reschedule — would that be possible?"},
+        {"de": "Können wir den Termin verlegen?", "en": "Can we move the appointment? (verlegen = to move to another time)"}
+      ],
+      "variations": [
+        {"de": "Kann ich den Termin ändern?", "en": "Can I change the appointment?"}
+      ],
+      "related_ids": ["appointments_005", "appointments_007"],
+      "grammar_note": "'dürfen' = may/be allowed to. More polite than 'können'. 'Darf ich...?' = May I...? is a very respectful way to make a request.",
+      "tags": ["rescheduling", "polite", "request"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_009",
+      "de": "Ich bestätige den Termin.",
+      "en": "I'm confirming the appointment.",
+      "literal": "I confirm the appointment.",
+      "usage": "Confirm an appointment by email or phone. Standard and professional.",
+      "register": "formal/neutral",
+      "examples": [
+        {"de": "Ich bestätige hiermit unseren Termin am Freitag.", "en": "I hereby confirm our appointment on Friday."},
+        {"de": "Ich bestätige kurz: Wir treffen uns am Donnerstag um drei.", "en": "Just to confirm: we're meeting Thursday at three."}
+      ],
+      "variations": [
+        {"de": "Der Termin ist bestätigt.", "en": "The appointment is confirmed."},
+        {"de": "Alles klar, bis dann!", "en": "All good, see you then!"}
+      ],
+      "related_ids": ["appointments_020"],
+      "grammar_note": "bestätigen = to confirm (inseparable). 'hiermit bestätige ich' = I hereby confirm — used in formal written contexts.",
+      "tags": ["confirmation", "formal", "follow-up"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_010",
+      "de": "Wo sollen wir uns treffen?",
+      "en": "Where should we meet?",
+      "literal": "Where shall we ourselves meet?",
+      "usage": "Agree on a meeting place. Very common when making plans.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Wo sollen wir uns treffen? Am Eingang oder drinnen?", "en": "Where should we meet? At the entrance or inside?"},
+        {"de": "Treffen wir uns am Hauptbahnhof?", "en": "Shall we meet at the main station?"}
+      ],
+      "variations": [
+        {"de": "Wo treffen wir uns?", "en": "Where are we meeting?"}
+      ],
+      "related_ids": ["appointments_011"],
+      "grammar_note": "'sich treffen' = to meet (reflexive). 'uns treffen' = meet each other (uns = dative/accusative reflexive for wir). 'sollen' = should (expresses arrangement/expectation).",
+      "tags": ["location", "meeting", "planning"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_011",
+      "de": "Können Sie mir Ihre Adresse schicken?",
+      "en": "Can you send me your address?",
+      "literal": "Can you to-me your address send?",
+      "usage": "Ask for an address when visiting someone or a new place. Works by text, email, or on the phone.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Können Sie mir kurz die Adresse schicken?", "en": "Can you quickly send me the address?"},
+        {"de": "Wie ist die genaue Adresse?", "en": "What's the exact address?"}
+      ],
+      "variations": [
+        {"de": "Wie ist Ihre Adresse?", "en": "What is your address?"}
+      ],
+      "related_ids": ["appointments_010"],
+      "grammar_note": "Double dative: 'mir' (to me) and 'Ihre' (your). 'Können Sie mir X schicken?' = Can you send me X? — a very useful pattern.",
+      "tags": ["address", "logistics", "practical"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_012",
+      "de": "Ich komme pünktlich.",
+      "en": "I'll be on time.",
+      "literal": "I come punctually.",
+      "usage": "Promise punctuality. Germans take being on time very seriously — this reassurance matters.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Keine Sorge, ich komme pünktlich.", "en": "Don't worry, I'll be on time."},
+        {"de": "Ich bin immer pünktlich!", "en": "I'm always on time!"}
+      ],
+      "variations": [
+        {"de": "Ich bin pünktlich da.", "en": "I'll be there on time."}
+      ],
+      "related_ids": ["appointments_013"],
+      "grammar_note": "pünktlich = on time/punctual (adjective/adverb). In Germany, arriving 5 minutes early IS being on time. Arriving on the dot of the agreed time can already be considered slightly late in formal contexts.",
+      "tags": ["punctuality", "culture", "promise"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_013",
+      "de": "Ich werde mich wahrscheinlich etwas verspäten.",
+      "en": "I'll probably be a little late.",
+      "literal": "I will myself probably something be-late.",
+      "usage": "Warn that you're running late. Always better to say this early — Germans do not appreciate unexplained lateness.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Der Zug hat Verspätung — ich komme etwa zehn Minuten später.", "en": "The train is delayed — I'll come about ten minutes later."},
+        {"de": "Tut mir leid, ich verspäte mich.", "en": "Sorry, I'm running late."}
+      ],
+      "variations": [
+        {"de": "Ich komme ein bisschen später.", "en": "I'll come a little later."},
+        {"de": "Ich bin leider etwas im Rückstand.", "en": "I'm unfortunately running a bit behind."}
+      ],
+      "related_ids": ["appointments_012"],
+      "grammar_note": "sich verspäten = to be late / to run late (reflexive). 'Ich verspäte mich' = I'm running late. 'Verspätung haben' = to be delayed (for transport).",
+      "tags": ["punctuality", "apology", "running late"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_014",
+      "de": "Soll ich einen Tisch reservieren?",
+      "en": "Shall I reserve a table?",
+      "literal": "Shall I a table reserve?",
+      "usage": "Offer to make a reservation. 'soll ich?' = shall I? — offering to take action.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Soll ich für Donnerstagabend einen Tisch reservieren?", "en": "Shall I reserve a table for Thursday evening?"},
+        {"de": "Ich habe schon reserviert — für drei Personen.", "en": "I've already reserved — for three people."}
+      ],
+      "variations": [
+        {"de": "Ich mache eine Reservierung.", "en": "I'll make a reservation."}
+      ],
+      "related_ids": ["appointments_015"],
+      "grammar_note": "'soll ich?' = shall I? (offering to do something for the other person). 'sollen' expresses expectation or offer. reservieren = to reserve (straightforward, same root as English).",
+      "tags": ["restaurant", "reservation", "planning"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_015",
+      "de": "Für wie viele Personen?",
+      "en": "For how many people?",
+      "literal": "For how many persons?",
+      "usage": "The question you'll hear when booking a table or a room. Also useful to ask it yourself.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Für wie viele Personen ist die Reservierung?", "en": "For how many people is the reservation?"},
+        {"de": "Für zwei Personen, bitte.", "en": "For two people, please."}
+      ],
+      "variations": [
+        {"de": "Wie viele sind Sie?", "en": "How many of you are there?"}
+      ],
+      "related_ids": ["appointments_014"],
+      "grammar_note": "'für' + accusative. 'Personen' = persons (formal plural). In everyday speech: 'für zwei Leute' (Leute = people, more casual than Personen).",
+      "tags": ["reservation", "numbers", "restaurant"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_016",
+      "de": "Haben Sie am Mittwochabend Zeit?",
+      "en": "Are you free on Wednesday evening?",
+      "literal": "Have you on Wednesday-evening time?",
+      "usage": "Ask if someone is available on a specific day/time. Natural and direct.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Haben Sie nächsten Dienstag Zeit?", "en": "Are you free next Tuesday?"},
+        {"de": "Wann hast du diese Woche Zeit?", "en": "When are you free this week? (casual)"}
+      ],
+      "variations": [
+        {"de": "Sind Sie am Mittwoch frei?", "en": "Are you free on Wednesday?"}
+      ],
+      "related_ids": ["appointments_003"],
+      "grammar_note": "Zeit haben = to have time. 'Haben Sie Zeit?' = Are you free? / Do you have time? German compounds time of day with day: Mittwochabend, Montagvormittag, Dienstagmittag.",
+      "tags": ["availability", "scheduling", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "appointments_017",
+      "de": "Ich trage das in meinen Kalender ein.",
+      "en": "I'll put that in my calendar.",
+      "literal": "I carry that into my calendar in.",
+      "usage": "Confirm you're adding something to your calendar. Shows you're organised and reliable.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Einen Moment, ich trage das schnell ein.", "en": "One moment, I'll quickly add that."},
+        {"de": "Ist der Termin schon im Kalender?", "en": "Is the appointment already in the calendar?"}
+      ],
+      "variations": [
+        {"de": "Ich merke mir das.", "en": "I'll make a note of that / I'll remember that."}
+      ],
+      "related_ids": ["appointments_009"],
+      "grammar_note": "eintragen = to enter/record (separable: 'trage...ein'). 'in meinen Kalender' = into my calendar (accusative after movement verb 'eintragen').",
+      "tags": ["calendar", "organisation", "confirm"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_018",
+      "de": "Können Sie mich kurz vorher erinnern?",
+      "en": "Can you briefly remind me beforehand?",
+      "literal": "Can you me briefly before-that remind?",
+      "usage": "Ask for a reminder. Very useful and shows self-awareness about needing a nudge.",
+      "register": "polite/casual",
+      "examples": [
+        {"de": "Kannst du mich am Tag vorher erinnern?", "en": "Can you remind me the day before?"},
+        {"de": "Ich erinnere Sie rechtzeitig!", "en": "I'll remind you in good time!"}
+      ],
+      "variations": [
+        {"de": "Kannst du mir kurz Bescheid geben?", "en": "Can you give me a quick heads-up?"}
+      ],
+      "related_ids": ["appointments_009"],
+      "grammar_note": "erinnern = to remind. 'jemanden erinnern' = to remind someone. 'vorher' = beforehand/in advance. 'Bescheid geben' = to let someone know / give notice.",
+      "tags": ["reminder", "helpful", "request"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_019",
+      "de": "Wann wäre Ihr nächster freier Termin?",
+      "en": "When would be your next available appointment?",
+      "literal": "When would be your next free appointment?",
+      "usage": "Ask when the next slot is — at a doctor, dentist, or any service provider.",
+      "register": "polite/formal",
+      "examples": [
+        {"de": "Leider ist diese Woche schon alles belegt — wann wäre der nächste Termin?", "en": "Unfortunately this week is already fully booked — when would be the next appointment?"},
+        {"de": "Der nächste freie Termin wäre erst in drei Wochen.", "en": "The next available appointment wouldn't be until three weeks from now."}
+      ],
+      "variations": [
+        {"de": "Wann haben Sie den nächsten freien Platz?", "en": "When do you have the next free slot?"}
+      ],
+      "related_ids": ["appointments_001", "appointments_002"],
+      "grammar_note": "'wäre' = would be (Konjunktiv II). 'frei' = free/available. 'belegt' = occupied/booked. 'erst' = not until (in time context: 'erst in drei Wochen' = not until three weeks).",
+      "tags": ["availability", "formal", "medical"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "appointments_020",
+      "de": "Alles bestätigt — wir sehen uns dann!",
+      "en": "All confirmed — see you then!",
+      "literal": "Everything confirmed — we see ourselves then!",
+      "usage": "Wrap up an appointment conversation on a friendly note. Casual and warm.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Super, alles klar! Wir sehen uns am Donnerstag.", "en": "Great, all sorted! We'll see each other Thursday."},
+        {"de": "Bestätigt! Bis dann!", "en": "Confirmed! Until then!"}
+      ],
+      "variations": [
+        {"de": "Super, bis dann!", "en": "Great, see you then!"},
+        {"de": "Wir sehen uns.", "en": "See you. / We'll see each other."}
+      ],
+      "related_ids": ["appointments_009"],
+      "grammar_note": "'wir sehen uns' = we'll see each other (reflexive: uns = each other). One of the most natural German farewells when you have a set date. 'Bis dann!' = Until then!",
+      "tags": ["farewell", "confirmation", "friendly"],
+      "level": "A2",
+      "difficulty": 1
+    }
+  ]
+}

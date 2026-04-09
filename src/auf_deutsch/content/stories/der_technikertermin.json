@@ -1,0 +1,70 @@
+{
+  "story_id": "der_technikertermin",
+  "title_de": "Der Technikertermin",
+  "title_en": "The Technician Appointment",
+  "level": "A2",
+  "pack_ids": ["housing_services", "verb_patterns_a2", "phone_texting"],
+  "situation": "Seda waits for a technician and has to coordinate with her landlord and her neighbour.",
+  "cover_emoji": "🔧",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "Seit drei Tagen funktioniert Sedas Internetanschluss nicht mehr. Sie arbeitet zwei Tage pro Woche von zu Hause, deshalb ist das Problem für sie wirklich wichtig. Gleich am Montag schreibt sie dem Vermieter eine Nachricht und bittet um Hilfe.",
+      "en": "Seda's internet connection has not been working for three days. She works from home two days a week, so the problem is really important for her. Right on Monday she writes a message to the landlord and asks for help.",
+      "highlighted_phrases": [
+        {"phrase_id": "housing_services_006", "de": "Internetanschluss"},
+        {"phrase_id": "verb_patterns_a2_011", "de": "bittet um"}
+      ]
+    },
+    {
+      "de": "Der Vermieter antwortet schnell. Ein Techniker kann am Mittwoch zwischen acht und zwölf Uhr kommen. Seda freut sich auf eine schnelle Lösung und sagt sofort zu. Zur Sicherheit nimmt sie an diesem Vormittag an keinem anderen Termin teil.",
+      "en": "The landlord replies quickly. A technician can come on Wednesday between eight and twelve. Seda looks forward to a quick solution and agrees immediately. To be safe, she does not take part in any other appointment that morning.",
+      "highlighted_phrases": [
+        {"phrase_id": "housing_services_007", "de": "Techniker"},
+        {"phrase_id": "verb_patterns_a2_003", "de": "freut sich auf"},
+        {"phrase_id": "verb_patterns_a2_007", "de": "nimmt sie an"}
+      ]
+    },
+    {
+      "de": "Am Mittwoch wartet Seda zu Hause auf den Techniker. Um elf Uhr ist noch niemand da. Sie ruft bei der Firma an und möchte sich über die lange Wartezeit beschweren. Die Mitarbeiterin erklärt höflich, dass alles vom Verkehr abhängt.",
+      "en": "On Wednesday Seda waits at home for the technician. At eleven o'clock nobody is there yet. She calls the company and wants to complain about the long wait. The employee explains politely that everything depends on the traffic.",
+      "highlighted_phrases": [
+        {"phrase_id": "verb_patterns_a2_001", "de": "wartet"},
+        {"phrase_id": "verb_patterns_a2_010", "de": "beschweren"},
+        {"phrase_id": "verb_patterns_a2_008", "de": "vom Verkehr abhängt"}
+      ]
+    },
+    {
+      "de": "Schließlich kommt der Techniker kurz vor zwölf. Nach zwanzig Minuten ist die Reparatur fertig. Seda bedankt sich, schickt dem Vermieter noch eine kurze Nachricht und kann am Nachmittag wieder normal arbeiten.",
+      "en": "Finally the technician comes shortly before twelve. After twenty minutes the repair is finished. Seda thanks him, sends the landlord a short message, and can work normally again in the afternoon.",
+      "highlighted_phrases": [
+        {"phrase_id": "housing_services_008", "de": "Reparatur"},
+        {"phrase_id": "core_verbs_001", "de": "arbeiten"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Verkehr", "en": "traffic", "note": "A very common explanation for delays in daily German."},
+    {"de": "zusage", "en": "acceptance / confirmation", "note": "Related to zusagen, useful in appointment language."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Warum ist der kaputte Internetanschluss für Seda so wichtig?",
+      "question_en": "Why is the broken internet connection so important for Seda?",
+      "answer_de": "Weil sie zwei Tage pro Woche von zu Hause arbeitet.",
+      "answer_en": "Because she works from home two days a week."
+    },
+    {
+      "question_de": "Was macht Seda, als der Techniker um elf Uhr noch nicht da ist?",
+      "question_en": "What does Seda do when the technician is still not there at eleven?",
+      "answer_de": "Sie ruft bei der Firma an und möchte sich über die Wartezeit beschweren.",
+      "answer_en": "She calls the company and wants to complain about the waiting time."
+    },
+    {
+      "question_de": "Wie endet die Geschichte?",
+      "question_en": "How does the story end?",
+      "answer_de": "Der Techniker kommt noch, macht die Reparatur fertig, und Seda kann wieder arbeiten.",
+      "answer_en": "The technician still comes, finishes the repair, and Seda can work again."
+    }
+  ]
+}

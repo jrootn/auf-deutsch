@@ -1,0 +1,15 @@
+{
+  "dialogue_id": "math_basics_d1",
+  "pack_id": "math_basics",
+  "title": "Checking a discount",
+  "situation": "You and a friend are looking at a sale sign and working out the final price.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Freundin", "de": "Hier steht: fünfzig Prozent Rabatt.", "en": "It says here: fifty percent discount."},
+    {"speaker": "Du", "de": "Okay. Wie viel ist vierzig Euro minus fünfzig Prozent?", "en": "Okay. How much is forty euros minus fifty percent?"},
+    {"speaker": "Freundin", "de": "Warte, ich nehme den Taschenrechner.", "en": "Wait, I'll get the calculator."},
+    {"speaker": "Du", "de": "Das Ergebnis ist zwanzig Euro.", "en": "The result is twenty euros."},
+    {"speaker": "Freundin", "de": "Super, dann kaufen wir es.", "en": "Great, then we'll buy it."}
+  ],
+  "target_phrase_ids": ["math_basics_008", "math_basics_007", "math_basics_009", "math_basics_010"]
+}

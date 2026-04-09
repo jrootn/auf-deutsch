@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "family_basics_d1",
+  "pack_id": "family_basics",
+  "title": "Showing family photos",
+  "situation": "A colleague asks about the people in your phone photos.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Kollegin", "de": "Wer ist das auf dem Foto?", "en": "Who is that in the photo?"},
+    {"speaker": "Du", "de": "Das ist meine Mutter. Und das ist mein Vater.", "en": "That is my mother. And that is my father."},
+    {"speaker": "Kollegin", "de": "Hast du Geschwister?", "en": "Do you have siblings?"},
+    {"speaker": "Du", "de": "Ja, ich habe eine Schwester und einen Bruder.", "en": "Yes, I have a sister and a brother."},
+    {"speaker": "Kollegin", "de": "Schön! Besuchst du deine Familie oft?", "en": "Nice! Do you visit your family often?"},
+    {"speaker": "Du", "de": "Ja, ich besuche meine Familie am Wochenende.", "en": "Yes, I visit my family at the weekend."}
+  ],
+  "target_phrase_ids": ["family_basics_001", "family_basics_002", "family_basics_003", "family_basics_004", "family_basics_010"]
+}

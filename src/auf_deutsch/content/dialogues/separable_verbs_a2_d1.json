@@ -1,0 +1,25 @@
+{
+  "dialogue_id": "separable_verbs_a2_d1",
+  "pack_id": "separable_verbs_a2",
+  "title": "Messages and errands",
+  "situation": "Two friends coordinate a pickup, a call, and a cancelled appointment.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Sami", "de": "Kannst du mich später zurückrufen? Ich steige gerade in den Zug ein.", "en": "Can you call me back later? I am just getting on the train."},
+    {"speaker": "Nina", "de": "Klar. Soll ich auch das Paket für dich abholen?", "en": "Sure. Should I also pick up the package for you?"},
+    {"speaker": "Sami", "de": "Ja, bitte. Und bringst du morgen meinen Ausweis mit?", "en": "Yes, please. And can you bring my ID tomorrow?"},
+    {"speaker": "Nina", "de": "Kein Problem. Aber ich muss den Termin am Vormittag leider absagen.", "en": "No problem. But I unfortunately have to cancel the appointment in the morning."},
+    {"speaker": "Sami", "de": "Schade. Dann komme ich am Nachmittag kurz vorbei.", "en": "What a pity. Then I will come by briefly in the afternoon."},
+    {"speaker": "Nina", "de": "Perfekt. Ich fülle vorher noch das Formular aus.", "en": "Perfect. I will fill out the form before that."}
+  ],
+  "target_phrase_ids": [
+    "separable_verbs_a2_001",
+    "separable_verbs_a2_002",
+    "separable_verbs_a2_003",
+    "separable_verbs_a2_004",
+    "separable_verbs_a2_005",
+    "separable_verbs_a2_006",
+    "separable_verbs_a2_007",
+    "separable_verbs_a2_009"
+  ]
+}

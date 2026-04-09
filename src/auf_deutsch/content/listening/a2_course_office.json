@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a2_course_office",
+  "title": "At the Course Office",
+  "level": "A2",
+  "cover_emoji": "🎓",
+  "situation": "A student asks about registration, the course fee, and an attendance certificate at a language school office.",
+  "focus": "study admin, deadlines, fees, certificates",
+  "estimated_minutes": 7,
+  "recommended_order": 152,
+  "related_pack_ids": ["course_office_a2", "public_services_a2", "classroom_study"],
+  "tips": [
+    "Listen for what the student needs now and what they will get later.",
+    "Course-office conversations often include fee, deadline, and document details.",
+    "The most important practical information is often in the last two lines."
+  ],
+  "lines": [
+    {"speaker": "Du", "de": "Guten Tag. Ich möchte mich für den Intensivkurs anmelden.", "en": "Good day. I would like to register for the intensive course."},
+    {"speaker": "Mitarbeiterin", "de": "Gerne. Die Anmeldung läuft noch bis Mittwoch, und die Kursgebühr beträgt zweihundert Euro.", "en": "Gladly. Registration is still open until Wednesday, and the course fee is two hundred euros."},
+    {"speaker": "Du", "de": "Kann ich die Gebühr überweisen?", "en": "Can I transfer the fee?"},
+    {"speaker": "Mitarbeiterin", "de": "Ja. Nach der Zahlung bestätigen wir Ihre Anmeldung per E-Mail.", "en": "Yes. After the payment we confirm your registration by email."},
+    {"speaker": "Du", "de": "Und bekomme ich später eine Teilnahmebescheinigung?", "en": "And will I get an attendance certificate later?"},
+    {"speaker": "Mitarbeiterin", "de": "Ja, am Ende des Kurses. Wenn Sie möchten, schicken wir sie auch direkt an Ihren Arbeitgeber.", "en": "Yes, at the end of the course. If you like, we can also send it directly to your employer."}
+  ],
+  "questions": [
+    {
+      "question_de": "Bis wann läuft die Anmeldung?",
+      "question_en": "Until when is registration open?",
+      "hint": "The answer is in the second line.",
+      "answer_de": "Die Anmeldung läuft noch bis Mittwoch.",
+      "answer_en": "Registration is still open until Wednesday.",
+      "explanation": "The deadline comes together with the fee information."
+    },
+    {
+      "question_de": "Wann wird die Anmeldung bestätigt?",
+      "question_en": "When is the registration confirmed?",
+      "hint": "Listen to what has to happen first.",
+      "answer_de": "Nach der Zahlung wird die Anmeldung per E-Mail bestätigt.",
+      "answer_en": "After the payment the registration is confirmed by email.",
+      "explanation": "The office first needs the payment, then sends the confirmation."
+    },
+    {
+      "question_de": "Was kann am Ende des Kurses geschickt werden?",
+      "question_en": "What can be sent at the end of the course?",
+      "hint": "It is a document, not the course material.",
+      "answer_de": "Die Teilnahmebescheinigung kann an den Arbeitgeber geschickt werden.",
+      "answer_en": "The attendance certificate can be sent to the employer.",
+      "explanation": "This is the most useful real-life document detail in the conversation."
+    }
+  ]
+}

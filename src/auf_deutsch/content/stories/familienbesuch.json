@@ -1,0 +1,56 @@
+{
+  "story_id": "familienbesuch",
+  "title_de": "Familienbesuch",
+  "title_en": "Family Visit",
+  "level": "A1",
+  "pack_ids": ["family_basics", "dates_calendar"],
+  "situation": "Jonas visits his family for a birthday in May.",
+  "cover_emoji": "🎂",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Jonas hat im Mai Geburtstag, aber dieses Wochenende feiert seine Schwester zuerst. Heute ist Freitag und morgen ist Samstag. Jonas packt seine Tasche und fährt zu seinen Eltern nach Hamburg.",
+      "en": "Jonas has his birthday in May, but this weekend his sister celebrates first. Today is Friday and tomorrow is Saturday. Jonas packs his bag and travels to his parents in Hamburg.",
+      "highlighted_phrases": [
+        {"phrase_id": "dates_calendar_006", "de": "im Mai Geburtstag"},
+        {"phrase_id": "dates_calendar_003", "de": "morgen ist Samstag"},
+        {"phrase_id": "family_basics_005", "de": "seinen Eltern"}
+      ]
+    },
+    {
+      "de": "Zu Hause sagt er: 'Das ist meine Mutter, und das ist mein Vater.' Später kommen auch seine Schwester und sein Bruder. Die Familie kocht zusammen und spricht viel.",
+      "en": "At home he says, 'That is my mother, and that is my father.' Later his sister and brother also arrive. The family cooks together and talks a lot.",
+      "highlighted_phrases": [
+        {"phrase_id": "family_basics_001", "de": "meine Mutter"},
+        {"phrase_id": "family_basics_002", "de": "mein Vater"},
+        {"phrase_id": "family_basics_003", "de": "seine Schwester"},
+        {"phrase_id": "family_basics_004", "de": "sein Bruder"}
+      ]
+    },
+    {
+      "de": "Am Abend sagt Jonas: 'Ich besuche meine Familie am Wochenende viel zu selten.' Seine Mutter lacht. 'Dann komm einfach öfter!' sagt sie.",
+      "en": "In the evening Jonas says, 'I visit my family far too rarely at the weekend.' His mother laughs. 'Then just come more often!' she says.",
+      "highlighted_phrases": [
+        {"phrase_id": "family_basics_010", "de": "Ich besuche meine Familie am Wochenende"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "feiern", "en": "to celebrate", "note": "Used for birthdays, parties, and holidays."},
+    {"de": "öfter", "en": "more often", "note": "Useful for talking about frequency."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wohin fährt Jonas?",
+      "question_en": "Where does Jonas go?",
+      "answer_de": "Er fährt zu seinen Eltern nach Hamburg.",
+      "answer_en": "He goes to his parents in Hamburg."
+    },
+    {
+      "question_de": "Welche Familienmitglieder sind dort?",
+      "question_en": "Which family members are there?",
+      "answer_de": "Seine Mutter, sein Vater, seine Schwester und sein Bruder sind dort.",
+      "answer_en": "His mother, father, sister, and brother are there."
+    }
+  ]
+}

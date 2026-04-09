@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "public_services_a2_d1",
+  "pack_id": "public_services_a2",
+  "title": "At the registration office",
+  "situation": "A resident asks what documents are needed and how long the process takes.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Du", "de": "Guten Morgen. Ich möchte meinen Wohnsitz anmelden.", "en": "Good morning. I would like to register my address."},
+    {"speaker": "Mitarbeiterin", "de": "Guten Morgen. Haben Sie Ihren Ausweis und das Formular dabei?", "en": "Good morning. Do you have your ID card and the form with you?"},
+    {"speaker": "Du", "de": "Ja, aber hier fehlt noch meine Unterschrift.", "en": "Yes, but my signature is still missing here."},
+    {"speaker": "Mitarbeiterin", "de": "Kein Problem. Sie können zuerst unterschreiben und dann an den Schalter zwei gehen.", "en": "No problem. You can sign first and then go to counter two."},
+    {"speaker": "Du", "de": "Brauche ich dafür auch einen Termin oder reicht es heute?", "en": "Do I also need an appointment for that or is today enough?"},
+    {"speaker": "Mitarbeiterin", "de": "Heute reicht. Die Bearbeitung dauert ungefähr zehn Tage.", "en": "Today is enough. Processing takes about ten days."}
+  ],
+  "target_phrase_ids": [
+    "public_services_a2_001",
+    "public_services_a2_002",
+    "public_services_a2_003",
+    "public_services_a2_008",
+    "public_services_a2_009",
+    "public_services_a2_010"
+  ]
+}

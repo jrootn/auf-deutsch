@@ -1,0 +1,70 @@
+{
+  "story_id": "im_sprachkurs",
+  "title_de": "Im Sprachkurs",
+  "title_en": "In the Language Class",
+  "level": "A1",
+  "pack_ids": ["alphabet_spelling", "greetings"],
+  "situation": "Lara starts her first German class and has to spell her name and contact details.",
+  "cover_emoji": "📝",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Es ist kurz vor neun. Lara kommt zu ihrem ersten Deutschkurs. Vor der Tür wartet schon der Lehrer. 'Guten Morgen!' sagt er freundlich, und Lara atmet tief durch.",
+      "en": "It's just before nine. Lara arrives for her first German course. The teacher is already waiting at the door. 'Good morning!' he says kindly, and Lara takes a deep breath.",
+      "highlighted_phrases": [
+        {"phrase_id": "greetings_002", "de": "Guten Morgen"}
+      ]
+    },
+    {
+      "de": "Im Klassenzimmer fragt der Lehrer nach ihrem Namen. Lara hört ein neues Wort und fragt sofort: 'Wie schreibt man das?' Dann sagt sie: 'Ich buchstabiere meinen Namen: L-A-R-A.'",
+      "en": "In the classroom the teacher asks for her name. Lara hears a new word and asks immediately, 'How do you spell that?' Then she says, 'I'll spell my name: L-A-R-A.'",
+      "highlighted_phrases": [
+        {"phrase_id": "alphabet_spelling_001", "de": "Wie schreibt man das"},
+        {"phrase_id": "alphabet_spelling_003", "de": "Ich buchstabiere meinen Namen"}
+      ]
+    },
+    {
+      "de": "Danach übt die Gruppe das Alphabet. Der Lehrer schreibt an die Tafel: 'A wie Anton.' Bei Laras Nachnamen sagt er noch einmal langsam: 'Das ist mit A.' Das hilft ihr sehr.",
+      "en": "After that the group practises the alphabet. The teacher writes on the board: 'A as in Anton.' With Lara's surname he says once again slowly: 'That's with an A.' That helps her a lot.",
+      "highlighted_phrases": [
+        {"phrase_id": "alphabet_spelling_005", "de": "A wie Anton"},
+        {"phrase_id": "alphabet_spelling_004", "de": "Das ist mit A"}
+      ]
+    },
+    {
+      "de": "Zum Schluss füllt Lara ein Formular aus. 'Meine E-Mail-Adresse ist lara@example.com', sagt sie. Danach ergänzt sie: 'Meine Telefonnummer ist null eins sieben sechs ...' Als der Lehrer zu schnell mitschreibt, fragt Lara höflich: 'Können Sie die Nummer wiederholen?'",
+      "en": "At the end Lara fills out a form. 'My email address is lara@example.com,' she says. Then she adds, 'My phone number is zero one seven six ...' When the teacher writes too quickly, Lara politely asks, 'Could you repeat the number?'",
+      "highlighted_phrases": [
+        {"phrase_id": "alphabet_spelling_008", "de": "Meine E-Mail-Adresse ist"},
+        {"phrase_id": "alphabet_spelling_009", "de": "Meine Telefonnummer ist"},
+        {"phrase_id": "alphabet_spelling_010", "de": "Können Sie die Nummer wiederholen"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Sprachkurs", "en": "language course", "note": "Sprache = language, Kurs = course. A classic German compound noun."},
+    {"de": "die Tafel", "en": "board / blackboard", "note": "In classrooms the teacher often writes 'an die Tafel'."},
+    {"de": "das Formular", "en": "form", "note": "Very common in Germany: Anmeldung = registration, Formular = form."},
+    {"de": "mitschreiben", "en": "to write down while listening", "note": "Separable verb: Ich schreibe mit. Useful in lessons and meetings."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Was fragt Lara im Klassenzimmer?",
+      "question_en": "What does Lara ask in the classroom?",
+      "answer_de": "Sie fragt: 'Wie schreibt man das?'",
+      "answer_en": "She asks, 'How do you spell that?'"
+    },
+    {
+      "question_de": "Welche zwei Alphabet-Hilfen hört Lara?",
+      "question_en": "Which two alphabet prompts does Lara hear?",
+      "answer_de": "Sie hört 'A wie Anton' und 'Das ist mit A'.",
+      "answer_en": "She hears 'A as in Anton' and 'That's with an A'."
+    },
+    {
+      "question_de": "Welche Kontaktdaten gibt Lara an?",
+      "question_en": "Which contact details does Lara give?",
+      "answer_de": "Sie gibt ihre E-Mail-Adresse und ihre Telefonnummer an.",
+      "answer_en": "She gives her email address and her phone number."
+    }
+  ]
+}

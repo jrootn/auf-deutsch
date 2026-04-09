@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a2_post_office_pickup",
+  "title": "Picking Up a Parcel",
+  "level": "A2",
+  "cover_emoji": "📦",
+  "situation": "A customer picks up a parcel and asks about the tracking number, postage, and receipt.",
+  "focus": "post-office counter talk, parcel details, payment",
+  "estimated_minutes": 7,
+  "recommended_order": 160,
+  "related_pack_ids": ["payments_bank_post_a2", "public_services_a2"],
+  "tips": [
+    "Parcel listening tasks usually revolve around one document, one payment, and one next step.",
+    "Listen carefully for what the customer already has with them.",
+    "The receipt question often comes at the end."
+  ],
+  "lines": [
+    {"speaker": "Du", "de": "Hallo. Ich möchte ein Paket abholen.", "en": "Hello. I would like to pick up a parcel."},
+    {"speaker": "Mitarbeiterin", "de": "Gerne. Haben Sie die Sendungsnummer und Ihren Ausweis dabei?", "en": "Gladly. Do you have the tracking number and your ID with you?"},
+    {"speaker": "Du", "de": "Ja, beides habe ich. Muss ich noch etwas bezahlen?", "en": "Yes, I have both. Do I still have to pay anything?"},
+    {"speaker": "Mitarbeiterin", "de": "Ja, zwei Euro Porto. Das können Sie bar oder mit Karte bezahlen.", "en": "Yes, two euros postage. You can pay that in cash or by card."},
+    {"speaker": "Du", "de": "Gut, ich zahle mit Karte. Bekomme ich danach eine Quittung?", "en": "Good, I will pay by card. Will I get a receipt afterwards?"},
+    {"speaker": "Mitarbeiterin", "de": "Ja, natürlich. Hier ist zuerst Ihr Paket.", "en": "Yes, of course. Here is your parcel first."}
+  ],
+  "questions": [
+    {
+      "question_de": "Welche zwei Dinge muss die Person dabeihaben?",
+      "question_en": "Which two things does the person need to have with them?",
+      "hint": "They are both asked for in one line.",
+      "answer_de": "Die Sendungsnummer und den Ausweis.",
+      "answer_en": "The tracking number and the ID card.",
+      "explanation": "These are the two standard parcel pickup items in the conversation."
+    },
+    {
+      "question_de": "Wie hoch ist das Porto?",
+      "question_en": "How much is the postage?",
+      "hint": "The answer is a small amount in euros.",
+      "answer_de": "Das Porto beträgt zwei Euro.",
+      "answer_en": "The postage is two euros.",
+      "explanation": "The employee states the price directly before the payment options."
+    },
+    {
+      "question_de": "Wie möchte die Person bezahlen?",
+      "question_en": "How does the person want to pay?",
+      "hint": "The speaker chooses one of the two options.",
+      "answer_de": "Sie möchte mit Karte bezahlen.",
+      "answer_en": "The person wants to pay by card.",
+      "explanation": "The choice comes right before the receipt question."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "pack_id": "core_verbs",
+  "pack_name": "Core Verbs",
+  "level": "A1",
+  "situation": "Learning the highest-frequency German verbs that carry daily routines, movement, communication, and basic needs",
+  "cover_emoji": "🛠️",
+  "phrases": [
+    {
+      "id": "core_verbs_001",
+      "de": "arbeiten",
+      "en": "to work",
+      "literal": "to work",
+      "usage": "Use for jobs, schedules, and talking about your day.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich arbeite heute bis sechs Uhr.", "en": "I am working until six today."}
+      ],
+      "variations": [
+        {"de": "ich arbeite, du arbeitest, er arbeitet", "en": "basic present pattern"}
+      ],
+      "related_ids": [],
+      "grammar_note": "Regular verb. Very often used with time words: heute, morgen, am Wochenende.",
+      "tags": ["verbs", "routine", "work"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_002",
+      "de": "wohnen",
+      "en": "to live / reside",
+      "literal": "to live",
+      "usage": "Essential for introductions and address talk.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich wohne in Hamburg.", "en": "I live in Hamburg."}
+      ],
+      "variations": [
+        {"de": "Wo wohnst du?", "en": "Where do you live?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "Usually used with in + city / country: in Berlin, in Deutschland.",
+      "tags": ["verbs", "introduction", "home"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_003",
+      "de": "gehen",
+      "en": "to go / walk",
+      "literal": "to go",
+      "usage": "Very common for destinations, routines, and plans.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich gehe jetzt nach Hause.", "en": "I am going home now."}
+      ],
+      "variations": [
+        {"de": "Es geht.", "en": "It's okay / it's going."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Strong verb: ich gehe, du gehst, er geht. Use nach Hause for direction.",
+      "tags": ["verbs", "movement"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_004",
+      "de": "kommen",
+      "en": "to come",
+      "literal": "to come",
+      "usage": "Useful for arrivals, invitations, and asking where someone is from.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Kommst du heute Abend?", "en": "Are you coming this evening?"}
+      ],
+      "variations": [
+        {"de": "Woher kommst du?", "en": "Where are you from?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "Use woher with kommen for origin questions.",
+      "tags": ["verbs", "movement", "social"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_005",
+      "de": "nehmen",
+      "en": "to take",
+      "literal": "to take",
+      "usage": "Common for transport, medicine, and choices.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich nehme den Bus um acht Uhr.", "en": "I take the bus at eight."}
+      ],
+      "variations": [
+        {"de": "ich nehme, du nimmst, er nimmt", "en": "stem-changing pattern"}
+      ],
+      "related_ids": [],
+      "grammar_note": "Strong verb with stem change in du/er forms: nimmst, nimmt.",
+      "tags": ["verbs", "transport", "health"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_006",
+      "de": "geben",
+      "en": "to give / there is",
+      "literal": "to give",
+      "usage": "Useful both as a normal verb and in the phrase es gibt.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Es gibt heute Suppe.", "en": "There is soup today."}
+      ],
+      "variations": [
+        {"de": "Kannst du mir bitte das Salz geben?", "en": "Can you please pass me the salt?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "Two important uses: geben jemandem etwas and es gibt + accusative.",
+      "tags": ["verbs", "daily life", "core"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_007",
+      "de": "finden",
+      "en": "to find / think",
+      "literal": "to find",
+      "usage": "Use for objects and simple opinions.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich finde den Film interessant.", "en": "I find the film interesting."}
+      ],
+      "variations": [
+        {"de": "Ich kann meine Schlüssel nicht finden.", "en": "I can't find my keys."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Often used for opinions: Ich finde ... gut / interessant / schwierig.",
+      "tags": ["verbs", "opinions", "problems"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_008",
+      "de": "bleiben",
+      "en": "to stay / remain",
+      "literal": "to stay",
+      "usage": "Useful for plans, health, and location decisions.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich bleibe heute zu Hause.", "en": "I am staying home today."}
+      ],
+      "variations": [
+        {"de": "Bitte bleiben Sie hier.", "en": "Please stay here."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Common with places and adverbs: hier bleiben, zu Hause bleiben.",
+      "tags": ["verbs", "plans", "health"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_009",
+      "de": "bringen",
+      "en": "to bring",
+      "literal": "to bring",
+      "usage": "Essential for shopping, home, and small requests.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Kannst du bitte Wasser mitbringen?", "en": "Can you bring water, please?"}
+      ],
+      "variations": [
+        {"de": "Ich bringe das morgen vorbei.", "en": "I'll bring that by tomorrow."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Often takes a direct object and optionally a destination or person.",
+      "tags": ["verbs", "requests", "daily life"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_010",
+      "de": "wissen",
+      "en": "to know (facts)",
+      "literal": "to know",
+      "usage": "Use for information, answers, and uncertainty.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich weiß die Antwort nicht.", "en": "I don't know the answer."}
+      ],
+      "variations": [
+        {"de": "Weißt du, wie spät es ist?", "en": "Do you know what time it is?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "wissen is for facts and information, while kennen is for people and familiar things.",
+      "tags": ["verbs", "information"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_011",
+      "de": "kennen",
+      "en": "to know / be familiar with",
+      "literal": "to know",
+      "usage": "Use for people, places, films, and familiar topics.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Kennst du dieses Restaurant?", "en": "Do you know this restaurant?"}
+      ],
+      "variations": [
+        {"de": "Ich kenne ihn noch nicht gut.", "en": "I don't know him well yet."}
+      ],
+      "related_ids": [],
+      "grammar_note": "kennen takes a noun object. Do not use it for facts like times or answers.",
+      "tags": ["verbs", "people", "places"],
+      "level": "A1"
+    },
+    {
+      "id": "core_verbs_012",
+      "de": "sprechen",
+      "en": "to speak / talk",
+      "literal": "to speak",
+      "usage": "Core verb for languages, conversations, and appointments.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Sprechen Sie Englisch?", "en": "Do you speak English?"}
+      ],
+      "variations": [
+        {"de": "Wir sprechen später darüber.", "en": "We will talk about it later."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Often used with languages directly: Deutsch sprechen. With topics, use über later at A2.",
+      "tags": ["verbs", "communication"],
+      "level": "A1"
+    }
+  ]
+}

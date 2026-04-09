@@ -1,0 +1,79 @@
+{
+  "story_id": "der_neue_job",
+  "title_de": "Der neue Job",
+  "title_en": "The New Job",
+  "level": "A2",
+  "pack_ids": ["work_basics", "small_talk"],
+  "situation": "David starts his first week at a German company and gets to know his colleagues.",
+  "cover_emoji": "💼",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "David hat einen neuen Job in einem deutschen Unternehmen in Hamburg. Es ist Montag — sein erster Tag. Er hat heute viel zu tun, aber er ist aufgeregt. Im Büro begrüßt ihn seine Kollegin Sandra: 'Wie läuft's so? Alles klar?' David lacht: 'Ja, danke! Ich gewöhne mich noch.'",
+      "en": "David has a new job at a German company in Hamburg. It's Monday — his first day. He has a lot to do today, but he's excited. In the office his colleague Sandra greets him: 'How's it going? All good?' David laughs: 'Yes, thanks! I'm still finding my feet.'",
+      "highlighted_phrases": [
+        {"phrase_id": "work_basics_001", "de": "hat heute viel zu tun"},
+        {"phrase_id": "small_talk_004", "de": "Wie läuft's so"}
+      ]
+    },
+    {
+      "de": "Um neun Uhr fängt die Besprechung mit dem ganzen Team an. David stellt sich vor: 'Hallo, ich heiße David. Ich komme aus England. Freut mich!' Alle lachen und applaudieren freundlich. Danach zeigt Sandra ihm das Büro.",
+      "en": "At nine o'clock the meeting with the whole team starts. David introduces himself: 'Hello, my name is David. I'm from England. Nice to meet you all!' Everyone laughs and applauds warmly. Afterwards Sandra shows him round the office.",
+      "highlighted_phrases": [
+        {"phrase_id": "work_basics_003", "de": "fängt die Besprechung"},
+        {"phrase_id": "greetings_014", "de": "Freut mich"}
+      ]
+    },
+    {
+      "de": "Nachmittags schickt David die Unterlagen per E-Mail an seine Kollegen. Dann klopft er an Sandras Tür: 'Haben Sie kurz Zeit? Ich habe eine Frage zum System.' Sandra lächelt: 'Natürlich! Kein Problem.' Sie erklärt ihm alles geduldig.",
+      "en": "In the afternoon David sends the documents to his colleagues by email. Then he knocks on Sandra's door: 'Do you have a moment? I have a question about the system.' Sandra smiles: 'Of course! No problem.' She patiently explains everything to him.",
+      "highlighted_phrases": [
+        {"phrase_id": "work_basics_006", "de": "schickt David die Unterlagen per E-Mail"},
+        {"phrase_id": "work_basics_002", "de": "Haben Sie kurz Zeit"}
+      ]
+    },
+    {
+      "de": "Am Dienstag arbeitet David von zu Hause. Er schreibt Sandra eine E-Mail: 'Haben Sie meine E-Mail bekommen? Die Deadline für das Projekt ist übermorgen.' Sandra antwortet schnell: 'Ja, alles gut. Bis wann ist die Deadline genau?' — 'Bis Freitag, 17 Uhr', schreibt David.",
+      "en": "On Tuesday David works from home. He writes Sandra an email: 'Did you receive my email? The project deadline is the day after tomorrow.' Sandra replies quickly: 'Yes, all good. By when is the deadline exactly?' — 'By Friday, 5pm,' writes David.",
+      "highlighted_phrases": [
+        {"phrase_id": "work_basics_008", "de": "arbeitet David von zu Hause"},
+        {"phrase_id": "work_basics_007", "de": "Haben Sie meine E-Mail bekommen"},
+        {"phrase_id": "work_basics_009", "de": "Bis wann ist die Deadline"}
+      ]
+    },
+    {
+      "de": "Am Freitag treffen sich David und Sandra in der Kantine. 'Schönes Wetter heute, oder?', sagt Sandra. 'Ja, endlich Sonne!', antwortet David. 'Wie war deine erste Woche?' — 'Sehr gut, danke! Ich fühle mich schon wohl hier.' Sandra nickt: 'Wir freuen uns, dass du da bist!'",
+      "en": "On Friday David and Sandra meet in the canteen. 'Nice weather today, isn't it?' says Sandra. 'Yes, finally some sun!' David replies. 'How was your first week?' — 'Very good, thanks! I already feel at home here.' Sandra nods: 'We're glad you're here!'",
+      "highlighted_phrases": [
+        {"phrase_id": "small_talk_003", "de": "Schönes Wetter heute, oder?"},
+        {"phrase_id": "small_talk_001", "de": "Wie war deine erste Woche"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "aufgeregt", "en": "excited / nervous", "note": "Can mean both! 'Ich bin aufgeregt vor dem Interview' = I'm nervous. Context tells you which."},
+    {"de": "sich vorstellen", "en": "to introduce oneself", "note": "Reflexive: 'Ich stelle mich vor' = I introduce myself. Also: 'Stell dir vor!' = Imagine!"},
+    {"de": "geduldig", "en": "patient", "note": "Geduld = patience (noun). 'Haben Sie Geduld' = be patient. Very useful when things are going slowly!"},
+    {"de": "sich wohlfühlen", "en": "to feel at home / comfortable", "note": "Compound separable: 'Ich fühle mich wohl' = I feel comfortable/at home."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wann beginnt die Besprechung am ersten Tag?",
+      "question_en": "When does the meeting start on the first day?",
+      "answer_de": "Um neun Uhr.",
+      "answer_en": "At nine o'clock."
+    },
+    {
+      "question_de": "Was macht David am Dienstag?",
+      "question_en": "What does David do on Tuesday?",
+      "answer_de": "Er arbeitet von zu Hause.",
+      "answer_en": "He works from home."
+    },
+    {
+      "question_de": "Wann ist die Deadline für das Projekt?",
+      "question_en": "When is the project deadline?",
+      "answer_de": "Bis Freitag, 17 Uhr.",
+      "answer_en": "By Friday at 5pm."
+    }
+  ]
+}

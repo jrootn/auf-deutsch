@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "transport_d1",
+  "pack_id": "transport",
+  "title": "Lost at the train station",
+  "situation": "You're at a big train station and can't find your platform. You ask a fellow traveller for help.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Du", "de": "Entschuldigung, ich habe mich verlaufen. Wo ist Gleis sieben?", "en": "Excuse me, I got lost. Where is platform seven?"},
+    {"speaker": "Reisender", "de": "Gleis sieben? Das ist dort drüben, geradeaus und dann links.", "en": "Platform seven? It's over there, straight ahead and then left."},
+    {"speaker": "Du", "de": "Danke! Wann fährt der nächste Zug nach Köln?", "en": "Thank you! When does the next train to Cologne leave?"},
+    {"speaker": "Reisender", "de": "Ich glaube um halb drei. Aber der Zug hat heute Verspätung.", "en": "I think at half past two. But the train is delayed today."},
+    {"speaker": "Du", "de": "Oh nein! Wie lange?", "en": "Oh no! How long?"},
+    {"speaker": "Reisender", "de": "Ungefähr zwanzig Minuten. Kein Problem!", "en": "About twenty minutes. No problem!"}
+  ],
+  "target_phrase_ids": ["transport_013", "transport_007", "transport_003", "transport_010"]
+}

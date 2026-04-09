@@ -1,0 +1,418 @@
+{
+  "pack_id": "problems",
+  "pack_name": "When Things Go Wrong",
+  "level": "A2",
+  "situation": "Handling mistakes, complaints, misunderstandings and asking for solutions",
+  "cover_emoji": "😬",
+  "phrases": [
+    {
+      "id": "problems_001",
+      "de": "Da ist leider etwas schiefgelaufen.",
+      "en": "Something went wrong, unfortunately.",
+      "literal": "There is unfortunately something gone-wrong.",
+      "usage": "Acknowledge a problem without immediately assigning blame. Professional and calm.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Mit Ihrer Bestellung ist leider etwas schiefgelaufen.", "en": "Something unfortunately went wrong with your order."},
+        {"de": "Bei der Überweisung ist etwas schiefgegangen.", "en": "Something went wrong with the transfer."}
+      ],
+      "variations": [
+        {"de": "Da ist ein Fehler passiert.", "en": "A mistake happened."},
+        {"de": "Da ist etwas nicht stimmt.", "en": "Something's not right there."}
+      ],
+      "related_ids": ["problems_005", "problems_015"],
+      "grammar_note": "schiefgehen / schiefgehen = to go wrong (separable: 'geht schief'). Perfect: 'ist schiefgelaufen' or 'ist schiefgegangen'. Both forms are used. 'leider' softens the bad news.",
+      "tags": ["problem", "mistake", "acknowledgement"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_002",
+      "de": "Ich habe ein Problem mit meiner Bestellung.",
+      "en": "I have a problem with my order.",
+      "literal": "I have a problem with my order.",
+      "usage": "Open a complaint about an order. Replace 'Bestellung' with Rechnung (invoice), Zimmer (room), Gerät (device), etc.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich habe ein Problem mit meiner Rechnung.", "en": "I have a problem with my invoice."},
+        {"de": "Ich muss wegen eines Problems anrufen.", "en": "I need to call because of a problem."}
+      ],
+      "variations": [
+        {"de": "Es gibt ein Problem mit...", "en": "There is a problem with..."}
+      ],
+      "related_ids": ["problems_001", "problems_010"],
+      "grammar_note": "'mit' + dative = with. 'meiner Bestellung' = my order (dative feminine after 'mit'). A useful template: 'Ich habe ein Problem mit + [dative noun]'.",
+      "tags": ["complaint", "opener", "order"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_003",
+      "de": "Das funktioniert leider nicht.",
+      "en": "Unfortunately that doesn't work.",
+      "literal": "That functions unfortunately not.",
+      "usage": "Report a malfunction. Works for technology, services, agreements — anything that isn't working.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Die Heizung funktioniert leider nicht.", "en": "The heating unfortunately doesn't work."},
+        {"de": "Das WLAN funktioniert nicht — können Sie helfen?", "en": "The WiFi doesn't work — can you help?"}
+      ],
+      "variations": [
+        {"de": "Das geht nicht.", "en": "That doesn't work. / That's not possible."},
+        {"de": "Das klappt nicht.", "en": "That doesn't work out. (more informal)"}
+      ],
+      "related_ids": ["problems_002"],
+      "grammar_note": "funktionieren = to function/work (for machines, systems). 'klappen' = to work out (more colloquial, for plans and situations). 'gehen' = to be possible (very casual: 'Das geht nicht').",
+      "tags": ["malfunction", "technical", "complaint"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_004",
+      "de": "Ich glaube, da liegt ein Missverständnis vor.",
+      "en": "I think there's been a misunderstanding.",
+      "literal": "I believe, there lies a misunderstanding before.",
+      "usage": "Defuse a conflict by naming a misunderstanding. Very useful when things have gone wrong due to communication.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Da liegt sicher ein Missverständnis vor — lassen Sie mich erklären.", "en": "There's certainly a misunderstanding — let me explain."},
+        {"de": "Das war ein Missverständnis meinerseits.", "en": "That was a misunderstanding on my part."}
+      ],
+      "variations": [
+        {"de": "Das war ein Missverständnis.", "en": "That was a misunderstanding."}
+      ],
+      "related_ids": ["problems_005"],
+      "grammar_note": "vorliegen = to exist/be present (separable: 'liegt...vor'). Used for formal situations: 'ein Fehler liegt vor' = there is a mistake. 'Missverständnis' = misunderstanding (das Missverständnis).",
+      "tags": ["misunderstanding", "conflict", "diplomatic"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_005",
+      "de": "Das war nicht meine Absicht.",
+      "en": "That wasn't my intention.",
+      "literal": "That was not my intention.",
+      "usage": "Clarify that something negative wasn't intentional. Important for avoiding escalation.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Es tut mir leid — das war wirklich nicht meine Absicht.", "en": "I'm sorry — that really wasn't my intention."},
+        {"de": "Das war keine Absicht.", "en": "That wasn't deliberate."}
+      ],
+      "variations": [
+        {"de": "Das habe ich nicht so gemeint.", "en": "I didn't mean it like that."}
+      ],
+      "related_ids": ["problems_004"],
+      "grammar_note": "Absicht = intention (die Absicht). 'mit Absicht' = deliberately/on purpose. 'ohne Absicht' / 'nicht mit Absicht' = unintentionally. 'Das habe ich nicht so gemeint' is more colloquial.",
+      "tags": ["intention", "apology", "clarification"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_006",
+      "de": "Wie können wir das Problem lösen?",
+      "en": "How can we solve the problem?",
+      "literal": "How can we the problem solve?",
+      "usage": "Shift focus to solutions rather than blame. Always a good move when things go wrong.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Lass uns überlegen, wie wir das lösen können.", "en": "Let's think about how we can solve this."},
+        {"de": "Was wäre die beste Lösung?", "en": "What would be the best solution?"}
+      ],
+      "variations": [
+        {"de": "Was können wir jetzt tun?", "en": "What can we do now?"},
+        {"de": "Wie gehen wir damit um?", "en": "How do we deal with it?"}
+      ],
+      "related_ids": ["problems_007", "problems_013"],
+      "grammar_note": "lösen = to solve. 'Wie können wir...?' = How can we...? (modal verb 'können' sends infinitive to end). 'das Problem lösen' = to solve the problem.",
+      "tags": ["solution", "problem-solving", "constructive"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_007",
+      "de": "Das hätte nicht passieren sollen.",
+      "en": "That shouldn't have happened.",
+      "literal": "That would-have not happen should.",
+      "usage": "Express that a mistake shouldn't have occurred — shows accountability. Heard often in customer service.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Das hätte nicht passieren sollen — es tut mir sehr leid.", "en": "That shouldn't have happened — I'm very sorry."},
+        {"de": "Das hätte ich besser machen sollen.", "en": "I should have done that better."}
+      ],
+      "variations": [
+        {"de": "Das war ein Fehler, den wir vermeiden werden.", "en": "That was a mistake we will avoid."}
+      ],
+      "related_ids": ["problems_001", "problems_005"],
+      "grammar_note": "Konjunktiv II (past): 'hätte...sollen' = should have. 'Das hätte nicht passieren sollen' = that should not have happened. Used to express regret about past events.",
+      "tags": ["regret", "accountability", "apology"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_008",
+      "de": "Ich möchte eine Beschwerde einreichen.",
+      "en": "I'd like to make a formal complaint.",
+      "literal": "I would-like a complaint to-submit.",
+      "usage": "Make a formal complaint. 'einreichen' signals you want an official record, not just a chat.",
+      "register": "formal",
+      "examples": [
+        {"de": "Ich möchte mich offiziell beschweren.", "en": "I'd like to make a formal complaint."},
+        {"de": "An wen kann ich mich beschweren?", "en": "Who can I complain to?"}
+      ],
+      "variations": [
+        {"de": "Ich möchte mich beschweren.", "en": "I'd like to complain. (less formal)"},
+        {"de": "Ich bin mit dem Service nicht zufrieden.", "en": "I'm not satisfied with the service."}
+      ],
+      "related_ids": ["problems_012", "problems_016"],
+      "grammar_note": "sich beschweren = to complain (reflexive). 'eine Beschwerde einreichen' = to file a complaint (formal, written). 'einreichen' = to submit (separable: 'reiche ein').",
+      "tags": ["complaint", "formal", "rights"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_009",
+      "de": "Wer ist dafür verantwortlich?",
+      "en": "Who is responsible for that?",
+      "literal": "Who is for-that responsible?",
+      "usage": "Find out who to speak to. Neutral and direct — not accusatory in tone.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wer ist in diesem Fall verantwortlich?", "en": "Who is responsible in this case?"},
+        {"de": "Können Sie mich mit der verantwortlichen Person verbinden?", "en": "Can you connect me to the person responsible?"}
+      ],
+      "variations": [
+        {"de": "Wer ist der Ansprechpartner?", "en": "Who is the contact person?"}
+      ],
+      "related_ids": ["problems_013"],
+      "grammar_note": "verantwortlich für + accusative = responsible for. 'dafür' = for that (da + für). 'Ansprechpartner' = contact person / person to speak to — a very useful German word.",
+      "tags": ["responsibility", "contact", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_010",
+      "de": "Könnten Sie das bitte noch einmal überprüfen?",
+      "en": "Could you please check that once more?",
+      "literal": "Could you that please once more check-over?",
+      "usage": "Politely ask for a re-check. 'noch einmal' = once more — implies it was wrong the first time.",
+      "register": "polite/formal",
+      "examples": [
+        {"de": "Ich glaube, da stimmt etwas nicht — könnten Sie das überprüfen?", "en": "I think something's not right — could you check that?"},
+        {"de": "Bitte überprüfen Sie die Rechnung noch einmal.", "en": "Please check the invoice once more."}
+      ],
+      "variations": [
+        {"de": "Können Sie das kontrollieren?", "en": "Can you check/control that?"}
+      ],
+      "related_ids": ["problems_002"],
+      "grammar_note": "überprüfen = to verify/check (inseparable). 'noch einmal' = once more / again. 'könnten' = could (Konjunktiv II) — more polite than 'können'.",
+      "tags": ["check", "polite", "request"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_011",
+      "de": "Das stimmt so nicht.",
+      "en": "That's not right.",
+      "literal": "That is-correct so not.",
+      "usage": "Point out an error calmly. 'so nicht' = not like that / not in this form — softer than just 'Das stimmt nicht'.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Die Rechnung stimmt nicht — hier fehlen zwei Artikel.", "en": "The invoice isn't right — two items are missing here."},
+        {"de": "Da stimmt etwas nicht.", "en": "Something's not right there."}
+      ],
+      "variations": [
+        {"de": "Da ist ein Fehler.", "en": "There's a mistake there."},
+        {"de": "Das ist falsch.", "en": "That's wrong. (more direct)"}
+      ],
+      "related_ids": ["problems_002", "problems_010"],
+      "grammar_note": "'stimmen' = to be correct/right. 'Das stimmt' = that's right. 'Das stimmt nicht' = that's not right. 'so nicht' adds nuance: not like this / not in this form.",
+      "tags": ["incorrect", "error", "pointing out"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_012",
+      "de": "Damit bin ich leider nicht zufrieden.",
+      "en": "I'm unfortunately not satisfied with that.",
+      "literal": "With-that am I unfortunately not satisfied.",
+      "usage": "Express dissatisfaction without aggression. 'leider' keeps the tone civil. Standard complaint language.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Mit dem Ergebnis bin ich leider nicht zufrieden.", "en": "I'm unfortunately not satisfied with the result."},
+        {"de": "Ich bin mit dem Service nicht zufrieden.", "en": "I'm not satisfied with the service."}
+      ],
+      "variations": [
+        {"de": "Das ist nicht gut genug.", "en": "That's not good enough."}
+      ],
+      "related_ids": ["problems_008", "problems_016"],
+      "grammar_note": "zufrieden mit + dative = satisfied with. 'damit' = with that (da + mit). 'Ich bin damit zufrieden' = I'm satisfied with that. The 'leider' makes it sound regretful rather than angry.",
+      "tags": ["dissatisfaction", "polite complaint", "service"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_013",
+      "de": "Was können Sie dagegen tun?",
+      "en": "What can you do about it?",
+      "literal": "What can you against-it do?",
+      "usage": "Ask for a concrete solution. Keeps pressure on without being aggressive.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Was können Sie in diesem Fall tun?", "en": "What can you do in this case?"},
+        {"de": "Wie können Sie mir helfen?", "en": "How can you help me?"}
+      ],
+      "variations": [
+        {"de": "Was schlagen Sie vor?", "en": "What do you suggest?"},
+        {"de": "Wie gehen wir jetzt vor?", "en": "How do we proceed now?"}
+      ],
+      "related_ids": ["problems_006"],
+      "grammar_note": "'dagegen' = against it (da + gegen). 'Was können Sie dagegen tun?' = What can you do about/against it? Modal verb 'können' sends 'tun' to the end.",
+      "tags": ["solution request", "complaint", "assertive"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_014",
+      "de": "Das war eindeutig ein Fehler unsererseits.",
+      "en": "That was clearly a mistake on our part.",
+      "literal": "That was clearly a mistake our-side.",
+      "usage": "Take clear responsibility for a mistake. Shows integrity — and often de-escalates a customer situation immediately.",
+      "register": "formal/neutral",
+      "examples": [
+        {"de": "Das war ein Fehler, und wir entschuldigen uns dafür.", "en": "That was a mistake, and we apologise for it."},
+        {"de": "Das war mein Fehler — tut mir leid.", "en": "That was my mistake — I'm sorry."}
+      ],
+      "variations": [
+        {"de": "Das war mein Fehler.", "en": "That was my mistake."},
+        {"de": "Ich übernehme die Verantwortung.", "en": "I take responsibility."}
+      ],
+      "related_ids": ["problems_005", "problems_007"],
+      "grammar_note": "'unsererseits' = on our part (formal). 'meinerseits' = on my part. 'eindeutig' = clearly/unambiguously. 'Fehler' = mistake/error (der Fehler, -). Plural also 'Fehler'.",
+      "tags": ["accountability", "apology", "professional"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_015",
+      "de": "Ich möchte eine Rückerstattung beantragen.",
+      "en": "I'd like to apply for a refund.",
+      "literal": "I would-like a refund to-apply-for.",
+      "usage": "Formally request a refund. 'beantragen' = to apply for (more formal than just 'haben wollen').",
+      "register": "formal",
+      "examples": [
+        {"de": "Ich möchte das Geld zurückbekommen.", "en": "I'd like to get the money back."},
+        {"de": "Wann wird die Rückerstattung bearbeitet?", "en": "When will the refund be processed?"}
+      ],
+      "variations": [
+        {"de": "Ich möchte das Geld zurück.", "en": "I want the money back."},
+        {"de": "Ich verlange eine Rückerstattung.", "en": "I demand a refund. (stronger)"}
+      ],
+      "related_ids": ["problems_008", "problems_012"],
+      "grammar_note": "Rückerstattung = refund (die Rückerstattung). beantragen = to apply for/request (inseparable). 'Ich verlange' = I demand (stronger, use when previous requests failed).",
+      "tags": ["refund", "formal", "rights"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_016",
+      "de": "Das ist leider nicht akzeptabel.",
+      "en": "That's unfortunately not acceptable.",
+      "literal": "That is unfortunately not acceptable.",
+      "usage": "Hold your ground firmly but politely. 'leider' keeps it from sounding aggressive while still being clear.",
+      "register": "formal/neutral",
+      "examples": [
+        {"de": "Drei Wochen Wartezeit ist leider nicht akzeptabel.", "en": "Three weeks of waiting time is unfortunately not acceptable."},
+        {"de": "Das können wir so nicht akzeptieren.", "en": "We can't accept that like this."}
+      ],
+      "variations": [
+        {"de": "Das können wir leider nicht so lassen.", "en": "We unfortunately can't leave it like this."}
+      ],
+      "related_ids": ["problems_012", "problems_008"],
+      "grammar_note": "akzeptabel = acceptable (borrowed from English/French). 'Das ist nicht akzeptabel' = that is not acceptable. A fairly strong statement — use after softer approaches have failed.",
+      "tags": ["assertive", "complaint", "boundaries"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "problems_017",
+      "de": "Können Sie mir erklären, was passiert ist?",
+      "en": "Can you explain to me what happened?",
+      "literal": "Can you to-me explain, what happened is?",
+      "usage": "Ask for an explanation calmly. The indirect 'was passiert ist' is softer than demanding 'Why did this happen?'",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich verstehe nicht, was passiert ist — können Sie das erklären?", "en": "I don't understand what happened — can you explain that?"},
+        {"de": "Wie ist das passiert?", "en": "How did that happen?"}
+      ],
+      "variations": [
+        {"de": "Was ist hier passiert?", "en": "What happened here?"},
+        {"de": "Wie ist das zu erklären?", "en": "How is that to be explained?"}
+      ],
+      "related_ids": ["problems_004"],
+      "grammar_note": "'was passiert ist' is an indirect question — verb goes to end. 'Können Sie mir erklären, was passiert ist?' = Can you explain to me what happened? 'mir' = dative (to me).",
+      "tags": ["explanation", "question", "neutral"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_018",
+      "de": "Wann wird das behoben?",
+      "en": "When will that be fixed?",
+      "literal": "When will that fixed?",
+      "usage": "Ask for a timeline on a fix. Direct and practical — good for technical issues or service failures.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wann wird die Störung behoben?", "en": "When will the disruption be fixed?"},
+        {"de": "Das muss so schnell wie möglich behoben werden.", "en": "That needs to be fixed as soon as possible."}
+      ],
+      "variations": [
+        {"de": "Wann ist das Problem gelöst?", "en": "When will the problem be resolved?"}
+      ],
+      "related_ids": ["problems_019", "problems_006"],
+      "grammar_note": "beheben = to fix/resolve (inseparable). 'wird behoben' = will be fixed (passive: werden + past participle). Passive is common in German: 'Das wird gemacht' = That will be done.",
+      "tags": ["timeline", "fix", "impatient"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_019",
+      "de": "Das Problem besteht leider noch.",
+      "en": "The problem unfortunately still exists.",
+      "literal": "The problem exists unfortunately still.",
+      "usage": "Report that a previously reported problem hasn't been resolved. Clear follow-up language.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Ich hatte das schon gemeldet, aber das Problem besteht leider noch.", "en": "I had already reported this, but the problem unfortunately still exists."},
+        {"de": "Es ist immer noch nicht in Ordnung.", "en": "It's still not right."}
+      ],
+      "variations": [
+        {"de": "Das ist immer noch nicht gelöst.", "en": "That still hasn't been resolved."}
+      ],
+      "related_ids": ["problems_018"],
+      "grammar_note": "bestehen = to exist/persist (inseparable). 'Das Problem besteht' = the problem exists/persists. 'noch' = still. 'immer noch' = still (emphatic).",
+      "tags": ["follow-up", "persistence", "unresolved"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "problems_020",
+      "de": "Ich werde mich an die Verbraucherzentrale wenden.",
+      "en": "I'll contact the consumer protection office.",
+      "literal": "I will myself to the consumer-centre turn.",
+      "usage": "Escalation threat. The Verbraucherzentrale is Germany's consumer advice centre — mentioning it often gets results.",
+      "register": "formal",
+      "examples": [
+        {"de": "Wenn das nicht gelöst wird, wende ich mich an die Verbraucherzentrale.", "en": "If this isn't resolved, I'll contact the consumer protection office."},
+        {"de": "Ich überlege, rechtliche Schritte einzuleiten.", "en": "I'm considering taking legal steps."}
+      ],
+      "variations": [
+        {"de": "Ich werde das rechtlich prüfen lassen.", "en": "I'll have that checked legally."}
+      ],
+      "related_ids": ["problems_008", "problems_016"],
+      "grammar_note": "sich wenden an + accusative = to turn to / contact. 'Verbraucherzentrale' = consumer advice centre (a real institution in Germany, very well-known). A serious escalation phrase.",
+      "tags": ["escalation", "formal", "rights"],
+      "level": "A2",
+      "difficulty": 2
+    }
+  ]
+}

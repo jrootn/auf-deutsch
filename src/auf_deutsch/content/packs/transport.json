@@ -1,0 +1,309 @@
+{
+  "pack_id": "transport",
+  "pack_name": "Getting Around",
+  "level": "A1",
+  "situation": "Using trains and buses, asking for directions, navigating a German city",
+  "cover_emoji": "🚆",
+  "phrases": [
+    {
+      "id": "transport_001",
+      "de": "Eine Fahrkarte nach München, bitte.",
+      "en": "One ticket to Munich, please.",
+      "literal": "One ticket to Munich, please.",
+      "usage": "Buy a train or bus ticket. Replace 'München' with your destination.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Eine Fahrkarte nach Berlin, zweite Klasse, bitte.", "en": "One ticket to Berlin, second class, please."},
+        {"de": "Zwei Fahrkarten nach Hamburg, bitte.", "en": "Two tickets to Hamburg, please."}
+      ],
+      "variations": [
+        {"de": "Einmal nach München, bitte.", "en": "One to Munich, please. (very casual, equally understood)"}
+      ],
+      "related_ids": ["transport_002", "transport_003"],
+      "grammar_note": "'nach' is used before city names and most countries for direction: nach München, nach Deutschland. Exception: in die Schweiz (die Schweiz needs 'in die').",
+      "tags": ["ticket", "train", "buying"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_002",
+      "de": "Hin und zurück oder einfach?",
+      "en": "Return or single?",
+      "literal": "There and back or simple?",
+      "usage": "The ticket seller will ask you this. You need to know how to answer.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Hin und zurück, bitte.", "en": "Return, please."},
+        {"de": "Einfach, bitte.", "en": "Single, please."}
+      ],
+      "variations": [
+        {"de": "Einmal hin und zurück.", "en": "One return ticket."}
+      ],
+      "related_ids": ["transport_001"],
+      "grammar_note": "hin = there (away from here). zurück = back. einfach = single/simple.",
+      "tags": ["ticket", "question", "travel"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_003",
+      "de": "Wann fährt der nächste Zug?",
+      "en": "When does the next train leave?",
+      "literal": "When drives the next train?",
+      "usage": "Ask about the next departure. Works for trains, buses, trams.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wann fährt der nächste Zug nach Köln?", "en": "When does the next train to Cologne leave?"},
+        {"de": "Wann fährt der nächste Bus?", "en": "When does the next bus leave?"}
+      ],
+      "variations": [
+        {"de": "Wann geht der nächste Zug?", "en": "When does the next train go? (equally common)"}
+      ],
+      "related_ids": ["transport_004"],
+      "grammar_note": "fahren = to drive/travel. nächste = next (adjective taking a definite article form: der nächste Zug).",
+      "tags": ["question", "schedule", "train"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_004",
+      "de": "Von welchem Gleis?",
+      "en": "From which platform?",
+      "literal": "From which track?",
+      "usage": "Ask which platform your train departs from. Essential at German train stations.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Von welchem Gleis fährt der Zug?", "en": "From which platform does the train leave?"},
+        {"de": "Gleis fünf, bitte.", "en": "Platform five, please."}
+      ],
+      "variations": [
+        {"de": "Welches Gleis?", "en": "Which platform?"}
+      ],
+      "related_ids": ["transport_003"],
+      "grammar_note": "'welchem' is the dative form of 'welche'. After 'von' (from), you need dative: 'von welchem Gleis'.",
+      "tags": ["platform", "train", "question"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "transport_005",
+      "de": "Wo ist die nächste U-Bahn-Station?",
+      "en": "Where is the nearest underground station?",
+      "literal": "Where is the next underground station?",
+      "usage": "Find the nearest metro. Works in any German city with a U-Bahn.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wo ist die nächste U-Bahn-Station, bitte?", "en": "Where is the nearest underground station, please?"},
+        {"de": "Gibt es eine U-Bahn in der Nähe?", "en": "Is there a metro nearby?"}
+      ],
+      "variations": [
+        {"de": "Wo ist die nächste S-Bahn-Station?", "en": "Where is the nearest S-Bahn station? (suburban train)"}
+      ],
+      "related_ids": ["transport_006"],
+      "grammar_note": "U-Bahn = Untergrundbahn (underground railway). S-Bahn = Stadtschnellbahn (city rapid train, surface level).",
+      "tags": ["directions", "metro", "public transport"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_006",
+      "de": "Wie komme ich zum Bahnhof?",
+      "en": "How do I get to the train station?",
+      "literal": "How come I to the train station?",
+      "usage": "Ask for directions to the train station. Replace 'Bahnhof' with any destination.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie komme ich zum Marktplatz?", "en": "How do I get to the market square?"},
+        {"de": "Wie komme ich zur Post?", "en": "How do I get to the post office?"}
+      ],
+      "variations": [
+        {"de": "Wo ist der Bahnhof?", "en": "Where is the train station? (simpler)"}
+      ],
+      "related_ids": ["transport_007"],
+      "grammar_note": "zum = zu + dem (to the, dative masculine/neuter). zur = zu + der (to the, dative feminine): zum Bahnhof, zur Post.",
+      "tags": ["directions", "question", "navigation"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_007",
+      "de": "Geradeaus und dann links.",
+      "en": "Straight ahead and then left.",
+      "literal": "Straight ahead and then left.",
+      "usage": "Understand directions. These are the core words you'll hear when asking for directions.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Geradeaus, dann rechts, dann wieder geradeaus.", "en": "Straight ahead, then right, then straight again."},
+        {"de": "Links abbiegen und dann sehen Sie es.", "en": "Turn left and then you'll see it."}
+      ],
+      "variations": [
+        {"de": "Die erste Straße links.", "en": "The first street on the left."}
+      ],
+      "related_ids": ["transport_006"],
+      "grammar_note": "geradeaus = straight ahead. links = left. rechts = right. These don't change form.",
+      "tags": ["directions", "navigation", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_008",
+      "de": "Ist dieser Platz frei?",
+      "en": "Is this seat free?",
+      "literal": "Is this place free?",
+      "usage": "Ask before sitting down on a train, bus, or in a café. Always ask — Germans appreciate it.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Entschuldigung, ist dieser Platz frei?", "en": "Excuse me, is this seat free?"},
+        {"de": "Nein, der ist leider besetzt.", "en": "No, I'm afraid it's taken."}
+      ],
+      "variations": [
+        {"de": "Ist hier noch frei?", "en": "Is it still free here? (very casual)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "frei = free/available. besetzt = occupied/taken. 'dieser' = this (masculine, nominative).",
+      "tags": ["train", "seat", "polite question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_009",
+      "de": "Wo muss ich umsteigen?",
+      "en": "Where do I need to change?",
+      "literal": "Where must I change over?",
+      "usage": "Ask where you need to change trains or buses. Essential for planning connections.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Muss ich umsteigen?", "en": "Do I need to change?"},
+        {"de": "Sie müssen in Frankfurt umsteigen.", "en": "You need to change in Frankfurt."}
+      ],
+      "variations": [
+        {"de": "Muss ich wechseln?", "en": "Do I need to change? (slightly less common but understood)"}
+      ],
+      "related_ids": ["transport_003", "transport_004"],
+      "grammar_note": "umsteigen = to change (transport). Separable verb: 'steige um'. muss = must/have to (modal verb).",
+      "tags": ["connection", "train", "question"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "transport_010",
+      "de": "Der Zug hat Verspätung.",
+      "en": "The train is delayed.",
+      "literal": "The train has delay.",
+      "usage": "A phrase you'll sadly need often in Germany. Useful to understand announcements and explain your lateness.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Der Zug hat zehn Minuten Verspätung.", "en": "The train is ten minutes late."},
+        {"de": "Wegen Verspätung verpasse ich meinen Anschluss.", "en": "Because of the delay I'm missing my connection."}
+      ],
+      "variations": [
+        {"de": "Der Bus kommt später.", "en": "The bus is coming later."}
+      ],
+      "related_ids": ["transport_003"],
+      "grammar_note": "Verspätung haben = to be delayed (literally 'to have delay'). A very German construction.",
+      "tags": ["delay", "train", "announcement"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "transport_011",
+      "de": "Wie lange dauert die Fahrt?",
+      "en": "How long does the journey take?",
+      "literal": "How long lasts the journey?",
+      "usage": "Ask the duration of a trip. Useful when planning and when chatting with locals on the train.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie lange dauert die Fahrt nach Berlin?", "en": "How long does the journey to Berlin take?"},
+        {"de": "Ungefähr zwei Stunden.", "en": "About two hours."}
+      ],
+      "variations": [
+        {"de": "Wie lange fährt man da?", "en": "How long does it take to get there?"}
+      ],
+      "related_ids": ["transport_001"],
+      "grammar_note": "dauern = to last/take (time). 'Die Fahrt dauert...' = 'The journey takes...'",
+      "tags": ["duration", "journey", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_012",
+      "de": "Hält der Bus hier?",
+      "en": "Does the bus stop here?",
+      "literal": "Stops the bus here?",
+      "usage": "Check if a bus stops at your location. Useful at unmarked stops or when unsure.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Hält hier die Linie 10?", "en": "Does the number 10 stop here?"},
+        {"de": "Hält der Bus am Marktplatz?", "en": "Does the bus stop at the market square?"}
+      ],
+      "variations": [
+        {"de": "Fährt der Bus zum Zentrum?", "en": "Does this bus go to the centre?"}
+      ],
+      "related_ids": ["transport_005"],
+      "grammar_note": "halten = to stop (for vehicles). hält = stops (3rd person singular). Not to be confused with 'halten' = to hold.",
+      "tags": ["bus", "stop", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "transport_013",
+      "de": "Ich habe mich verlaufen.",
+      "en": "I'm lost.",
+      "literal": "I have myself lost-walked.",
+      "usage": "Tell someone you're lost. Be ready to show your phone map — it helps enormously.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Entschuldigung, ich habe mich verlaufen. Können Sie mir helfen?", "en": "Excuse me, I'm lost. Can you help me?"},
+        {"de": "Ich glaube, ich habe mich verlaufen.", "en": "I think I'm lost."}
+      ],
+      "variations": [
+        {"de": "Ich finde mich nicht zurecht.", "en": "I can't find my way. (slightly more formal)"}
+      ],
+      "related_ids": ["transport_006", "transport_007"],
+      "grammar_note": "verlaufen = to get lost on foot. 'sich verlaufen' = to lose oneself (reflexive verb). Perfect tense: habe mich verlaufen.",
+      "tags": ["lost", "help", "emergency"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "transport_014",
+      "de": "Können Sie das auf der Karte zeigen?",
+      "en": "Can you show me on the map?",
+      "literal": "Can you that on the map show?",
+      "usage": "Ask someone to point it out on a map. Works with a phone map too — just hand it over.",
+      "register": "polite",
+      "examples": [
+        {"de": "Können Sie mir zeigen, wo das ist?", "en": "Can you show me where that is?"},
+        {"de": "Hier, auf meinem Handy — können Sie zeigen?", "en": "Here, on my phone — can you show me?"}
+      ],
+      "variations": [
+        {"de": "Wo genau ist das?", "en": "Where exactly is that?"}
+      ],
+      "related_ids": ["transport_013"],
+      "grammar_note": "zeigen = to show. Können + infinitive at end: 'Können Sie ... zeigen?'",
+      "tags": ["directions", "map", "help"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "transport_015",
+      "de": "Welche Linie fährt ins Zentrum?",
+      "en": "Which line goes to the centre?",
+      "literal": "Which line drives to the centre?",
+      "usage": "Ask which bus, tram, or metro goes to the city centre. Very useful on arrival in a new city.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Welche Linie fährt zum Bahnhof?", "en": "Which line goes to the train station?"},
+        {"de": "Die Linie 3 fährt ins Zentrum.", "en": "Line 3 goes to the centre."}
+      ],
+      "variations": [
+        {"de": "Welcher Bus fährt ins Zentrum?", "en": "Which bus goes to the centre?"}
+      ],
+      "related_ids": ["transport_005", "transport_012"],
+      "grammar_note": "ins = in das (into the, dative neuter). Zentrum is neuter (das Zentrum). 'ins Zentrum' = to/into the centre.",
+      "tags": ["public transport", "direction", "question"],
+      "level": "A1",
+      "difficulty": 2
+    }
+  ]
+}

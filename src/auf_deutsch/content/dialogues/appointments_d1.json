@@ -1,0 +1,17 @@
+{
+  "dialogue_id": "appointments_d1",
+  "pack_id": "appointments",
+  "title": "Rescheduling a dentist appointment",
+  "situation": "You need to cancel your dentist appointment for Thursday and find a new time. You call the surgery.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Rezeption", "de": "Zahnarztpraxis Müller, guten Tag! Was kann ich für Sie tun?", "en": "Müller dental practice, good day! What can I do for you?"},
+    {"speaker": "Du", "de": "Guten Tag. Ich habe leider einen Termin am Donnerstag — ich muss ihn leider absagen. Geht das?", "en": "Good day. I unfortunately have an appointment on Thursday — I unfortunately need to cancel it. Is that possible?"},
+    {"speaker": "Rezeption", "de": "Kein Problem. Wie ist Ihr Name, bitte?", "en": "No problem. What is your name, please?"},
+    {"speaker": "Du", "de": "Mein Name ist James Miller. Können wir einen neuen Termin vereinbaren? Am besten nächste Woche.", "en": "My name is James Miller. Can we arrange a new appointment? Next week would be best."},
+    {"speaker": "Rezeption", "de": "Ach so — ja. Wie wäre es mit Dienstag, dem zwanzigsten, um halb drei?", "en": "I see — yes. How about Tuesday the twentieth at half past two?"},
+    {"speaker": "Du", "de": "Dienstag um halb drei passt mir gut. Vielen Dank!", "en": "Tuesday at half past two suits me well. Many thanks!"},
+    {"speaker": "Rezeption", "de": "Sehr schön. Wir sehen Sie dann am Dienstag. Tschüss!", "en": "Very good. We'll see you on Tuesday then. Goodbye!"}
+  ],
+  "target_phrase_ids": ["appointments_004", "appointments_008", "appointments_012", "appointments_016"]
+}

@@ -1,0 +1,26 @@
+{
+  "dialogue_id": "city_services_basics_d1",
+  "pack_id": "city_services_basics",
+  "title": "Asking for places in town",
+  "situation": "A learner asks where the pharmacy, post office, and bus stop are.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Du", "de": "Entschuldigung, wo ist hier die Apotheke?", "en": "Excuse me, where is the pharmacy here?"},
+    {"speaker": "Passantin", "de": "Gehen Sie zuerst geradeaus bis zur Ampel.", "en": "First go straight ahead to the traffic light."},
+    {"speaker": "Du", "de": "Und wo ist die Post?", "en": "And where is the post office?"},
+    {"speaker": "Passantin", "de": "Die Post ist links um die Ecke, direkt neben der Bank.", "en": "The post office is around the corner on the left, right next to the bank."},
+    {"speaker": "Du", "de": "Ist die Bushaltestelle auch dort?", "en": "Is the bus stop there too?"},
+    {"speaker": "Passantin", "de": "Ja, die Bushaltestelle ist direkt vor dem Rathaus.", "en": "Yes, the bus stop is right in front of the town hall."}
+  ],
+  "target_phrase_ids": [
+    "city_services_basics_001",
+    "city_services_basics_003",
+    "city_services_basics_004",
+    "city_services_basics_005",
+    "city_services_basics_006",
+    "city_services_basics_007",
+    "city_services_basics_008",
+    "city_services_basics_009",
+    "city_services_basics_010"
+  ]
+}

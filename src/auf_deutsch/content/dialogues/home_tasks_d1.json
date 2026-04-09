@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "home_tasks_d1",
+  "pack_id": "home_tasks",
+  "title": "Splitting the chores",
+  "situation": "You live with a German flatmate. You're trying to agree on who does which household tasks this week.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Mitbewohner", "de": "Hey, wir sollten mal über den Haushalt reden. Es gibt viel zu tun diese Woche.", "en": "Hey, we should talk about the household. There's a lot to do this week."},
+    {"speaker": "Du", "de": "Stimmt. Ich kann heute den Abwasch machen und morgen saugen. Was machst du?", "en": "True. I can do the washing up today and vacuum tomorrow. What will you do?"},
+    {"speaker": "Mitbewohner", "de": "Ich kümmere mich ums Einkaufen und nehme den Müll raus. Passt das für dich?", "en": "I'll take care of the shopping and take out the rubbish. Does that work for you?"},
+    {"speaker": "Du", "de": "Ja, das klingt fair. Wer putzt das Badezimmer? Das müssen wir noch klären.", "en": "Yes, that sounds fair. Who cleans the bathroom? We still need to sort that out."},
+    {"speaker": "Mitbewohner", "de": "Ich mache das dieses Mal, aber nächste Woche bist du dran!", "en": "I'll do that this time, but next week it's your turn!"},
+    {"speaker": "Du", "de": "Deal! Ich wasche auch noch die Wäsche. Dann sind wir fertig.", "en": "Deal! I'll also do the laundry. Then we're done."}
+  ],
+  "target_phrase_ids": ["home_tasks_003", "home_tasks_007", "home_tasks_011", "home_tasks_015"]
+}

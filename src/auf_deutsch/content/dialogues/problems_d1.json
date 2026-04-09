@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "problems_d1",
+  "pack_id": "problems",
+  "title": "The broken heating",
+  "situation": "It's November and your flat's heating has stopped working. You call your landlord to report the problem.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Vermieter", "de": "Hallo?", "en": "Hello?"},
+    {"speaker": "Du", "de": "Guten Tag, hier ist James Miller aus der Wohnung im zweiten Stock. Ich habe leider ein Problem — die Heizung funktioniert nicht mehr.", "en": "Good day, this is James Miller from the flat on the second floor. I unfortunately have a problem — the heating is no longer working."},
+    {"speaker": "Vermieter", "de": "Ach so! Seit wann denn?", "en": "I see! Since when then?"},
+    {"speaker": "Du", "de": "Seit heute Morgen. Es ist sehr kalt in der Wohnung. Können Sie das reparieren lassen?", "en": "Since this morning. It's very cold in the flat. Can you arrange for it to be repaired?"},
+    {"speaker": "Vermieter", "de": "Ja, natürlich. Ich rufe sofort den Techniker an. Er kann vielleicht heute noch kommen.", "en": "Yes, of course. I'll call the technician right away. He might even be able to come today."},
+    {"speaker": "Du", "de": "Das wäre super. Ich bin den ganzen Tag zu Hause. Bitte geben Sie mir Bescheid, wann er kommt.", "en": "That would be great. I'm at home all day. Please let me know when he's coming."}
+  ],
+  "target_phrase_ids": ["problems_002", "problems_006", "problems_009", "problems_013"]
+}

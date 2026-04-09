@@ -1,0 +1,56 @@
+{
+  "story_id": "auf_der_post",
+  "title_de": "Auf der Post",
+  "title_en": "At the Post Office",
+  "level": "A2",
+  "cover_emoji": "📦",
+  "situation": "A resident picks up a parcel, pays a small fee, and keeps the receipt for later.",
+  "pack_ids": ["payments_bank_post_a2", "public_services_a2"],
+  "read_time": 3,
+  "paragraphs": [
+    {
+      "de": "Sara geht nach der Arbeit zur Post, weil dort ein Paket auf sie wartet. Sie hat die Sendungsnummer und ihren Ausweis schon in der Hand. Am Schalter fragt sie freundlich, ob sie das Paket jetzt abholen kann.",
+      "en": "After work Sara goes to the post office because a parcel is waiting there for her. She already has the tracking number and her ID in her hand. At the counter she asks politely whether she can pick up the parcel now.",
+      "highlighted_phrases": [
+        {"phrase_id": "city_services_basics_003", "de": "zur Post"},
+        {"phrase_id": "payments_bank_post_a2_006", "de": "das Paket jetzt abholen"},
+        {"phrase_id": "payments_bank_post_a2_008", "de": "die Sendungsnummer"}
+      ]
+    },
+    {
+      "de": "Die Mitarbeiterin nickt und erklärt, dass Sara noch zwei Euro Porto bezahlen muss. Mit Karte geht es heute nicht, aber das ist kein Problem. Sara bezahlt bar und wartet kurz auf die Quittung.",
+      "en": "The employee nods and explains that Sara still has to pay two euros postage. Paying by card does not work today, but that is no problem. Sara pays in cash and waits briefly for the receipt.",
+      "highlighted_phrases": [
+        {"phrase_id": "payments_bank_post_a2_007", "de": "zwei Euro Porto"},
+        {"phrase_id": "payments_bank_post_a2_002", "de": "Mit Karte"},
+        {"phrase_id": "payments_bank_post_a2_001", "de": "bar"}
+      ]
+    },
+    {
+      "de": "Zu Hause öffnet sie das Paket und legt die Quittung in ihre Tasche. Falls später noch eine Frage kommt, kann sie alles schnell nachweisen. Kleine Wege wie dieser gehören jetzt zu ihrem normalen Alltag in Deutschland.",
+      "en": "At home she opens the parcel and puts the receipt in her bag. If a question comes later, she can prove everything quickly. Small errands like this are now part of her normal daily life in Germany.",
+      "highlighted_phrases": [
+        {"phrase_id": "payments_bank_post_a2_005", "de": "die Quittung"}
+      ]
+    }
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Warum geht Sara zur Post?",
+      "question_en": "Why does Sara go to the post office?",
+      "answer_de": "Weil dort ein Paket auf sie wartet.",
+      "answer_en": "Because a parcel is waiting there for her."
+    },
+    {
+      "question_de": "Wie bezahlt Sara am Ende?",
+      "question_en": "How does Sara pay in the end?",
+      "answer_de": "Sie bezahlt bar.",
+      "answer_en": "She pays in cash."
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die Sendungsnummer", "en": "tracking number"},
+    {"de": "das Porto", "en": "postage"},
+    {"de": "die Quittung", "en": "receipt"}
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "story_id": "im_sprachsekretariat",
+  "title_de": "Im Sprachsekretariat",
+  "title_en": "At the Language School Office",
+  "level": "A2",
+  "cover_emoji": "🎓",
+  "situation": "A learner registers for a course, asks about the fee, and requests a certificate for work.",
+  "pack_ids": ["course_office_a2", "classroom_study", "public_services_a2"],
+  "read_time": 3,
+  "paragraphs": [
+    {
+      "de": "Am Montag geht Karim ins Sprachsekretariat. Er möchte sich für den Abendkurs anmelden, weil er tagsüber arbeitet. Die Mitarbeiterin erklärt ihm die Anmeldung und sagt, dass die Frist noch bis Mittwoch läuft.",
+      "en": "On Monday Karim goes to the language school office. He wants to register for the evening course because he works during the day. The employee explains the registration and says that the deadline is still open until Wednesday.",
+      "highlighted_phrases": [
+        {"phrase_id": "course_office_a2_001", "de": "die Anmeldung"},
+        {"phrase_id": "course_office_a2_002", "de": "sich für den Abendkurs anmelden"},
+        {"phrase_id": "course_office_a2_005", "de": "die Frist"}
+      ]
+    },
+    {
+      "de": "Karim fragt, ob er die Kursgebühr überweisen kann. Das ist möglich. Nach der Zahlung bekommt er eine E-Mail, die seine Anmeldung bestätigt. Dann möchte er wissen, in welcher Gruppe er ist und ob der Unterricht pünktlich beginnt.",
+      "en": "Karim asks whether he can transfer the course fee. That is possible. After the payment he gets an email that confirms his registration. Then he wants to know which group he is in and whether the lesson begins on time.",
+      "highlighted_phrases": [
+        {"phrase_id": "course_office_a2_007", "de": "die Kursgebühr"},
+        {"phrase_id": "payments_bank_post_a2_010", "de": "überweisen"},
+        {"phrase_id": "course_office_a2_009", "de": "in welcher Gruppe er ist"}
+      ]
+    },
+    {
+      "de": "Zum Schluss bittet Karim noch um eine Teilnahmebescheinigung für seinen Arbeitgeber. Die Mitarbeiterin sagt, dass er sie am Ende des Kurses bekommt. Karim ist erleichtert. Jetzt kann er alles für den neuen Kurs erledigen.",
+      "en": "At the end Karim also asks for an attendance certificate for his employer. The employee says that he will get it at the end of the course. Karim is relieved. Now he can take care of everything for the new course.",
+      "highlighted_phrases": [
+        {"phrase_id": "course_office_a2_003", "de": "eine Teilnahmebescheinigung"},
+        {"phrase_id": "everyday_verbs_a2_001", "de": "erledigen"}
+      ]
+    }
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Warum möchte Karim den Abendkurs machen?",
+      "question_en": "Why does Karim want to take the evening course?",
+      "answer_de": "Weil er tagsüber arbeitet.",
+      "answer_en": "Because he works during the day."
+    },
+    {
+      "question_de": "Was bekommt Karim nach der Zahlung?",
+      "question_en": "What does Karim get after the payment?",
+      "answer_de": "Eine E-Mail, die seine Anmeldung bestätigt.",
+      "answer_en": "An email that confirms his registration."
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die Anmeldung", "en": "registration"},
+    {"de": "die Kursgebühr", "en": "course fee"},
+    {"de": "die Teilnahmebescheinigung", "en": "attendance certificate"}
+  ]
+}

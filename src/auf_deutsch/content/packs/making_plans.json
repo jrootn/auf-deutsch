@@ -1,0 +1,420 @@
+{
+  "pack_id": "making_plans",
+  "pack_name": "Making Plans",
+  "level": "A2",
+  "situation": "Suggesting things to do, accepting or declining invitations, organising meetups",
+  "cover_emoji": "🗓️",
+  "phrases": [
+    {
+      "id": "making_plans_001",
+      "de": "Hast du Lust, ins Kino zu gehen?",
+      "en": "Do you fancy going to the cinema?",
+      "literal": "Have you desire, to-the cinema to go?",
+      "usage": "'Lust haben' = to feel like / to fancy (doing something). The most natural way to suggest something in German.",
+      "register": "casual",
+      "examples": [
+        {"de": "Hast du Lust auf ein Bier?", "en": "Do you fancy a beer?"},
+        {"de": "Ich hätte Lust auf Pizza.", "en": "I fancy pizza. / I'd like pizza."}
+      ],
+      "variations": [
+        {"de": "Hast du Lust auf...?", "en": "Do you fancy...? (+ noun, very common)"},
+        {"de": "Wollen wir ins Kino gehen?", "en": "Shall we go to the cinema?"}
+      ],
+      "related_ids": ["making_plans_005", "making_plans_002"],
+      "grammar_note": "'Lust haben auf + accusative' = to feel like (something). 'Lust haben zu + infinitive' = to feel like doing. 'Keine Lust' = not in the mood / don't feel like it.",
+      "tags": ["suggestion", "casual", "invitation"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_002",
+      "de": "Was hältst du davon, wenn wir kochen?",
+      "en": "What do you think about us cooking?",
+      "literal": "What hold you from-it, if we cook?",
+      "usage": "Suggest an activity. 'Was hältst du davon?' = What do you think about that? A slightly more sophisticated invitation.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Was hältst du davon, am Samstag wandern zu gehen?", "en": "What do you think about going hiking on Saturday?"},
+        {"de": "Was hältst du von dieser Idee?", "en": "What do you think of this idea?"}
+      ],
+      "variations": [
+        {"de": "Wie wäre es, wenn wir kochen?", "en": "How about if we cook?"}
+      ],
+      "related_ids": ["making_plans_001"],
+      "grammar_note": "'halten von' = to think of/about (opinion). 'Was hältst du davon?' = What do you think of it? 'davon' = of that (da + von). 'wenn' + verb at end = if/when clause.",
+      "tags": ["suggestion", "opinion", "activity"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_003",
+      "de": "Sollen wir heute Abend was unternehmen?",
+      "en": "Shall we do something tonight?",
+      "literal": "Shall we tonight something undertake?",
+      "usage": "Open-ended suggestion for an evening activity. 'was' = etwas (colloquial contraction).",
+      "register": "casual",
+      "examples": [
+        {"de": "Habt ihr Lust, was zu unternehmen?", "en": "Do you guys feel like doing something?"},
+        {"de": "Ich würde gerne was unternehmen.", "en": "I'd like to do something."}
+      ],
+      "variations": [
+        {"de": "Was machen wir heute Abend?", "en": "What shall we do tonight?"}
+      ],
+      "related_ids": ["making_plans_001"],
+      "grammar_note": "unternehmen = to undertake / to do something (an activity). 'was' = etwas in casual speech. 'sollen' = shall (expresses a proposal for collective action).",
+      "tags": ["evening", "suggestion", "open-ended"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_004",
+      "de": "Ich würde gerne mal ein Museum besuchen.",
+      "en": "I'd love to visit a museum sometime.",
+      "literal": "I would gladly sometime a museum visit.",
+      "usage": "Express a wish to do something. 'mal' = sometime/at some point (softens and makes it less demanding).",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich würde gerne mal nach Wien fahren.", "en": "I'd love to go to Vienna sometime."},
+        {"de": "Das würde ich auch gerne machen!", "en": "I'd love to do that too!"}
+      ],
+      "variations": [
+        {"de": "Ich hätte Lust, ein Museum zu besuchen.", "en": "I'd fancy visiting a museum."}
+      ],
+      "related_ids": ["making_plans_005"],
+      "grammar_note": "'würde + infinitive' = would (Konjunktiv II). 'gerne/gern' = gladly/would like to. 'mal' = sometime/once (coloquial particle that softens wishes). Very natural combination.",
+      "tags": ["wish", "suggestion", "activity"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_005",
+      "de": "Das klingt super! Ich bin dabei.",
+      "en": "That sounds great! I'm in.",
+      "literal": "That sounds super! I am there-by.",
+      "usage": "Enthusiastically accept a plan. 'dabei sein' = to be part of it / to be in.",
+      "register": "casual",
+      "examples": [
+        {"de": "Klingt gut! Wann denn?", "en": "Sounds good! When though?"},
+        {"de": "Super Idee — ich bin dabei!", "en": "Great idea — I'm in!"}
+      ],
+      "variations": [
+        {"de": "Klingt gut!", "en": "Sounds good!"},
+        {"de": "Ich komme gerne mit!", "en": "I'd love to come along!"}
+      ],
+      "related_ids": ["making_plans_001"],
+      "grammar_note": "klingen = to sound (klingt = sounds). 'dabei sein' = to be in on something. 'Ich bin dabei' = I'm in (count me in). Very common acceptance phrase.",
+      "tags": ["acceptance", "enthusiasm", "positive"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_006",
+      "de": "Ich kann leider nicht — ich habe schon etwas vor.",
+      "en": "I unfortunately can't — I already have plans.",
+      "literal": "I can unfortunately not — I have already something before.",
+      "usage": "'Etwas vorhaben' = to have plans / have something on. The polite way to decline without over-explaining.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Am Samstag habe ich leider schon etwas vor.", "en": "On Saturday I unfortunately already have plans."},
+        {"de": "Was hast du am Wochenende vor?", "en": "What do you have planned for the weekend?"}
+      ],
+      "variations": [
+        {"de": "Da habe ich leider schon was.", "en": "I unfortunately already have something on then."}
+      ],
+      "related_ids": ["making_plans_007"],
+      "grammar_note": "vorhaben = to have planned / to intend to (separable: 'habe vor'). 'Ich habe etwas vor' = I have something on. Ask: 'Was hast du vor?' = What do you have planned?",
+      "tags": ["decline", "busy", "polite"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_007",
+      "de": "Ein anderes Mal vielleicht — ich melde mich!",
+      "en": "Maybe another time — I'll be in touch!",
+      "literal": "Another time maybe — I report myself!",
+      "usage": "Soften a decline with a future promise. Leaves the door open without committing.",
+      "register": "casual",
+      "examples": [
+        {"de": "Diesmal schaffe ich es nicht, aber nächstes Mal bin ich dabei!", "en": "I can't make it this time, but next time I'm in!"},
+        {"de": "Können wir das auf nächste Woche verschieben?", "en": "Can we push that to next week?"}
+      ],
+      "variations": [
+        {"de": "Nächstes Mal!", "en": "Next time!"},
+        {"de": "Lass uns einen anderen Termin finden.", "en": "Let's find another time."}
+      ],
+      "related_ids": ["making_plans_006"],
+      "grammar_note": "'Ein anderes Mal' = another time/occasion. 'vielleicht' = maybe. Paired with 'ich melde mich' (I'll get back to you) — this is a warm decline that doesn't close the door.",
+      "tags": ["decline", "another time", "friendly"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_008",
+      "de": "Wie wäre es mit einem Spaziergang?",
+      "en": "How about a walk?",
+      "literal": "How would it be with a walk?",
+      "usage": "'Wie wäre es mit...?' = How about...? Polite, open suggestion. Add any noun after 'mit'.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Wie wäre es mit einem Kaffee?", "en": "How about a coffee?"},
+        {"de": "Wie wäre es, wenn wir wandern gehen?", "en": "How about if we go hiking?"}
+      ],
+      "variations": [
+        {"de": "Was würdest du von einem Spaziergang halten?", "en": "What would you think about a walk?"}
+      ],
+      "related_ids": ["making_plans_001"],
+      "grammar_note": "'Wie wäre es mit + dative?' = How about + noun? 'wäre' = would be (Konjunktiv II). 'mit' always takes dative: 'einem Spaziergang' (dative masculine).",
+      "tags": ["suggestion", "polite", "activity"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_009",
+      "de": "Wann soll das stattfinden?",
+      "en": "When is that supposed to happen?",
+      "literal": "When shall that take-place?",
+      "usage": "Ask when a planned event will happen. 'stattfinden' = to take place — for events, meetings, parties.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wann findet die Party statt?", "en": "When does the party take place?"},
+        {"de": "Das Event findet nächsten Freitag statt.", "en": "The event takes place next Friday."}
+      ],
+      "variations": [
+        {"de": "Wann ist das?", "en": "When is that?"},
+        {"de": "Wann findet das statt?", "en": "When does that take place?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "stattfinden = to take place (separable: 'findet statt'). Used for scheduled events. Compare 'passieren' (to happen, often unexpectedly) vs 'stattfinden' (to take place, planned).",
+      "tags": ["event", "schedule", "question"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_010",
+      "de": "Wer kommt noch alles?",
+      "en": "Who else is coming?",
+      "literal": "Who comes still all?",
+      "usage": "Ask about other attendees. 'noch alles' = all/everyone else — implies you know some people are coming but want the full list.",
+      "register": "casual",
+      "examples": [
+        {"de": "Wer ist noch dabei?", "en": "Who else is in?"},
+        {"de": "Kommen auch Tom und Lisa?", "en": "Are Tom and Lisa coming too?"}
+      ],
+      "variations": [
+        {"de": "Wer ist noch dabei?", "en": "Who else is involved?"}
+      ],
+      "related_ids": ["making_plans_009"],
+      "grammar_note": "'noch alles' = everyone else (colloquial). 'alles' here = everything/everyone in colloquial German. 'Wer kommt alles?' = Who all is coming? / What's the guest list?",
+      "tags": ["guest list", "social", "question"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_011",
+      "de": "Soll ich etwas mitbringen?",
+      "en": "Shall I bring something?",
+      "literal": "Shall I something bring-along?",
+      "usage": "Offer to bring something to a gathering. Always polite and appreciated in Germany.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Soll ich Wein mitbringen?", "en": "Shall I bring wine?"},
+        {"de": "Bring bitte was zu trinken mit!", "en": "Please bring something to drink!"}
+      ],
+      "variations": [
+        {"de": "Kann ich etwas mitbringen?", "en": "Can I bring something?"}
+      ],
+      "related_ids": ["making_plans_010"],
+      "grammar_note": "mitbringen = to bring along (separable: 'bringe mit'). 'soll ich?' = shall I? (offering). 'Bring was mit' = bring something along (imperative).",
+      "tags": ["hosting", "offering", "guest"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_012",
+      "de": "Ich muss leider noch schauen, ob ich kann.",
+      "en": "I unfortunately still need to check if I can.",
+      "literal": "I must unfortunately still look, whether I can.",
+      "usage": "A non-committal response — you're interested but can't confirm yet. Very common and perfectly acceptable.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich schaue, ob das klappt, und melde mich!", "en": "I'll check if it works out and get back to you!"},
+        {"de": "Ich kann noch nicht sagen, ob ich Zeit habe.", "en": "I can't say yet whether I'll have time."}
+      ],
+      "variations": [
+        {"de": "Ich sage dir Bescheid.", "en": "I'll let you know."}
+      ],
+      "related_ids": ["making_plans_006", "making_plans_007"],
+      "grammar_note": "'ob' = whether/if (subordinate clause — verb at end). 'Ich schaue, ob ich kann' = I'll check whether I can. 'ob' always introduces an indirect yes/no question.",
+      "tags": ["uncertain", "non-committal", "honest"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_013",
+      "de": "Lass uns das konkret festlegen.",
+      "en": "Let's pin that down concretely.",
+      "literal": "Let us that concretely fix-down.",
+      "usage": "Push a plan from vague to specific. Useful when people keep saying 'sometime' but never commit.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Wir haben so viel geredet — lass uns endlich einen Termin festlegen!", "en": "We've talked so much — let's finally set a date!"},
+        {"de": "Wann genau? Lass uns das festmachen.", "en": "When exactly? Let's lock that in."}
+      ],
+      "variations": [
+        {"de": "Wann genau?", "en": "When exactly?"},
+        {"de": "Können wir das konkret planen?", "en": "Can we plan that concretely?"}
+      ],
+      "related_ids": ["making_plans_009"],
+      "grammar_note": "festlegen = to determine/pin down (separable: 'lege fest'). 'Lass uns' = Let us / Let's (Imperativ of 'lassen' + 'uns'). 'konkret' = concretely/specifically.",
+      "tags": ["commitment", "specific", "planning"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_014",
+      "de": "Das passt mir gut.",
+      "en": "That works well for me.",
+      "literal": "That suits me well.",
+      "usage": "Accept a proposed time or plan cleanly. 'passen' for schedules is more natural than 'funktionieren'.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Freitag um sieben passt mir sehr gut.", "en": "Friday at seven works very well for me."},
+        {"de": "Das passt mir leider überhaupt nicht.", "en": "That unfortunately doesn't work at all for me."}
+      ],
+      "variations": [
+        {"de": "Das klappt bei mir.", "en": "That works for me."},
+        {"de": "Passt!", "en": "Works! / Perfect! (very short, casual)"}
+      ],
+      "related_ids": ["making_plans_005"],
+      "grammar_note": "'passen' + dative = to suit/fit (for schedules). 'mir' = dative of 'ich'. 'Das passt mir gut' = that suits me well. Can be negated: 'Das passt mir gar nicht' = that doesn't work for me at all.",
+      "tags": ["acceptance", "schedule", "positive"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_015",
+      "de": "Lass uns in Verbindung bleiben!",
+      "en": "Let's keep in touch!",
+      "literal": "Let us in connection stay!",
+      "usage": "A warm parting phrase when you want to continue the relationship. Standard at the end of a meeting or event.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das war toll — lass uns in Verbindung bleiben!", "en": "That was great — let's keep in touch!"},
+        {"de": "Ich freue mich, dass wir uns nochmal gesehen haben!", "en": "I'm glad we saw each other again!"}
+      ],
+      "variations": [
+        {"de": "Meld dich mal!", "en": "Drop me a line sometime!"},
+        {"de": "Wir sollten uns öfter sehen!", "en": "We should see each other more often!"}
+      ],
+      "related_ids": [],
+      "grammar_note": "in Verbindung bleiben = to stay in touch (literally 'to remain in connection'). 'Lass uns' = let's (Imperativ of lassen + uns). A social phrase rather than a concrete plan.",
+      "tags": ["farewell", "social", "networking"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_016",
+      "de": "Ich freue mich schon darauf!",
+      "en": "I'm already looking forward to it!",
+      "literal": "I am-pleased-about already on-it!",
+      "usage": "Express anticipation after plans are confirmed. Very warm and enthusiastic.",
+      "register": "casual",
+      "examples": [
+        {"de": "Super, abgemacht! Ich freue mich schon.", "en": "Great, it's a deal! I'm already looking forward to it."},
+        {"de": "Ich freue mich total darauf!", "en": "I'm so looking forward to it!"}
+      ],
+      "variations": [
+        {"de": "Das wird bestimmt schön!", "en": "It'll definitely be nice!"},
+        {"de": "Ich kann es kaum erwarten!", "en": "I can hardly wait!"}
+      ],
+      "related_ids": ["making_plans_005"],
+      "grammar_note": "sich freuen auf + accusative = to look forward to. 'darauf' = on/for it (da + auf). 'schon' here = already (not 'beautiful'). 'Ich freue mich schon' = I'm already looking forward to it.",
+      "tags": ["anticipation", "positive", "farewell"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_017",
+      "de": "Abgemacht!",
+      "en": "It's a deal! / Agreed!",
+      "literal": "Made-off! / Done deal!",
+      "usage": "Seal a plan or agreement. Short, punchy, satisfying. The German handshake in word form.",
+      "register": "casual",
+      "examples": [
+        {"de": "Samstag um acht — abgemacht!", "en": "Saturday at eight — it's a deal!"},
+        {"de": "Okay, abgemacht! Bis dann.", "en": "Okay, agreed! Until then."}
+      ],
+      "variations": [
+        {"de": "Einverstanden!", "en": "Agreed! (more formal)"},
+        {"de": "Gut, dann machen wir das so.", "en": "Good, then we'll do it like that."}
+      ],
+      "related_ids": ["making_plans_014"],
+      "grammar_note": "'abmachen' = to arrange/agree (separable). 'abgemacht' = past participle used as standalone exclamation: 'It's done!' / 'Agreed!'. One of the most satisfying German words to use.",
+      "tags": ["agreement", "deal", "sealing"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_018",
+      "de": "Gib mir kurz Bescheid, ob du kommst.",
+      "en": "Let me know quickly whether you're coming.",
+      "literal": "Give me briefly notice, whether you come.",
+      "usage": "'Bescheid geben' = to let someone know. Essential for organising group events.",
+      "register": "casual",
+      "examples": [
+        {"de": "Sag mir Bescheid, wenn du weißt, ob du kommen kannst.", "en": "Let me know when you know whether you can come."},
+        {"de": "Ich gebe dir morgen Bescheid.", "en": "I'll let you know tomorrow."}
+      ],
+      "variations": [
+        {"de": "Sag mir Bescheid!", "en": "Let me know!"},
+        {"de": "Lass mich wissen, ob du kommst.", "en": "Let me know if you're coming."}
+      ],
+      "related_ids": ["making_plans_012"],
+      "grammar_note": "Bescheid geben = to let know/inform (separable: 'gebe Bescheid'). 'ob' = whether (subordinate clause: verb at end). 'ob du kommst' = whether you're coming.",
+      "tags": ["RSVP", "organising", "request"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "making_plans_019",
+      "de": "Können wir spontan etwas machen?",
+      "en": "Can we do something spontaneously?",
+      "literal": "Can we spontaneous something do?",
+      "usage": "Propose an unplanned activity. 'spontan' is a favourite word in casual German — embrace it.",
+      "register": "casual",
+      "examples": [
+        {"de": "Bist du spontan? Ich wäre gerade in der Nähe.", "en": "Are you spontaneous? I happen to be nearby."},
+        {"de": "Ich bin heute ziemlich spontan.", "en": "I'm pretty spontaneous today."}
+      ],
+      "variations": [
+        {"de": "Ich bin heute Abend spontan.", "en": "I'm free / spontaneous tonight."}
+      ],
+      "related_ids": ["making_plans_003"],
+      "grammar_note": "'spontan' = spontaneously (adjective and adverb). 'Bist du spontan?' = Are you up for something spontaneous? Very commonly used in everyday German conversation.",
+      "tags": ["spontaneous", "casual", "flexible"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "making_plans_020",
+      "de": "Das hätte ich früher wissen sollen!",
+      "en": "I should have known that sooner!",
+      "literal": "That would-have I earlier know should!",
+      "usage": "Express mild regret that plans conflicted because you weren't informed in time. Lighthearted, not accusatory.",
+      "register": "casual",
+      "examples": [
+        {"de": "Oh! Da hätte ich mir den Freitag freigehalten.", "en": "Oh! I would have kept Friday free for that."},
+        {"de": "Du hättest mich früher fragen sollen!", "en": "You should have asked me sooner!"}
+      ],
+      "variations": [
+        {"de": "Das wusste ich nicht!", "en": "I didn't know that!"},
+        {"de": "Du hättest früher fragen sollen!", "en": "You should have asked earlier!"}
+      ],
+      "related_ids": ["making_plans_006"],
+      "grammar_note": "Konjunktiv II (past): 'hätte...sollen' = should have. 'Das hätte ich wissen sollen' = I should have known that. Used for past regrets and hypotheticals. Very expressive.",
+      "tags": ["regret", "past", "casual"],
+      "level": "A2",
+      "difficulty": 2
+    }
+  ]
+}

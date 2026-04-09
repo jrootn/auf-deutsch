@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "phone_texting_d1",
+  "pack_id": "phone_texting",
+  "title": "A missed call",
+  "situation": "You missed a call from an unknown German number. You call back and it turns out to be a colleague from work.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Stimme", "de": "Hallo?", "en": "Hello?"},
+    {"speaker": "Du", "de": "Guten Tag, hier ist James Miller. Ich habe einen Anruf von dieser Nummer verpasst.", "en": "Good day, this is James Miller. I missed a call from this number."},
+    {"speaker": "Kollegin", "de": "Ach so, hallo James! Hier ist Petra aus der Buchhaltung. Ich habe Sie wegen des Meetings morgen angerufen.", "en": "I see, hello James! This is Petra from accounting. I called you about tomorrow's meeting."},
+    {"speaker": "Du", "de": "Ah, kein Problem! Können Sie mir kurz eine Nachricht schicken mit den Details? Ich bin gerade unterwegs.", "en": "Ah, no problem! Can you send me a quick message with the details? I'm on the go right now."},
+    {"speaker": "Kollegin", "de": "Ja, mache ich. Das Meeting ist um zehn Uhr in Raum drei. Ist das okay für Sie?", "en": "Yes, I will. The meeting is at ten o'clock in room three. Is that okay for you?"},
+    {"speaker": "Du", "de": "Ja, das passt. Danke für den Anruf — bis morgen!", "en": "Yes, that works. Thanks for the call — see you tomorrow!"}
+  ],
+  "target_phrase_ids": ["phone_texting_003", "phone_texting_008", "phone_texting_012", "phone_texting_017"]
+}

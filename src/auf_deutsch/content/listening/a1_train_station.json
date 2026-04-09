@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a1_train_station",
+  "title": "At the Train Station",
+  "level": "A1",
+  "cover_emoji": "🚆",
+  "situation": "You ask which platform your train leaves from.",
+  "focus": "platforms, departure times, and asking for clarification",
+  "estimated_minutes": 6,
+  "recommended_order": 30,
+  "related_pack_ids": ["transport", "numbers_time", "help_clarify"],
+  "tips": [
+    "Platforms and times are the main information here.",
+    "Listen for 'Gleis' and the departure time.",
+    "On stations, short replies still carry the key answer."
+  ],
+  "lines": [
+    {"speaker": "Du", "de": "Entschuldigung, von welchem Gleis fährt der Zug nach Dresden?", "en": "Excuse me, from which platform does the train to Dresden leave?"},
+    {"speaker": "Mitarbeiter", "de": "Der Zug fährt heute von Gleis sieben.", "en": "The train leaves from platform seven today."},
+    {"speaker": "Du", "de": "Und wann fährt er ab?", "en": "And when does it leave?"},
+    {"speaker": "Mitarbeiter", "de": "Um vierzehn Uhr zehn.", "en": "At fourteen ten."},
+    {"speaker": "Du", "de": "Danke, ich habe es jetzt verstanden.", "en": "Thanks, I understand now."}
+  ],
+  "questions": [
+    {
+      "question_de": "Wohin fährt der Zug?",
+      "question_en": "Where is the train going?",
+      "hint": "The destination appears in the very first question.",
+      "answer_de": "Der Zug fährt nach Dresden.",
+      "answer_en": "The train is going to Dresden.",
+      "explanation": "Destinations after 'nach' are one of the most useful station listening targets."
+    },
+    {
+      "question_de": "Von welchem Gleis fährt der Zug ab?",
+      "question_en": "From which platform does the train leave?",
+      "hint": "Listen for the word 'Gleis' plus a number.",
+      "answer_de": "Er fährt von Gleis sieben ab.",
+      "answer_en": "It leaves from platform seven.",
+      "explanation": "The employee answers the platform question directly and simply."
+    },
+    {
+      "question_de": "Wann fährt der Zug?",
+      "question_en": "When does the train leave?",
+      "hint": "The time is spoken in 24-hour style.",
+      "answer_de": "Der Zug fährt um vierzehn Uhr zehn.",
+      "answer_en": "The train leaves at 14:10.",
+      "explanation": "Train announcements and station staff often use the 24-hour clock."
+    }
+  ]
+}

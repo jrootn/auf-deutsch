@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a2_cafe_friends",
+  "title": "Two Friends in a Café",
+  "level": "A2",
+  "cover_emoji": "☕",
+  "situation": "Two friends talk about stress, plans, and what they need this week.",
+  "focus": "feelings, reasons, and everyday planning",
+  "estimated_minutes": 6,
+  "recommended_order": 130,
+  "related_pack_ids": ["small_talk", "feelings", "making_plans"],
+  "tips": [
+    "This one is more natural and less transactional.",
+    "Listen for feelings words and the reason behind them.",
+    "Focus on what each person wants to do next."
+  ],
+  "lines": [
+    {"speaker": "Mina", "de": "Du siehst müde aus. Ist alles okay bei dir?", "en": "You look tired. Is everything okay with you?"},
+    {"speaker": "Luca", "de": "Ja, nur ein bisschen gestresst. Ich habe diese Woche jeden Tag Überstunden gemacht.", "en": "Yes, just a bit stressed. I have done overtime every day this week."},
+    {"speaker": "Mina", "de": "Dann brauchst du wirklich eine Pause.", "en": "Then you really need a break."},
+    {"speaker": "Luca", "de": "Genau. Deshalb möchte ich am Samstag nur schlafen, kochen und niemanden treffen.", "en": "Exactly. That is why on Saturday I just want to sleep, cook, and meet nobody."},
+    {"speaker": "Mina", "de": "Klingt vernünftig. Wenn du willst, bringe ich dir Suppe vorbei.", "en": "Sounds sensible. If you want, I can bring you soup."}
+  ],
+  "questions": [
+    {
+      "question_de": "Wie fühlt sich Luca?",
+      "question_en": "How does Luca feel?",
+      "hint": "He answers directly after the first question.",
+      "answer_de": "Er fühlt sich müde und ein bisschen gestresst.",
+      "answer_en": "He feels tired and a bit stressed.",
+      "explanation": "A2 listening often combines physical and emotional states in one answer."
+    },
+    {
+      "question_de": "Warum möchte Luca am Samstag nichts Großes machen?",
+      "question_en": "Why does Luca not want to do anything big on Saturday?",
+      "hint": "Listen for 'Deshalb'.",
+      "answer_de": "Weil er die ganze Woche Überstunden gemacht hat und eine Pause braucht.",
+      "answer_en": "Because he has worked overtime all week and needs a break.",
+      "explanation": "The cause is spread across two lines: stress, overtime, and the need for rest."
+    },
+    {
+      "question_de": "Was bietet Mina am Ende an?",
+      "question_en": "What does Mina offer at the end?",
+      "hint": "The offer comes in a wenn-clause sentence.",
+      "answer_de": "Sie bietet an, ihm Suppe vorbeizubringen.",
+      "answer_en": "She offers to bring him soup.",
+      "explanation": "'vorbeibringen' here means to bring something by."
+    }
+  ]
+}

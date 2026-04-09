@@ -1,0 +1,55 @@
+{
+  "story_id": "in_der_stadt",
+  "title_de": "In der Stadt",
+  "title_en": "In the City",
+  "level": "A1",
+  "pack_ids": ["directions_basics", "transport"],
+  "situation": "Mila is in a new city and asks how to get to the museum.",
+  "cover_emoji": "🏙️",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Mila ist zum ersten Mal in Leipzig. Sie möchte ins Museum, aber sie kennt den Weg nicht. Deshalb fragt sie einen Mann auf der Straße: 'Wie komme ich zum Museum?'",
+      "en": "Mila is in Leipzig for the first time. She wants to go to the museum, but she does not know the way. So she asks a man in the street, 'How do I get to the museum?'",
+      "highlighted_phrases": [
+        {"phrase_id": "transport_006", "de": "Wie komme ich zum Museum"}
+      ]
+    },
+    {
+      "de": "Der Mann erklärt ruhig: 'Gehen Sie geradeaus. An der Ampel links. Dann rechts. Das Museum ist an der Ecke, neben dem Supermarkt.' Mila hört genau zu und bedankt sich.",
+      "en": "The man explains calmly: 'Go straight ahead. Left at the traffic light. Then right. The museum is on the corner, next to the supermarket.' Mila listens carefully and thanks him.",
+      "highlighted_phrases": [
+        {"phrase_id": "directions_basics_001", "de": "Gehen Sie geradeaus"},
+        {"phrase_id": "directions_basics_004", "de": "An der Ampel links"},
+        {"phrase_id": "directions_basics_003", "de": "Dann rechts"},
+        {"phrase_id": "directions_basics_005", "de": "an der Ecke"},
+        {"phrase_id": "directions_basics_006", "de": "neben dem Supermarkt"}
+      ]
+    },
+    {
+      "de": "Nach ein paar Minuten sieht Mila das Gebäude. Es ist wirklich nicht weit. Sie lächelt und denkt: 'Jetzt kann ich schon besser nach dem Weg fragen.'",
+      "en": "After a few minutes Mila sees the building. It really is not far. She smiles and thinks, 'Now I can already ask for directions better.'",
+      "highlighted_phrases": [
+        {"phrase_id": "directions_basics_007", "de": "nicht weit"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Weg", "en": "way / route", "note": "Useful for directions: den Weg finden = to find the way."},
+    {"de": "genau zuhören", "en": "to listen carefully", "note": "A useful everyday phrase in any learning situation."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wohin möchte Mila gehen?",
+      "question_en": "Where does Mila want to go?",
+      "answer_de": "Sie möchte ins Museum gehen.",
+      "answer_en": "She wants to go to the museum."
+    },
+    {
+      "question_de": "Wo ist das Museum?",
+      "question_en": "Where is the museum?",
+      "answer_de": "Es ist an der Ecke, neben dem Supermarkt.",
+      "answer_en": "It is on the corner, next to the supermarket."
+    }
+  ]
+}

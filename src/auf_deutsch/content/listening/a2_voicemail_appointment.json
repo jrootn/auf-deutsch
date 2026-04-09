@@ -1,0 +1,48 @@
+{
+  "exercise_id": "a2_voicemail_appointment",
+  "title": "Voicemail About an Appointment",
+  "level": "A2",
+  "cover_emoji": "📞",
+  "situation": "A voicemail message explains that an appointment needs to be moved and gives a callback request.",
+  "focus": "phone messages, rescheduling, callback requests",
+  "estimated_minutes": 7,
+  "recommended_order": 145,
+  "related_pack_ids": ["appointments", "phone_texting", "public_services_a2"],
+  "tips": [
+    "Voicemails often give the reason first and the action you should take last.",
+    "Listen for names, dates, and any callback request.",
+    "You usually need only the practical message, not every filler phrase."
+  ],
+  "lines": [
+    {"speaker": "Mailbox", "de": "Guten Tag, hier spricht Frau Keller aus der Praxis am Markt.", "en": "Good day, this is Ms Keller from the practice at the market."},
+    {"speaker": "Mailbox", "de": "Ihr Termin am Donnerstag um zehn Uhr muss leider verschoben werden, weil die Ärztin krank ist.", "en": "Your appointment on Thursday at ten unfortunately has to be moved because the doctor is ill."},
+    {"speaker": "Mailbox", "de": "Könnten Sie uns bitte heute noch zurückrufen, damit wir einen neuen Termin vereinbaren können?", "en": "Could you please call us back today so that we can arrange a new appointment?"},
+    {"speaker": "Mailbox", "de": "Vielen Dank und auf Wiederhören.", "en": "Many thanks and goodbye."}
+  ],
+  "questions": [
+    {
+      "question_de": "Warum wird der Termin verschoben?",
+      "question_en": "Why is the appointment being moved?",
+      "hint": "The reason comes after 'weil'.",
+      "answer_de": "Weil die Ärztin krank ist.",
+      "answer_en": "Because the doctor is ill.",
+      "explanation": "The voicemail explains the reason briefly and clearly."
+    },
+    {
+      "question_de": "Was soll die Person jetzt machen?",
+      "question_en": "What should the person do now?",
+      "hint": "The third line contains the request.",
+      "answer_de": "Sie soll heute noch zurückrufen.",
+      "answer_en": "They should call back today.",
+      "explanation": "The callback is needed so that a new appointment can be arranged."
+    },
+    {
+      "question_de": "Wofür soll die Person zurückrufen?",
+      "question_en": "Why should the person call back?",
+      "hint": "Listen to the purpose after 'damit'.",
+      "answer_de": "Damit sie einen neuen Termin vereinbaren können.",
+      "answer_en": "So that they can arrange a new appointment.",
+      "explanation": "The practical goal of the call is to make a new appointment."
+    }
+  ]
+}

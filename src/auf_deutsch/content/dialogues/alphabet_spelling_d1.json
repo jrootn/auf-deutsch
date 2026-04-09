@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "alphabet_spelling_d1",
+  "pack_id": "alphabet_spelling",
+  "title": "Registering for a language course",
+  "situation": "You arrive for your first German class. The teacher takes your contact details and asks you to spell your name.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Lehrerin", "de": "Guten Morgen! Wie heißt du?", "en": "Good morning! What's your name?"},
+    {"speaker": "Du", "de": "Ich heiße Lara. Ich buchstabiere meinen Namen: L-A-R-A.", "en": "My name is Lara. I'll spell my name: L-A-R-A."},
+    {"speaker": "Lehrerin", "de": "Danke. Und deine E-Mail-Adresse?", "en": "Thanks. And your email address?"},
+    {"speaker": "Du", "de": "Meine E-Mail-Adresse ist lara@example.com.", "en": "My email address is lara@example.com."},
+    {"speaker": "Lehrerin", "de": "Gut. Meine Telefonnummer ist null drei null ...", "en": "Good. My phone number is zero three zero ..."},
+    {"speaker": "Du", "de": "Entschuldigung, können Sie die Nummer wiederholen?", "en": "Excuse me, could you repeat the number?"},
+    {"speaker": "Lehrerin", "de": "Natürlich. Null am Anfang. Und A wie Anton bei der Straße.", "en": "Of course. Zero at the beginning. And A as in Anton in the street name."}
+  ],
+  "target_phrase_ids": [
+    "alphabet_spelling_003",
+    "alphabet_spelling_008",
+    "alphabet_spelling_010",
+    "alphabet_spelling_011",
+    "alphabet_spelling_005"
+  ]
+}

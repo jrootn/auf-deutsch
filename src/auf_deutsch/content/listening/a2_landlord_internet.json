@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a2_landlord_internet",
+  "title": "Calling About the Internet",
+  "level": "A2",
+  "cover_emoji": "📶",
+  "situation": "A tenant calls the landlord because the internet is not working and a technician needs to come.",
+  "focus": "housing services, repairs, appointments, complaints",
+  "estimated_minutes": 7,
+  "recommended_order": 130,
+  "related_pack_ids": ["housing_services", "verb_patterns_a2", "appointments"],
+  "tips": [
+    "Listen for the exact problem first, then the solution.",
+    "A2 phone calls often mix apology, explanation, and next step in one sentence.",
+    "Notice the day and the time window for the appointment."
+  ],
+  "lines": [
+    {"speaker": "Mieterin", "de": "Guten Tag, mein Internetanschluss funktioniert seit gestern Abend nicht mehr.", "en": "Good day, my internet connection has not been working since yesterday evening."},
+    {"speaker": "Vermieter", "de": "Das tut mir leid. Haben Sie schon den Anbieter angerufen?", "en": "I am sorry. Have you already called the provider?"},
+    {"speaker": "Mieterin", "de": "Ja, dort hat man mir gesagt, dass ein Techniker kommen muss.", "en": "Yes, they told me there that a technician has to come."},
+    {"speaker": "Vermieter", "de": "In Ordnung. Wir können für Donnerstag zwischen neun und elf Uhr einen Termin vereinbaren.", "en": "All right. We can arrange an appointment for Thursday between nine and eleven."},
+    {"speaker": "Mieterin", "de": "Das passt. Ich arbeite zwar von zu Hause, aber in dieser Zeit bin ich da.", "en": "That works. I do work from home, but I am there during that time."},
+    {"speaker": "Vermieter", "de": "Gut, dann kümmere ich mich darum und schicke Ihnen gleich eine Bestätigung.", "en": "Good, then I will take care of it and send you a confirmation right away."}
+  ],
+  "questions": [
+    {
+      "question_de": "Was ist das Problem?",
+      "question_en": "What is the problem?",
+      "hint": "The first line gives the technical issue directly.",
+      "answer_de": "Der Internetanschluss funktioniert seit gestern Abend nicht mehr.",
+      "answer_en": "The internet connection has not been working since yesterday evening.",
+      "explanation": "The negative phrase nicht mehr signals that something used to work but no longer does."
+    },
+    {
+      "question_de": "Was sagt der Anbieter laut der Mieterin?",
+      "question_en": "What does the provider say, according to the tenant?",
+      "hint": "The third line explains the next required step.",
+      "answer_de": "Der Anbieter sagt, dass ein Techniker kommen muss.",
+      "answer_en": "The provider says that a technician has to come.",
+      "explanation": "This is the reason for the later appointment."
+    },
+    {
+      "question_de": "Wann ist der Termin?",
+      "question_en": "When is the appointment?",
+      "hint": "Listen for the weekday and the time window.",
+      "answer_de": "Der Termin ist am Donnerstag zwischen neun und elf Uhr.",
+      "answer_en": "The appointment is on Thursday between nine and eleven.",
+      "explanation": "The landlord gives a time window, not a single exact time."
+    }
+  ]
+}

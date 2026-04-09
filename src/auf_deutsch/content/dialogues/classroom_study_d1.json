@@ -1,0 +1,25 @@
+{
+  "dialogue_id": "classroom_study_d1",
+  "pack_id": "classroom_study",
+  "title": "In the first German lesson",
+  "situation": "A learner asks the teacher to repeat, explain, and spell something slowly.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Lehrerin", "de": "Heute üben wir das Alphabet und die Zahlen.", "en": "Today we are practising the alphabet and the numbers."},
+    {"speaker": "Du", "de": "Entschuldigung, ich habe das nicht verstanden.", "en": "Sorry, I did not understand that."},
+    {"speaker": "Lehrerin", "de": "Kein Problem. Ich erkläre die Übung noch einmal.", "en": "No problem. I will explain the exercise once again."},
+    {"speaker": "Du", "de": "Können Sie das bitte wiederholen?", "en": "Can you please repeat that?"},
+    {"speaker": "Lehrerin", "de": "Ja, natürlich. Können Sie zuerst Ihren Namen buchstabieren?", "en": "Yes, of course. Can you first spell your name?"},
+    {"speaker": "Du", "de": "Ja. Danach mache ich auch die Hausaufgabe für den Kurs.", "en": "Yes. After that I will also do the homework for the course."}
+  ],
+  "target_phrase_ids": [
+    "classroom_study_001",
+    "classroom_study_002",
+    "classroom_study_004",
+    "classroom_study_005",
+    "classroom_study_006",
+    "classroom_study_008",
+    "classroom_study_009",
+    "classroom_study_010"
+  ]
+}

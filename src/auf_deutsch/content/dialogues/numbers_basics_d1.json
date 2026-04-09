@@ -1,0 +1,15 @@
+{
+  "dialogue_id": "numbers_basics_d1",
+  "pack_id": "numbers_basics",
+  "title": "Giving a phone number",
+  "situation": "You are registering for a parcel pickup and need to give your phone number slowly.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Mitarbeiter", "de": "Können Sie mir bitte Ihre Telefonnummer sagen?", "en": "Could you tell me your phone number, please?"},
+    {"speaker": "Du", "de": "Ja, natürlich. Sie beginnt mit null eins fünf eins.", "en": "Yes, of course. It starts with zero one five one."},
+    {"speaker": "Mitarbeiter", "de": "Moment, bitte. Können Sie das wiederholen?", "en": "One moment, please. Could you repeat that?"},
+    {"speaker": "Du", "de": "Gern: null eins fünf eins, einundzwanzig, dreißig, zehn.", "en": "Sure: zero one five one, twenty-one, thirty, ten."},
+    {"speaker": "Mitarbeiter", "de": "Danke, jetzt habe ich die Nummer.", "en": "Thanks, now I have the number."}
+  ],
+  "target_phrase_ids": ["numbers_basics_001", "numbers_basics_002", "numbers_basics_009", "numbers_basics_008", "numbers_basics_004"]
+}

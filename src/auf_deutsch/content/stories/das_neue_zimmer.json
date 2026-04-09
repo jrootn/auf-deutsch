@@ -1,0 +1,63 @@
+{
+  "story_id": "das_neue_zimmer",
+  "title_de": "Das neue Zimmer",
+  "title_en": "The New Room",
+  "level": "A1",
+  "pack_ids": ["core_verbs", "home_rooms", "family_basics"],
+  "situation": "Marta has moved into a shared flat and shows her brother her new room on a video call.",
+  "cover_emoji": "🛏️",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Marta wohnt seit einer Woche in einer neuen WG in Köln. Am Abend ruft sie ihren Bruder an und zeigt ihm ihr Zimmer. \"Hier ist mein Bett, und dort steht mein Tisch\", sagt sie stolz.",
+      "en": "Marta has been living in a new shared flat in Cologne for a week. In the evening she calls her brother and shows him her room. 'Here is my bed, and over there is my table,' she says proudly.",
+      "highlighted_phrases": [
+        {"phrase_id": "core_verbs_002", "de": "wohnt"},
+        {"phrase_id": "home_rooms_009", "de": "Bett"},
+        {"phrase_id": "home_rooms_006", "de": "Tisch"}
+      ]
+    },
+    {
+      "de": "Ihr Bruder fragt: \"Gibt es auch eine große Küche?\" Marta lacht. \"Ja, die Küche ist klein, aber sehr schön. Im Wohnzimmer steht ein altes Sofa, und im Flur sind viele Schuhe.\"",
+      "en": "Her brother asks: 'Is there also a big kitchen?' Marta laughs. 'Yes, the kitchen is small but very nice. There is an old sofa in the living room, and there are many shoes in the hallway.'",
+      "highlighted_phrases": [
+        {"phrase_id": "home_rooms_001", "de": "Küche"},
+        {"phrase_id": "home_rooms_002", "de": "Wohnzimmer"},
+        {"phrase_id": "home_rooms_005", "de": "Flur"}
+      ]
+    },
+    {
+      "de": "Später kommt ihre Mitbewohnerin nach Hause und bringt Tee mit. Sie sagt: \"Wenn du willst, können wir später noch in der Küche sprechen.\" Marta nickt. Sie findet die Wohnung gemütlich und bleibt gern noch lange wach.",
+      "en": "Later her flatmate comes home and brings tea with her. She says: 'If you want, we can talk later in the kitchen.' Marta nods. She finds the flat cosy and likes staying awake for a long time.",
+      "highlighted_phrases": [
+        {"phrase_id": "core_verbs_009", "de": "bringt"},
+        {"phrase_id": "core_verbs_007", "de": "findet"},
+        {"phrase_id": "core_verbs_008", "de": "bleibt"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die WG", "en": "shared flat", "note": "Short for Wohngemeinschaft, a very common housing term in Germany."},
+    {"de": "gemütlich", "en": "cosy", "note": "One of the most culturally important everyday adjectives in German."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wem zeigt Marta ihr Zimmer?",
+      "question_en": "Who does Marta show her room to?",
+      "answer_de": "Sie zeigt ihr Zimmer ihrem Bruder.",
+      "answer_en": "She shows her room to her brother."
+    },
+    {
+      "question_de": "Was sagt Marta über die Küche?",
+      "question_en": "What does Marta say about the kitchen?",
+      "answer_de": "Sie sagt, dass die Küche klein, aber sehr schön ist.",
+      "answer_en": "She says that the kitchen is small but very nice."
+    },
+    {
+      "question_de": "Wie findet Marta die Wohnung?",
+      "question_en": "How does Marta find the flat?",
+      "answer_de": "Sie findet die Wohnung gemütlich.",
+      "answer_en": "She finds the flat cosy."
+    }
+  ]
+}

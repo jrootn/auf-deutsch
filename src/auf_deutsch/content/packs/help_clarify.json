@@ -1,0 +1,321 @@
+{
+  "pack_id": "help_clarify",
+  "pack_name": "Help & Clarification",
+  "level": "A1",
+  "situation": "Asking for help, saying you don't understand, slowing conversations down",
+  "cover_emoji": "🙋",
+  "phrases": [
+    {
+      "id": "help_clarify_001",
+      "de": "Ich verstehe nicht.",
+      "en": "I don't understand.",
+      "literal": "I understand not.",
+      "usage": "The single most important phrase for a language learner. Say it immediately — don't nod along when confused.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Tut mir leid, ich verstehe nicht.", "en": "Sorry, I don't understand."},
+        {"de": "Ich verstehe das Wort nicht.", "en": "I don't understand the word."}
+      ],
+      "variations": [
+        {"de": "Ich habe das nicht verstanden.", "en": "I didn't understand that. (past tense)"},
+        {"de": "Das verstehe ich nicht.", "en": "I don't understand that."}
+      ],
+      "related_ids": ["help_clarify_002", "help_clarify_003"],
+      "grammar_note": "verstehen = to understand. 'nicht' goes at the end of simple sentences.",
+      "tags": ["understanding", "essential", "beginner"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_002",
+      "de": "Können Sie bitte langsamer sprechen?",
+      "en": "Can you please speak more slowly?",
+      "literal": "Can you please slower speak?",
+      "usage": "Ask someone to slow down. Never be embarrassed to say this — it's completely normal and people will appreciate your honesty.",
+      "register": "polite",
+      "examples": [
+        {"de": "Entschuldigung, können Sie bitte etwas langsamer sprechen?", "en": "Sorry, could you speak a little more slowly?"},
+        {"de": "Kannst du langsamer sprechen, bitte?", "en": "Can you speak more slowly, please? (casual)"}
+      ],
+      "variations": [
+        {"de": "Bitte sprechen Sie langsamer!", "en": "Please speak more slowly! (imperative)"},
+        {"de": "Etwas langsamer, bitte.", "en": "A little slower, please."}
+      ],
+      "related_ids": ["help_clarify_001"],
+      "grammar_note": "Modal 'Können' + infinitive at end: 'Können Sie ... sprechen?'. 'langsamer' = comparative of 'langsam' (slow).",
+      "tags": ["speaking speed", "essential", "polite request"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_003",
+      "de": "Können Sie das bitte wiederholen?",
+      "en": "Can you please repeat that?",
+      "literal": "Can you that please repeat?",
+      "usage": "Ask for something to be repeated. Pair with 'Ich habe das nicht verstanden'.",
+      "register": "polite",
+      "examples": [
+        {"de": "Entschuldigung, können Sie das wiederholen?", "en": "Sorry, can you repeat that?"},
+        {"de": "Können Sie das nochmal sagen?", "en": "Can you say that again?"}
+      ],
+      "variations": [
+        {"de": "Nochmal, bitte.", "en": "Again, please. (very short, works fine)"},
+        {"de": "Wie bitte?", "en": "Pardon? / Come again? (the standard one-word response when you didn't catch something)"}
+      ],
+      "related_ids": ["help_clarify_001"],
+      "grammar_note": "wiederholen = to repeat. Modal verb 'Können' + infinitive at end.",
+      "tags": ["repetition", "clarification", "polite"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_004",
+      "de": "Wie bitte?",
+      "en": "Pardon? / Come again?",
+      "literal": "How please?",
+      "usage": "The quickest way to ask for repetition. Two words, totally natural, used by native speakers constantly.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie bitte? Ich habe das nicht gehört.", "en": "Pardon? I didn't hear that."},
+        {"de": "Wie bitte? Das ist sehr teuer!", "en": "Excuse me?! That's very expensive! (expressing surprise)"}
+      ],
+      "variations": [
+        {"de": "Bitte?", "en": "Sorry? / Pardon? (even shorter)"},
+        {"de": "Was haben Sie gesagt?", "en": "What did you say? (formal)"}
+      ],
+      "related_ids": ["help_clarify_003"],
+      "grammar_note": "'Wie bitte?' = literally 'How please?' It's a fixed phrase. Note: 'Wie bitte?!' with rising tone of disbelief = 'Excuse me?!' (expressing shock or annoyance).",
+      "tags": ["pardon", "repetition", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_005",
+      "de": "Was bedeutet das?",
+      "en": "What does that mean?",
+      "literal": "What means that?",
+      "usage": "Ask for the meaning of a word or phrase. Essential for learners.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Was bedeutet 'Gemütlichkeit'?", "en": "What does 'Gemütlichkeit' mean?"},
+        {"de": "Was bedeutet dieses Wort?", "en": "What does this word mean?"}
+      ],
+      "variations": [
+        {"de": "Was heißt das?", "en": "What does that mean? (equally common)"},
+        {"de": "Ich kenne das Wort nicht.", "en": "I don't know the word."}
+      ],
+      "related_ids": ["help_clarify_001"],
+      "grammar_note": "bedeuten = to mean (for words and concepts). heißen = also 'to mean' (especially for translating words): 'Was heißt 'Tisch' auf Englisch?' = 'What does 'Tisch' mean in English?'",
+      "tags": ["meaning", "vocabulary", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_006",
+      "de": "Wie schreibt man das?",
+      "en": "How do you spell/write that?",
+      "literal": "How writes one that?",
+      "usage": "Ask how to spell or write a word. Very useful at a hotel reception, post office, or doctor's surgery.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie schreibt man Ihren Namen?", "en": "How do you write your name?"},
+        {"de": "Können Sie das buchstabieren?", "en": "Can you spell that?"}
+      ],
+      "variations": [
+        {"de": "Können Sie das buchstabieren?", "en": "Can you spell that out?"},
+        {"de": "Wie buchstabiert man das?", "en": "How do you spell that?"}
+      ],
+      "related_ids": ["help_clarify_005"],
+      "grammar_note": "'man' = one/you (general, impersonal). 'Wie schreibt man?' = 'How does one write?' It's the generic 'you'.",
+      "tags": ["spelling", "writing", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_007",
+      "de": "Sprechen Sie Englisch?",
+      "en": "Do you speak English?",
+      "literal": "Speak you English?",
+      "usage": "Ask if someone speaks English. A lifesaver in emergencies — but try German first, then switch if needed.",
+      "register": "formal/neutral",
+      "examples": [
+        {"de": "Sprechen Sie Englisch? Mein Deutsch ist noch nicht so gut.", "en": "Do you speak English? My German is not that good yet."},
+        {"de": "Sprichst du Englisch?", "en": "Do you speak English? (casual)"}
+      ],
+      "variations": [
+        {"de": "Sprichst du Englisch?", "en": "Do you speak English? (casual)"},
+        {"de": "Gibt es hier jemanden, der Englisch spricht?", "en": "Is there someone here who speaks English?"}
+      ],
+      "related_ids": ["help_clarify_008"],
+      "grammar_note": "sprechen = to speak (irregular: sprichst, spricht). 'Sprechen Sie' = formal; 'Sprichst du' = casual.",
+      "tags": ["English", "language", "emergency"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_008",
+      "de": "Ich spreche ein bisschen Deutsch.",
+      "en": "I speak a little German.",
+      "literal": "I speak a bit German.",
+      "usage": "Introduce your German level honestly. Germans genuinely appreciate the effort, however small.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich spreche noch nicht so gut Deutsch.", "en": "I don't speak German so well yet."},
+        {"de": "Mein Deutsch ist noch nicht perfekt.", "en": "My German is not perfect yet."}
+      ],
+      "variations": [
+        {"de": "Ich lerne gerade Deutsch.", "en": "I'm currently learning German."},
+        {"de": "Mein Deutsch ist nicht so gut.", "en": "My German is not so good."}
+      ],
+      "related_ids": ["help_clarify_007"],
+      "grammar_note": "'ein bisschen' = a little bit (invariable phrase, doesn't change). 'Ich lerne gerade' = I'm currently learning ('gerade' = currently/right now).",
+      "tags": ["language level", "introduction", "honest"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_009",
+      "de": "Können Sie mir helfen?",
+      "en": "Can you help me?",
+      "literal": "Can you to-me help?",
+      "usage": "Ask for help from anyone. Simple, polite, and universally understood.",
+      "register": "polite",
+      "examples": [
+        {"de": "Entschuldigung, können Sie mir helfen?", "en": "Excuse me, can you help me?"},
+        {"de": "Kannst du mir kurz helfen?", "en": "Can you help me for a second? (casual)"}
+      ],
+      "variations": [
+        {"de": "Ich brauche Hilfe.", "en": "I need help."},
+        {"de": "Hilfe!", "en": "Help! (emergency)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'helfen' = to help. Takes dative: 'mir helfen' = help me (literally 'help to me'). 'helfen + dative' is always the pattern.",
+      "tags": ["help", "essential", "polite"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_010",
+      "de": "Ich habe eine Frage.",
+      "en": "I have a question.",
+      "literal": "I have a question.",
+      "usage": "Signal that you want to ask something. Polite opener before any question.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Entschuldigung, ich habe eine Frage.", "en": "Excuse me, I have a question."},
+        {"de": "Darf ich eine Frage stellen?", "en": "May I ask a question? (more formal)"}
+      ],
+      "variations": [
+        {"de": "Darf ich fragen?", "en": "May I ask?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "die Frage = the question (feminine). 'eine Frage haben' = to have a question. 'eine Frage stellen' = to ask/pose a question.",
+      "tags": ["question", "opener", "polite"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_011",
+      "de": "Wie sagt man das auf Deutsch?",
+      "en": "How do you say that in German?",
+      "literal": "How says one that in German?",
+      "usage": "Ask how to say something in German. An essential learner's question — use it constantly.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie sagt man 'butterfly' auf Deutsch?", "en": "How do you say 'butterfly' in German?"},
+        {"de": "Wie sagt man das auf Englisch?", "en": "How do you say that in English?"}
+      ],
+      "variations": [
+        {"de": "Was ist das auf Deutsch?", "en": "What is that in German?"},
+        {"de": "Wie heißt das auf Deutsch?", "en": "What is that called in German?"}
+      ],
+      "related_ids": ["help_clarify_005"],
+      "grammar_note": "'man' = one/you (impersonal). 'Wie sagt man?' = How does one say? = How do you say? This pattern is very useful: 'Wie macht man das?' = How do you do that?",
+      "tags": ["translation", "vocabulary", "learner"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_012",
+      "de": "Ich bin nicht sicher.",
+      "en": "I'm not sure.",
+      "literal": "I am not certain.",
+      "usage": "Express uncertainty. Useful when you're not confident about an answer or directions.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich bin nicht sicher, ob das stimmt.", "en": "I'm not sure if that's correct."},
+        {"de": "Ich bin mir nicht sicher.", "en": "I'm not sure. (reflexive emphasis — very common)"}
+      ],
+      "variations": [
+        {"de": "Ich weiß es nicht genau.", "en": "I don't know exactly."},
+        {"de": "Vielleicht.", "en": "Maybe / Perhaps."}
+      ],
+      "related_ids": [],
+      "grammar_note": "sicher = sure/certain. 'Ich bin nicht sicher' = I'm not sure. More emphatic: 'Ich bin mir nicht sicher' = I'm not sure (to myself).",
+      "tags": ["uncertainty", "honest", "response"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "help_clarify_013",
+      "de": "Das ist mir nicht klar.",
+      "en": "That's not clear to me.",
+      "literal": "That is to-me not clear.",
+      "usage": "A polite way to say you don't understand something. More specific than 'Ich verstehe nicht'.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das ist mir noch nicht ganz klar.", "en": "That's not quite clear to me yet."},
+        {"de": "Können Sie das erklären? Es ist mir nicht klar.", "en": "Can you explain that? It's not clear to me."}
+      ],
+      "variations": [
+        {"de": "Ich verstehe das noch nicht.", "en": "I don't understand that yet."}
+      ],
+      "related_ids": ["help_clarify_001"],
+      "grammar_note": "'mir' is dative (to me). 'klar sein' = to be clear. 'Das ist mir klar' = that is clear to me = I understand that.",
+      "tags": ["confusion", "clarification", "polite"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "help_clarify_014",
+      "de": "Können Sie das aufschreiben?",
+      "en": "Can you write that down?",
+      "literal": "Can you that write-down?",
+      "usage": "Ask someone to write something down. Invaluable when you can't catch a spoken word — especially for addresses and names.",
+      "register": "polite",
+      "examples": [
+        {"de": "Können Sie das bitte aufschreiben?", "en": "Can you please write that down?"},
+        {"de": "Können Sie mir die Adresse aufschreiben?", "en": "Can you write down the address for me?"}
+      ],
+      "variations": [
+        {"de": "Können Sie das für mich notieren?", "en": "Can you note that down for me?"}
+      ],
+      "related_ids": ["help_clarify_006"],
+      "grammar_note": "aufschreiben = to write down (separable: 'schreibe auf'). Modal 'Können' sends it to the end.",
+      "tags": ["writing", "help", "practical"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "help_clarify_015",
+      "de": "Danke für Ihre Geduld.",
+      "en": "Thank you for your patience.",
+      "literal": "Thanks for your patience.",
+      "usage": "Thank someone for being patient while you fumble with your German. A lovely phrase that Germans genuinely appreciate.",
+      "register": "polite",
+      "examples": [
+        {"de": "Entschuldigung für mein schlechtes Deutsch — danke für Ihre Geduld!", "en": "Sorry for my poor German — thank you for your patience!"},
+        {"de": "Danke für Ihre Hilfe und Geduld.", "en": "Thank you for your help and patience."}
+      ],
+      "variations": [
+        {"de": "Danke für Ihre Hilfe.", "en": "Thank you for your help."},
+        {"de": "Das ist sehr nett von Ihnen.", "en": "That's very kind of you."}
+      ],
+      "related_ids": ["help_clarify_009"],
+      "grammar_note": "'Ihre' = your (formal, possessive of Sie). die Geduld = patience (feminine). 'für + accusative' = for something.",
+      "tags": ["gratitude", "patience", "polite"],
+      "level": "A1",
+      "difficulty": 2
+    }
+  ]
+}

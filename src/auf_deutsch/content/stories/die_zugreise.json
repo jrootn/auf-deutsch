@@ -1,0 +1,64 @@
+{
+  "story_id": "die_zugreise",
+  "title_de": "Die Zugreise",
+  "title_en": "The Train Journey",
+  "level": "A2",
+  "pack_ids": ["travel_problems_a2", "phone_texting", "making_plans"],
+  "situation": "Mara is travelling to visit a friend, but delays and platform changes force her to reorganize the trip.",
+  "cover_emoji": "🚆",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "Mara fährt am Freitag nach Köln, um ihre Freundin Jana zu besuchen. Alles ist gut geplant, aber schon am Morgen gibt es ein Problem: Ihr Zug hat zwanzig Minuten Verspätung. Sofort denkt sie an ihren Anschluss in Frankfurt.",
+      "en": "Mara is travelling to Cologne on Friday to visit her friend Jana. Everything is well planned, but already in the morning there is a problem: her train is twenty minutes late. She immediately thinks about her connection in Frankfurt.",
+      "highlighted_phrases": [
+        {"phrase_id": "travel_problems_a2_001", "de": "Verspätung"},
+        {"phrase_id": "travel_problems_a2_003", "de": "Anschluss"}
+      ]
+    },
+    {
+      "de": "Im Zug schreibt sie Jana eine Nachricht: \"Ich komme wahrscheinlich später. Vielleicht verpasse ich den Anschluss.\" Jana antwortet schnell und sagt, dass das kein Problem ist. Trotzdem ist Mara nervös.",
+      "en": "On the train she writes Jana a message: 'I will probably come later. I might miss the connection.' Jana replies quickly and says that it is no problem. Nevertheless, Mara is nervous.",
+      "highlighted_phrases": [
+        {"phrase_id": "travel_problems_a2_004", "de": "verpasse ich den Anschluss"}
+      ]
+    },
+    {
+      "de": "In Frankfurt läuft Mara direkt zur Anzeigetafel. Dort sieht sie noch eine Überraschung: Das Gleis hat sich geändert. Der nächste Zug fährt nicht von Gleis sechs, sondern von Gleis neun ab. Schnell fragt sie einen Mitarbeiter, ob sie die neue Verbindung noch schafft.",
+      "en": "In Frankfurt Mara runs straight to the departure board. There she sees another surprise: the platform has changed. The next train is not leaving from platform six but from platform nine. She quickly asks an employee whether she can still make the new connection.",
+      "highlighted_phrases": [
+        {"phrase_id": "travel_problems_a2_006", "de": "Das Gleis hat sich geändert"},
+        {"phrase_id": "travel_problems_a2_005", "de": "Gleis neun"}
+      ]
+    },
+    {
+      "de": "Am Ende kommt Mara nur dreißig Minuten später in Köln an. Jana wartet schon am Bahnhof und winkt. \"Die Reise war anstrengend\", sagt Mara, \"aber jetzt bin ich endlich da.\" Dann gehen beide zusammen ins Cafe.",
+      "en": "In the end, Mara arrives in Cologne only thirty minutes later. Jana is already waiting at the station and waves. 'The trip was exhausting,' says Mara, 'but now I am finally here.' Then they go to the cafe together.",
+      "highlighted_phrases": []
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die Anzeigetafel", "en": "departure board / display board", "note": "A very useful station word for travel in German-speaking countries."},
+    {"de": "winken", "en": "to wave", "note": "Common everyday verb in meeting and farewell scenes."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Warum ist Mara im Zug schon nervös?",
+      "question_en": "Why is Mara already nervous on the train?",
+      "answer_de": "Weil ihr Zug Verspätung hat und sie an ihren Anschluss in Frankfurt denkt.",
+      "answer_en": "Because her train is delayed and she is thinking about her connection in Frankfurt."
+    },
+    {
+      "question_de": "Was sieht Mara an der Anzeigetafel in Frankfurt?",
+      "question_en": "What does Mara see on the departure board in Frankfurt?",
+      "answer_de": "Sie sieht, dass sich das Gleis geändert hat und der Zug jetzt von Gleis neun abfährt.",
+      "answer_en": "She sees that the platform has changed and the train now departs from platform nine."
+    },
+    {
+      "question_de": "Wie endet die Reise?",
+      "question_en": "How does the journey end?",
+      "answer_de": "Mara kommt nur etwas später an, und Jana wartet schon am Bahnhof auf sie.",
+      "answer_en": "Mara arrives only a bit later, and Jana is already waiting for her at the station."
+    }
+  ]
+}

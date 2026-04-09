@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a2_evening_plan_compromise",
+  "title": "Finding a Compromise for the Evening",
+  "level": "A2",
+  "cover_emoji": "🤝",
+  "situation": "Two friends react to different plans and try to agree on a time that works for both.",
+  "focus": "social reactions, agreement, soft disagreement, compromise",
+  "estimated_minutes": 6,
+  "recommended_order": 145,
+  "related_pack_ids": ["social_reactions_a2", "making_plans", "opinions"],
+  "tips": [
+    "In reaction listening, focus on agreement markers, hesitation, and the final decision.",
+    "The first idea is often not the final plan.",
+    "Watch for soft phrases like 'eigentlich' or 'passt mir nicht so gut'."
+  ],
+  "lines": [
+    {"speaker": "Mia", "de": "Wollen wir uns heute schon um halb fünf treffen?", "en": "Do you want to meet already at half past four today?"},
+    {"speaker": "Du", "de": "Eigentlich schon, aber halb fünf passt mir nicht so gut.", "en": "Actually yes, but half past four does not work so well for me."},
+    {"speaker": "Mia", "de": "Okay, dann vielleicht um sieben?", "en": "Okay, then maybe at seven?"},
+    {"speaker": "Du", "de": "Ja, das passt mir gut. Ich habe nichts dagegen.", "en": "Yes, that works well for me. I do not mind."},
+    {"speaker": "Mia", "de": "Super. Wenn es später wird, finden wir einen Kompromiss.", "en": "Great. If it gets later, we will find a compromise."}
+  ],
+  "questions": [
+    {
+      "question_de": "Warum passt halb fünf nicht?",
+      "question_en": "Why does half past four not work?",
+      "hint": "The exact reason is not given, but the reaction phrase is clear.",
+      "answer_de": "Die Person sagt nur, dass halb fünf ihr nicht so gut passt.",
+      "answer_en": "The person only says that half past four does not work so well for them.",
+      "explanation": "At A2, understanding the reaction can matter more than knowing every hidden reason."
+    },
+    {
+      "question_de": "Welche Zeit funktioniert am Ende?",
+      "question_en": "Which time works in the end?",
+      "hint": "It is the second suggestion.",
+      "answer_de": "Am Ende passt sieben Uhr gut.",
+      "answer_en": "In the end seven o'clock works well.",
+      "explanation": "The final accepted suggestion is the practical answer."
+    },
+    {
+      "question_de": "Was wollen sie machen, wenn es später wird?",
+      "question_en": "What do they want to do if it gets later?",
+      "hint": "Listen to the final line.",
+      "answer_de": "Sie wollen einen Kompromiss finden.",
+      "answer_en": "They want to find a compromise.",
+      "explanation": "This is the social goal that keeps the plan cooperative."
+    }
+  ]
+}

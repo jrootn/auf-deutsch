@@ -1,0 +1,660 @@
+{
+  "track_id": "a2_grammar",
+  "title": "A2 Grammar Path",
+  "level": "A2",
+  "intro": "A2 grammar should expand range, not drown the learner. The job here is to stretch the same strong habits: build longer clauses, sharper preposition control, richer verb patterns, and clearer time reference.",
+  "outcomes": [
+    "Handle common subordinate clauses and stronger connector choices",
+    "Control two-way prepositions, adjective endings, and reflexive patterns",
+    "Use perfect and simple past more naturally",
+    "Understand core A2 structures like relative clauses and zu-infinitives"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "a2_subordinate_clauses",
+      "title": "Subordinate Clauses: weil, dass, wenn, obwohl, ob, als",
+      "category": "connectors",
+      "order": 110,
+      "summary": "A2 grammar gets real range from subordinate clauses. The key is not the list of words; it is the verb-final habit.",
+      "why_it_matters": "This is how learners explain reasons, reported thoughts, conditions, contrast, and single past moments more naturally.",
+      "memory_hook": "The door closes at the end: the conjugated verb waits there.",
+      "pattern": "Ich bleibe zu Hause, weil ich krank bin.",
+      "core_rules": [
+        "Subordinate clause connectors send the conjugated verb to the end.",
+        "weil gives a reason, dass introduces statements or thoughts, wenn covers repeated conditions or future if-clauses, obwohl gives contrast, ob means whether/if, als refers to a single completed past time.",
+        "The main clause keeps normal main-clause order even when a subordinate clause follows.",
+        "If the subordinate clause comes first, the main clause verb still stays in position 2 after the whole first clause block."
+      ],
+      "connector_map": [
+        {"form": "weil", "meaning": "because", "word_order": "verb final"},
+        {"form": "dass", "meaning": "that", "word_order": "verb final"},
+        {"form": "wenn", "meaning": "if / whenever", "word_order": "verb final"},
+        {"form": "obwohl", "meaning": "although", "word_order": "verb final"},
+        {"form": "ob", "meaning": "whether", "word_order": "verb final"},
+        {"form": "als", "meaning": "when (one-time past)", "word_order": "verb final"}
+      ],
+      "examples": [
+        {"de": "Ich glaube, dass er heute keine Zeit hat.", "en": "I think that he has no time today.", "tip": "The verb hat moves to the end of the dass-clause."},
+        {"de": "Wenn ich frei habe, lese ich gern.", "en": "When I am free, I like reading.", "tip": "Subordinate clause first; the main clause verb still comes right after it."},
+        {"de": "Obwohl es regnet, gehen wir spazieren.", "en": "Although it is raining, we are going for a walk.", "tip": "Strong contrast connector with verb-final order."},
+        {"de": "Als ich klein war, wohnte ich in Bonn.", "en": "When I was little, I lived in Bonn.", "tip": "als is for one finished past period, not repeated conditions."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich bleibe zu Hause, weil ich bin krank.", "right": "Ich bleibe zu Hause, weil ich krank bin.", "why": "Verb-final in subordinate clauses."},
+        {"wrong": "Wenn ich war klein, ...", "right": "Als ich klein war, ...", "why": "Use als for one completed past time."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I know that the train is late.", "answer": "Ich weiß, dass der Zug spät ist.", "hint": "Put ist at the end."},
+        {"prompt": "Say: Although I am tired, I am working.", "answer": "Obwohl ich müde bin, arbeite ich.", "hint": "Two verbs, both in the right clause positions."}
+      ],
+      "real_life_mission": "Take three A1 sentences and add one reason, one contrast, and one if-clause.",
+      "related_pack_ids": ["making_plans", "work_basics", "opinions"],
+      "related_lessons": ["a1_connectors_basic", "a2_connector_map"],
+      "estimated_minutes": 12
+    },
+    {
+      "lesson_id": "a2_connector_map",
+      "title": "Connector Map: deshalb, deswegen, trotzdem, dann, zuerst, später",
+      "category": "connectors",
+      "order": 120,
+      "summary": "A2 speech becomes clearer when learners stop repeating weil and aber and start using connector adverbs more flexibly.",
+      "why_it_matters": "These connectors are common in spoken explanations, planning, and storytelling.",
+      "memory_hook": "Connector adverbs fill position 1, so the verb comes immediately after them.",
+      "pattern": "Ich bin krank. Deshalb bleibe ich zu Hause.",
+      "core_rules": [
+        "deshalb, deswegen, darum, trotzdem, dann, zuerst, später often behave like sentence adverbs in position 1.",
+        "Because they take the first slot, the conjugated verb comes right after them.",
+        "These connectors do not create verb-final subordinate clauses.",
+        "They are especially helpful for sequencing and cause-effect in speech."
+      ],
+      "connector_map": [
+        {"form": "deshalb / deswegen / darum", "meaning": "therefore / that is why", "word_order": "verb comes right after"},
+        {"form": "trotzdem", "meaning": "nevertheless", "word_order": "verb comes right after"},
+        {"form": "zuerst", "meaning": "first", "word_order": "position 1 adverb"},
+        {"form": "dann", "meaning": "then", "word_order": "position 1 adverb"},
+        {"form": "später", "meaning": "later", "word_order": "position 1 adverb"}
+      ],
+      "examples": [
+        {"de": "Ich habe morgen früh einen Termin. Deshalb gehe ich heute früh schlafen.", "en": "I have an appointment early tomorrow. That is why I am going to bed early today.", "tip": "Verb stays early after deshalb."},
+        {"de": "Es regnet. Trotzdem fahre ich mit dem Fahrrad.", "en": "It is raining. Nevertheless I am going by bike.", "tip": "trotzdem is a full sentence connector, not a subordinate one."},
+        {"de": "Zuerst koche ich, dann lerne ich Deutsch.", "en": "First I cook, then I study German.", "tip": "Excellent for routines and process descriptions."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Deshalb ich bleibe zu Hause.", "right": "Deshalb bleibe ich zu Hause.", "why": "Connector takes position 1, so the verb must come next."},
+        {"wrong": "Trotzdem ich gehe.", "right": "Trotzdem gehe ich.", "why": "Same V2 logic after connector adverbs."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: It is late. That is why I am leaving now.", "answer": "Es ist spät. Deshalb gehe ich jetzt.", "hint": "Verb directly after deshalb."},
+        {"prompt": "Say: First I shower, then I eat breakfast.", "answer": "Zuerst dusche ich, dann frühstücke ich.", "hint": "Use process connectors."}
+      ],
+      "real_life_mission": "Retell your day with zuerst, dann, später, deshalb, and trotzdem.",
+      "related_pack_ids": ["daily_routine", "making_plans", "home_tasks"],
+      "related_lessons": ["a2_subordinate_clauses", "a1_sentence_frame"],
+      "estimated_minutes": 9
+    },
+    {
+      "lesson_id": "a2_two_way_prepositions",
+      "title": "Two-Way Prepositions: location or direction?",
+      "category": "prepositions and cases",
+      "order": 130,
+      "summary": "This is the classic A2 jump: the same preposition can take dative or accusative depending on movement versus location.",
+      "why_it_matters": "Without this, travel, furniture, rooms, routines, and everyday placement feel unstable.",
+      "memory_hook": "No movement = dative. Change of location / destination = accusative.",
+      "pattern": "Ich bin in der Küche. / Ich gehe in die Küche.",
+      "core_rules": [
+        "Common two-way prepositions are in, an, auf, unter, über, vor, hinter, zwischen, neben.",
+        "Use dative for location: where something is.",
+        "Use accusative for direction or destination: where something is moving to.",
+        "You often hear the contrast in near-identical sentences, which is a good sign to train them in pairs."
+      ],
+      "preposition_map": [
+        {"form": "in", "case": "dative or accusative", "use": "in / into"},
+        {"form": "an", "case": "dative or accusative", "use": "at / on / onto"},
+        {"form": "auf", "case": "dative or accusative", "use": "on / onto"},
+        {"form": "unter", "case": "dative or accusative", "use": "under / to under"},
+        {"form": "neben", "case": "dative or accusative", "use": "next to / to next to"},
+        {"form": "zwischen", "case": "dative or accusative", "use": "between / to between"}
+      ],
+      "examples": [
+        {"de": "Das Buch liegt auf dem Tisch.", "en": "The book is lying on the table.", "tip": "Location only, so dative."},
+        {"de": "Ich lege das Buch auf den Tisch.", "en": "I put the book on the table.", "tip": "Movement toward a destination, so accusative."},
+        {"de": "Wir sind in der Stadt.", "en": "We are in town.", "tip": "Static location."},
+        {"de": "Wir gehen in die Stadt.", "en": "We are going into town.", "tip": "Direction/destination."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich bin in die Küche.", "right": "Ich bin in der Küche.", "why": "Static location needs dative."},
+        {"wrong": "Ich gehe in der Küche.", "right": "Ich gehe in die Küche.", "why": "Movement to a destination needs accusative."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: The bag is under the chair.", "answer": "Die Tasche ist unter dem Stuhl.", "hint": "No movement, so dative."},
+        {"prompt": "Say: I put the bag under the chair.", "answer": "Ich stelle die Tasche unter den Stuhl.", "hint": "Destination, so accusative."}
+      ],
+      "real_life_mission": "Describe your room twice: first where things are, then where you move them.",
+      "related_pack_ids": ["directions_basics", "home_tasks", "transport"],
+      "related_lessons": ["a1_dative_prepositions", "a2_reflexive_verb_prep"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a2_reflexive_verb_prep",
+      "title": "Reflexive Verbs and Verbs with Fixed Prepositions",
+      "category": "verbs",
+      "order": 140,
+      "summary": "A2 learners need to stop translating every verb word-for-word. Many German verbs travel with a reflexive pronoun or a fixed preposition.",
+      "why_it_matters": "This is central to feelings, opinions, relationships, and many natural conversation patterns.",
+      "memory_hook": "Learn the whole frame, not only the verb: sich freuen auf + Akkusativ.",
+      "pattern": "Ich interessiere mich für Musik. / Ich warte auf den Bus.",
+      "core_rules": [
+        "Some verbs need a reflexive pronoun: sich erinnern, sich interessieren, sich freuen.",
+        "Some verbs need a fixed preposition that does not translate directly from English.",
+        "The article after the preposition still depends on the case that preposition requires.",
+        "The safest learning method is to memorize verb + preposition + case together."
+      ],
+      "important_verbs": [
+        {"de": "sich interessieren für + Akk", "en": "to be interested in", "pattern": "Ich interessiere mich für Deutsch."},
+        {"de": "sich freuen auf + Akk", "en": "to look forward to", "pattern": "Ich freue mich auf das Wochenende."},
+        {"de": "warten auf + Akk", "en": "to wait for", "pattern": "Ich warte auf den Bus."},
+        {"de": "denken an + Akk", "en": "to think about", "pattern": "Ich denke an meine Familie."},
+        {"de": "sprechen mit + Dat über + Akk", "en": "to speak with someone about something", "pattern": "Ich spreche mit meiner Freundin über die Arbeit."}
+      ],
+      "examples": [
+        {"de": "Ich interessiere mich für deutsche Filme.", "en": "I am interested in German films.", "tip": "The reflexive pronoun is required."},
+        {"de": "Wir warten auf den Zug.", "en": "We are waiting for the train.", "tip": "warten uses auf in German."},
+        {"de": "Sie freut sich auf den Urlaub.", "en": "She is looking forward to the holiday.", "tip": "Another high-frequency reflexive frame."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich interessiere für Musik.", "right": "Ich interessiere mich für Musik.", "why": "The reflexive pronoun is part of the verb pattern."},
+        {"wrong": "Ich warte den Bus.", "right": "Ich warte auf den Bus.", "why": "warten needs auf + accusative."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am looking forward to the weekend.", "answer": "Ich freue mich auf das Wochenende.", "hint": "Full frame: sich freuen auf + Akk."},
+        {"prompt": "Say: We are talking about the plan.", "answer": "Wir sprechen über den Plan.", "hint": "über + accusative."}
+      ],
+      "real_life_mission": "Pick five important verbs and learn them only as full frames with preposition and case.",
+      "related_pack_ids": ["small_talk", "opinions", "making_plans"],
+      "related_lessons": ["a1_dative_prepositions", "a2_two_way_prepositions"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a2_prefix_verb_toolkit",
+      "title": "Prefix Verb Toolkit: anmelden, absagen, mitbringen, ausfüllen, zurückrufen",
+      "category": "verbs",
+      "order": 145,
+      "summary": "A2 German becomes more practical when you recognize the small prefixes that turn a base verb into a real-life action like registering, cancelling, filling in, or calling back.",
+      "why_it_matters": "Housing, work, appointments, services, and everyday admin use these verbs constantly.",
+      "memory_hook": "The base verb gives the action; the prefix gives the result or direction.",
+      "pattern": "Ich melde mich morgen an. / Kannst du mich später zurückrufen?",
+      "core_rules": [
+        "Many high-frequency German action verbs are separable in main clauses: anrufen -> Ich rufe dich an.",
+        "The prefix often carries the real-life meaning: ab = away/cancel, an = on/register, aus = out/fill out, zurück = back.",
+        "Learn prefix verbs in a complete situation frame, not as a raw list.",
+        "At A2, the goal is to understand what action the prefix adds and keep the sentence order stable."
+      ],
+      "important_verbs": [
+        {"de": "anmelden", "en": "to register", "pattern": "Ich melde mich heute an."},
+        {"de": "ummelden", "en": "to re-register", "pattern": "Wir melden die Adresse nächste Woche um."},
+        {"de": "absagen", "en": "to cancel", "pattern": "Ich muss den Termin absagen."},
+        {"de": "mitbringen", "en": "to bring along", "pattern": "Kannst du deinen Ausweis mitbringen?"},
+        {"de": "ausfüllen", "en": "to fill out", "pattern": "Bitte füllen Sie das Formular aus."},
+        {"de": "zurückrufen", "en": "to call back", "pattern": "Ich rufe Sie später zurück."}
+      ],
+      "examples": [
+        {"de": "Ich muss mich noch beim Bürgeramt anmelden.", "en": "I still have to register at the citizens' office.", "tip": "Typical moving and admin situation."},
+        {"de": "Leider muss ich den Termin für morgen absagen.", "en": "Unfortunately I have to cancel tomorrow's appointment.", "tip": "Very practical polite A2 verb."},
+        {"de": "Bitte füllen Sie dieses Formular zuerst aus.", "en": "Please fill out this form first.", "tip": "Classic office and service language."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich anmelde mich morgen.", "right": "Ich melde mich morgen an.", "why": "In main clauses the prefix moves to the end."},
+        {"wrong": "Kannst du zurück mich rufen?", "right": "Kannst du mich zurückrufen?", "why": "With modals, the infinitive stays together at the end."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I will call you back tomorrow.", "answer": "Ich rufe dich morgen zurück.", "hint": "Keep the prefix at the end in a main clause."},
+        {"prompt": "Say: Please bring your passport along.", "answer": "Bitte bringen Sie Ihren Pass mit.", "hint": "mitbringen becomes bringen ... mit in a main clause."}
+      ],
+      "real_life_mission": "Collect five prefix verbs from messages, forms, or emails you actually receive and write one real sentence frame for each.",
+      "related_pack_ids": ["housing_services", "phone_texting", "appointments"],
+      "related_lessons": ["a1_separable_verbs_order", "a2_reflexive_verb_prep"],
+      "estimated_minutes": 12
+    },
+    {
+      "lesson_id": "a2_polite_requests",
+      "title": "Polite Requests and Soft German: könnte, würde, hätte",
+      "category": "communication",
+      "order": 148,
+      "summary": "A2 German sounds much more natural when learners stop asking for everything with direct present-tense forms and start softening requests politely.",
+      "why_it_matters": "This is everywhere in offices, shops, appointments, emails, housing, and work situations.",
+      "memory_hook": "When you need something from someone, German often steps one level softer.",
+      "pattern": "Könnten Sie mir helfen? / Ich würde gern einen Termin verschieben. / Ich hätte gern die Rechnung.",
+      "core_rules": [
+        "könnte / könnten softens requests more than kann / können.",
+        "würde gern is a flexible polite wish pattern for plans and requests.",
+        "hätte gern is especially natural in service situations like cafes and counters.",
+        "You do not need full advanced subjunctive theory yet; A2 mainly needs the practical polite forms."
+      ],
+      "quick_frames": [
+        "Könnten Sie das bitte wiederholen?",
+        "Ich würde gern einen Termin vereinbaren.",
+        "Ich hätte gern die Rechnung."
+      ],
+      "examples": [
+        {"de": "Könnten Sie mir bitte kurz helfen?", "en": "Could you please help me briefly?", "tip": "Softer than Können Sie mir helfen?"},
+        {"de": "Ich würde gern mein Ticket umtauschen.", "en": "I would like to exchange my ticket.", "tip": "Very useful at stations and service counters."},
+        {"de": "Ich hätte gern einen Kaffee ohne Milch.", "en": "I would like a coffee without milk.", "tip": "A very natural service phrase."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich würde einen Termin.", "right": "Ich würde gern einen Termin vereinbaren.", "why": "würde needs a full action or clear wish frame."},
+        {"wrong": "Könnte ich bitte Hilfe Sie?", "right": "Könnten Sie mir bitte helfen?", "why": "Keep the pronoun and infinitive in a natural German order."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say politely: Could you call me back tomorrow?", "answer": "Könnten Sie mich morgen zurückrufen?", "hint": "Use könnten for a softer request."},
+        {"prompt": "Say: I would like to change the appointment.", "answer": "Ich würde gern den Termin verschieben.", "hint": "Use würde gern + infinitive."}
+      ],
+      "real_life_mission": "Rewrite five direct requests from your packs in a softer, more natural A2 way.",
+      "related_pack_ids": ["public_services_a2", "travel_problems_a2", "restaurant_cafe"],
+      "related_lessons": ["a2_prefix_verb_toolkit", "a2_object_pronouns"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a2_past_system",
+      "title": "Past System at A2: Perfekt, Präteritum, and choice",
+      "category": "past",
+      "order": 150,
+      "summary": "A2 is where the learner stops seeing the past as one tense and starts using the spoken/written split more naturally.",
+      "why_it_matters": "It improves storytelling, messages, work notes, and comprehension of everyday German.",
+      "memory_hook": "Spoken past is mostly Perfekt. sein, haben, and modals often appear in Präteritum even in everyday speech.",
+      "pattern": "Ich habe gearbeitet. / Ich war müde. / Ich musste früh aufstehen.",
+      "core_rules": [
+        "Perfekt remains the default spoken past for most verbs.",
+        "Präteritum is very common with sein, haben, and modal verbs, especially in narration and clear spoken summaries.",
+        "A2 priority is recognizing the choice and using the common high-frequency Präteritum forms.",
+        "The real goal is natural range, not forcing one tense everywhere."
+      ],
+      "important_verbs": [
+        {"de": "war", "en": "was", "pattern": "Ich war zu Hause."},
+        {"de": "hatte", "en": "had", "pattern": "Ich hatte keine Zeit."},
+        {"de": "musste", "en": "had to", "pattern": "Ich musste früh arbeiten."},
+        {"de": "wollte", "en": "wanted to", "pattern": "Ich wollte anrufen."}
+      ],
+      "examples": [
+        {"de": "Ich habe gestern lange gearbeitet.", "en": "I worked a long time yesterday.", "tip": "Standard spoken Perfekt."},
+        {"de": "Ich war gestern sehr müde.", "en": "I was very tired yesterday.", "tip": "sein often appears in Präteritum."},
+        {"de": "Ich musste den Termin verschieben.", "en": "I had to move the appointment.", "tip": "Modals often sound cleaner in Präteritum."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich habe sein müde gewesen.", "right": "Ich war müde.", "why": "Technically possible with Perfekt in some contexts, but unnatural for this simple statement."},
+        {"wrong": "Ich habe musste gehen.", "right": "Ich musste gehen.", "why": "Do not stack Perfekt and Präteritum like that."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say naturally: Yesterday I was at home.", "answer": "Gestern war ich zu Hause.", "hint": "Use war, not only Perfekt."},
+        {"prompt": "Say naturally: I had to leave early.", "answer": "Ich musste früh gehen.", "hint": "Modal in Präteritum is common."}
+      ],
+      "real_life_mission": "Write six past sentences: three in Perfekt, three with war / hatte / musste / wollte.",
+      "related_pack_ids": ["appointments", "work_basics", "making_plans"],
+      "related_lessons": ["a1_perfect_intro", "a2_subordinate_clauses"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a2_object_pronouns",
+      "title": "Object Pronouns: mich, dich, ihn, sie, es, mir, dir",
+      "category": "pronouns",
+      "order": 155,
+      "summary": "A2 speech gets much more natural when you stop repeating every noun and start using short object pronouns cleanly.",
+      "why_it_matters": "This is everywhere in messages, plans, work talk, invitations, and family conversations.",
+      "memory_hook": "Name once, then shrink it: den Termin -> ihn, die Tasche -> sie, das Formular -> es.",
+      "pattern": "Ich sehe ihn. / Kannst du mir helfen? / Ich rufe dich später an.",
+      "core_rules": [
+        "Accusative object pronouns often replace direct objects: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+        "Dative object pronouns often replace indirect objects: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+        "Many daily verbs naturally pair with pronouns: Ich rufe dich an. Kannst du mir helfen?",
+        "At A2, the goal is speed and clarity, not memorizing the entire table without examples."
+      ],
+      "quick_frames": [
+        "Ich sehe ihn später.",
+        "Kannst du mir helfen?",
+        "Ich schicke es dir heute."
+      ],
+      "examples": [
+        {"de": "Ich habe Anna gesehen. Ich habe sie im Cafe gesehen.", "en": "I saw Anna. I saw her in the cafe.", "tip": "Repeat the noun once, then switch to the pronoun."},
+        {"de": "Kannst du mir bitte die Datei schicken?", "en": "Can you send me the file, please?", "tip": "mir is the dative recipient."},
+        {"de": "Der Arzt ruft Sie morgen zurück.", "en": "The doctor will call you back tomorrow.", "tip": "Formal you is capitalized: Sie."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Kannst du helfen mir?", "right": "Kannst du mir helfen?", "why": "The pronoun normally stays before the main infinitive phrase here."},
+        {"wrong": "Ich sehe er.", "right": "Ich sehe ihn.", "why": "Direct object masculine uses ihn, not er."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am calling her later.", "answer": "Ich rufe sie später an.", "hint": "Replace the person with an accusative pronoun."},
+        {"prompt": "Say: Can you help me tomorrow?", "answer": "Kannst du mir morgen helfen?", "hint": "helfen takes dative."}
+      ],
+      "real_life_mission": "Take five pack sentences with nouns and rewrite them using short pronouns where possible.",
+      "related_pack_ids": ["phone_texting", "work_basics", "small_talk"],
+      "related_lessons": ["a1_dative_prepositions", "a2_prefix_verb_toolkit"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a2_adjective_endings",
+      "title": "Adjective Endings: enough to speak and understand clearly",
+      "category": "adjectives",
+      "order": 160,
+      "summary": "Adjective endings look huge on paper, but learners only need a reliable decision path, not panic.",
+      "why_it_matters": "This is essential for describing people, things, places, food, clothing, and work situations.",
+      "memory_hook": "Someone must show gender/case clearly. If the article already shows it, the adjective carries less weight.",
+      "pattern": "der gute Kaffee / ein guter Kaffee / guter Kaffee",
+      "core_rules": [
+        "After definite articles, adjective endings are lighter because the article already carries a lot of information: der gute Kaffee.",
+        "After indefinite articles, adjective endings often show more information: ein guter Kaffee, einen guten Kaffee.",
+        "Without an article, the adjective carries the full signal: guter Kaffee, frisches Brot.",
+        "A2 priority is the most common nominative and accusative patterns before full mastery."
+      ],
+      "examples": [
+        {"de": "Ich trinke einen heißen Kaffee.", "en": "I am drinking a hot coffee.", "tip": "Masculine accusative after ein -> heißen."},
+        {"de": "Das ist eine gute Idee.", "en": "That is a good idea.", "tip": "Feminine nominative after eine -> gute."},
+        {"de": "Wir kaufen frisches Brot.", "en": "We buy fresh bread.", "tip": "No article, so the adjective does more grammatical work."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich trinke einen heiß Kaffee.", "right": "Ich trinke einen heißen Kaffee.", "why": "Masculine accusative needs -en here."},
+        {"wrong": "Das ist ein gute Idee.", "right": "Das ist eine gute Idee.", "why": "Article and adjective both need the right feminine shape."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: a cold drink", "answer": "ein kaltes Getränk", "hint": "Neuter nominative after ein."},
+        {"prompt": "Say: the new colleague", "answer": "der neue Kollege", "hint": "Definite article, lighter adjective ending."}
+      ],
+      "real_life_mission": "Take ten nouns from packs and add one adjective in a full phrase, not in isolation.",
+      "related_pack_ids": ["food_basics", "shopping", "work_basics"],
+      "related_lessons": ["a1_articles_cases", "a2_comparison"],
+      "estimated_minutes": 12
+    },
+    {
+      "lesson_id": "a2_time_prepositions",
+      "title": "Time Prepositions at A2: seit, vor, in, ab, bis, während",
+      "category": "prepositions and cases",
+      "order": 165,
+      "summary": "A2 learners need more than am and um. Time relationships like since, ago, in, from, until, and during show up constantly in real German.",
+      "why_it_matters": "These forms are essential for schedules, work, stories, doctor visits, and everyday planning.",
+      "memory_hook": "Think timeline: since then, ago, in X time, from, until, during.",
+      "pattern": "Ich wohne seit zwei Jahren hier. / In zehn Minuten bin ich da.",
+      "core_rules": [
+        "seit means since / for and points to a duration that continues into the present.",
+        "vor means ago when talking about time in the past.",
+        "in can mean in X minutes / days for future time distance.",
+        "ab starts a period, bis marks its end, and während means during."
+      ],
+      "preposition_map": [
+        {"form": "seit", "case": "dative", "use": "since / for"},
+        {"form": "vor", "case": "dative", "use": "ago"},
+        {"form": "in", "case": "dative/accusative by chunk", "use": "in X minutes / days"},
+        {"form": "ab", "case": "time marker", "use": "from"},
+        {"form": "bis", "case": "time marker", "use": "until / by"},
+        {"form": "während", "case": "genitive in formal German, often dative in speech", "use": "during"}
+      ],
+      "examples": [
+        {"de": "Ich lerne seit sechs Monaten Deutsch.", "en": "I have been learning German for six months.", "tip": "seit connects the past to now."},
+        {"de": "Der Zug kommt in fünf Minuten.", "en": "The train is coming in five minutes.", "tip": "in points forward into the future here."},
+        {"de": "Während des Meetings telefoniere ich nicht.", "en": "I do not make phone calls during the meeting.", "tip": "Useful in work and schedule language."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich wohne hier vor zwei Jahren.", "right": "Ich wohne hier seit zwei Jahren.", "why": "Use seit for something that still continues now."},
+        {"wrong": "Der Bus kommt seit zehn Minuten.", "right": "Der Bus kommt in zehn Minuten.", "why": "Use in for future time distance."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I have worked here for one year.", "answer": "Ich arbeite seit einem Jahr hier.", "hint": "Use seit for continuing time."},
+        {"prompt": "Say: The appointment starts in twenty minutes.", "answer": "Der Termin beginnt in zwanzig Minuten.", "hint": "Use in for future time distance."}
+      ],
+      "real_life_mission": "Describe your week using one since-phrase, one ago-phrase, one in-phrase, and one until-phrase.",
+      "related_pack_ids": ["core_prepositions", "making_plans", "work_basics"],
+      "related_lessons": ["a1_time_place_prepositions", "a2_subordinate_clauses"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a2_announcements_instructions",
+      "title": "Announcements and Instructions: what stations, offices, and services really say",
+      "category": "comprehension",
+      "order": 168,
+      "summary": "A2 learners often know the words but freeze when the same words appear inside fast public announcements or formal instructions.",
+      "why_it_matters": "This helps with stations, city offices, phone messages, buildings, and service counters.",
+      "memory_hook": "Catch the action words first: ändern, ausfallen, warten, mitbringen, ausfüllen.",
+      "pattern": "Bitte beachten Sie ... / Der Zug fällt aus. / Bitte bringen Sie Ihren Ausweis mit.",
+      "core_rules": [
+        "Public German often uses compact instruction phrases instead of full friendly conversation.",
+        "Announcements usually hide the main message in one verb: ausfallen, sich ändern, beginnen, enden.",
+        "Formal service instructions often use bitte + infinitive chunk or a polite Sie-form.",
+        "At A2, comprehension gets easier when you listen for the action, the time, and the location before every other detail."
+      ],
+      "quick_frames": [
+        "Bitte beachten Sie die Ansage.",
+        "Der Zug nach ... fällt aus.",
+        "Bitte bringen Sie Ihren Ausweis mit."
+      ],
+      "examples": [
+        {"de": "Achtung, das Gleis hat sich geändert.", "en": "Attention, the platform has changed.", "tip": "The key information is the changed platform, not the opening word."},
+        {"de": "Bitte ziehen Sie eine Nummer und warten Sie im Wartebereich.", "en": "Please take a number and wait in the waiting area.", "tip": "Two short instructions in one sentence."},
+        {"de": "Bitte füllen Sie das Formular vollständig aus.", "en": "Please fill out the form completely.", "tip": "A classic office instruction pattern."}
+      ],
+      "common_mistakes": [
+        {"wrong": "I only need to understand every single word first.", "right": "Catch the action, time, and place first.", "why": "Public language becomes manageable when you prioritise the key signal."},
+        {"wrong": "geändert = I missed the whole message", "right": "Look around it: what changed? Usually the platform, time, or room.", "why": "The surrounding noun often gives the usable meaning."}
+      ],
+      "micro_drills": [
+        {"prompt": "What is the main signal in: Der Zug fällt heute aus?", "answer": "The train is cancelled today.", "hint": "ausfallen is the key action verb."},
+        {"prompt": "What should you do in: Bitte gehen Sie an Schalter drei?", "answer": "Go to counter three.", "hint": "Ignore extra words and catch the action plus place."}
+      ],
+      "real_life_mission": "The next time you see a sign, office notice, or station announcement, write down only the action, time, and place first.",
+      "related_pack_ids": ["travel_problems_a2", "public_services_a2", "housing_services"],
+      "related_lessons": ["a2_polite_requests", "a2_prefix_verb_toolkit"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a2_infinitive_zu",
+      "title": "zu-Infinitive Clauses: anfangen zu, vergessen zu, um ... zu",
+      "category": "verbs",
+      "order": 170,
+      "summary": "This structure helps learners connect actions more elegantly without always needing a full subordinate clause.",
+      "why_it_matters": "You hear it in plans, work routines, goals, and polite explanations.",
+      "memory_hook": "Main verb early, zu + infinitive later.",
+      "pattern": "Ich versuche, mehr Deutsch zu sprechen.",
+      "core_rules": [
+        "Many verbs can take a zu-infinitive: versuchen, anfangen, vergessen, planen, hoffen.",
+        "The infinitive chunk sits later in the sentence and usually behaves like a compact action block.",
+        "um ... zu expresses purpose: Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "Modal verbs usually do not use zu before the second infinitive."
+      ],
+      "important_verbs": [
+        {"de": "versuchen zu", "en": "to try to", "pattern": "Ich versuche, pünktlich zu sein."},
+        {"de": "anfangen zu", "en": "to start to", "pattern": "Ich fange an, Deutsch zu lernen."},
+        {"de": "vergessen zu", "en": "to forget to", "pattern": "Ich habe vergessen, dich anzurufen."},
+        {"de": "planen zu", "en": "to plan to", "pattern": "Wir planen, am Samstag zu fahren."}
+      ],
+      "examples": [
+        {"de": "Ich versuche, jeden Tag zu lesen.", "en": "I try to read every day.", "tip": "Smooth way to connect two actions."},
+        {"de": "Sie lernt Deutsch, um in Berlin zu studieren.", "en": "She is learning German in order to study in Berlin.", "tip": "um ... zu shows purpose."},
+        {"de": "Ich habe vergessen, das Fenster zu schließen.", "en": "I forgot to close the window.", "tip": "Very common everyday structure."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich versuche Deutsch sprechen.", "right": "Ich versuche, Deutsch zu sprechen.", "why": "This structure needs zu before the infinitive."},
+        {"wrong": "Ich will zu gehen.", "right": "Ich will gehen.", "why": "Modal verbs do not take zu here."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am learning German to work here.", "answer": "Ich lerne Deutsch, um hier zu arbeiten.", "hint": "Use um ... zu for purpose."},
+        {"prompt": "Say: We plan to travel tomorrow.", "answer": "Wir planen, morgen zu reisen.", "hint": "Main verb first, zu-infinitive later."}
+      ],
+      "real_life_mission": "Rewrite three pack phrases using versuchen zu, planen zu, or um ... zu.",
+      "related_pack_ids": ["work_basics", "making_plans", "phone_texting"],
+      "related_lessons": ["a2_subordinate_clauses", "a2_past_system"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a2_comparison",
+      "title": "Comparison: als, wie, comparative, and superlative",
+      "category": "adjectives",
+      "order": 180,
+      "summary": "Comparison makes opinions and practical decisions much more precise: cheaper, faster, better, the best.",
+      "why_it_matters": "This is critical for shopping, transport, work, and everyday preferences.",
+      "memory_hook": "Equal = wie. Different = als.",
+      "pattern": "Der Zug ist schneller als der Bus. / Mein Kaffee ist so heiß wie deiner.",
+      "core_rules": [
+        "Comparative usually adds -er: schneller, kleiner, günstiger.",
+        "Use als for inequality: größer als, besser als.",
+        "Use so ... wie for equality: so schnell wie.",
+        "Superlatives often appear as am + adjective + -sten: am besten, am schnellsten."
+      ],
+      "examples": [
+        {"de": "Der Zug ist schneller als der Bus.", "en": "The train is faster than the bus.", "tip": "als marks difference."},
+        {"de": "Dieses Zimmer ist so groß wie das andere.", "en": "This room is as big as the other one.", "tip": "Equality uses wie."},
+        {"de": "Heute passt mir diese Uhrzeit am besten.", "en": "This time works best for me today.", "tip": "Very common practical superlative phrase."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Der Zug ist schneller wie der Bus.", "right": "Der Zug ist schneller als der Bus.", "why": "Difference uses als."},
+        {"wrong": "Sie ist so größer wie ich.", "right": "Sie ist so groß wie ich.", "why": "With equality, use the base adjective, not the comparative."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: This route is easier than the other one.", "answer": "Dieser Weg ist einfacher als der andere.", "hint": "Use comparative + als."},
+        {"prompt": "Say: Coffee is as expensive as tea.", "answer": "Kaffee ist so teuer wie Tee.", "hint": "Use so ... wie."}
+      ],
+      "real_life_mission": "Compare three transport options, three foods, and three times using als or wie.",
+      "related_pack_ids": ["shopping", "transport", "opinions"],
+      "related_lessons": ["a2_adjective_endings", "a2_connector_map"],
+      "estimated_minutes": 9
+    },
+    {
+      "lesson_id": "a2_relative_clauses",
+      "title": "Relative Clauses Intro: the person who, the thing that",
+      "category": "sentence building",
+      "order": 190,
+      "summary": "Relative clauses let learners add one more layer of meaning without starting a whole new sentence.",
+      "why_it_matters": "Very useful for describing people, objects, places, and appointments more precisely.",
+      "memory_hook": "A relative clause behaves like a subordinate clause, so the verb goes to the end.",
+      "pattern": "Das ist die Frau, die hier arbeitet.",
+      "core_rules": [
+        "Relative pronouns usually match the gender and number of the noun they refer to.",
+        "Inside the relative clause, the pronoun also takes a case role.",
+        "At early A2, nominative and accusative relative clauses cover a lot of real use.",
+        "Because the relative clause is subordinate, the verb goes to the end."
+      ],
+      "examples": [
+        {"de": "Das ist der Mann, der im Supermarkt arbeitet.", "en": "That is the man who works in the supermarket.", "tip": "der refers back to der Mann and is the subject of the clause."},
+        {"de": "Hier ist das Buch, das ich suche.", "en": "Here is the book that I am looking for.", "tip": "das refers back to das Buch but functions as object inside the clause."},
+        {"de": "Sie kennt die Frau, die nebenan wohnt.", "en": "She knows the woman who lives next door.", "tip": "A very natural descriptive pattern."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Das ist der Mann, der arbeitet hier.", "right": "Das ist der Mann, der hier arbeitet.", "why": "Verb-final tendency still applies to the relative clause."},
+        {"wrong": "Hier ist das Buch, den ich suche.", "right": "Hier ist das Buch, das ich suche.", "why": "The relative pronoun must match the noun it refers to."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: That is the doctor who helped me.", "answer": "Das ist der Arzt, der mir geholfen hat.", "hint": "Relative clause with der as subject."},
+        {"prompt": "Say: This is the café that I like.", "answer": "Das ist das Café, das ich mag.", "hint": "das for neuter noun."}
+      ],
+      "real_life_mission": "Describe three people and three places around you with one relative clause each.",
+      "related_pack_ids": ["body_health", "directions_basics", "small_talk"],
+      "related_lessons": ["a2_subordinate_clauses", "a2_adjective_endings"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a2_passive_man",
+      "title": "Passive and man: softer, more general German",
+      "category": "sentence building",
+      "order": 200,
+      "summary": "A2 learners do not need full advanced passive theory, but they should recognize and use the practical patterns that appear in signs, instructions, and explanations.",
+      "why_it_matters": "This is useful for recipes, rules, office language, notices, and impersonal descriptions.",
+      "memory_hook": "If the doer is not important, German often uses man or a simple passive.",
+      "pattern": "Hier spricht man Deutsch. / Das Formular wird morgen geschickt.",
+      "core_rules": [
+        "man means people / one / they in a general sense.",
+        "werden + participle builds the passive when the action matters more than the doer.",
+        "For learners, man is often easier and more natural than forcing a passive sentence.",
+        "A2 focus should be recognition plus a few practical active uses."
+      ],
+      "examples": [
+        {"de": "In Deutschland spricht man Deutsch.", "en": "People speak German in Germany.", "tip": "man gives a natural general statement."},
+        {"de": "Die Tür wird um acht Uhr geöffnet.", "en": "The door is opened at eight o'clock.", "tip": "Common notice or instruction style."},
+        {"de": "Hier darf man nicht rauchen.", "en": "You are not allowed to smoke here.", "tip": "Very common rule-sign pattern with man."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Hier man spricht Deutsch.", "right": "Hier spricht man Deutsch.", "why": "man behaves like a subject, so verb-second still applies."},
+        {"wrong": "Das Formular wird geschickt morgen.", "right": "Das Formular wird morgen geschickt.", "why": "Keep the sentence frame natural with time before the final participle."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: People eat a lot of bread here.", "answer": "Hier isst man viel Brot.", "hint": "Use man for general people."},
+        {"prompt": "Say: The package is delivered tomorrow.", "answer": "Das Paket wird morgen geliefert.", "hint": "werden + participle."}
+      ],
+      "real_life_mission": "Rewrite three direct commands as softer man-sentences or passive notices.",
+      "related_pack_ids": ["food_basics", "work_basics", "home_tasks"],
+      "related_lessons": ["a2_subordinate_clauses", "a2_connector_map"],
+      "estimated_minutes": 9
+    },
+    {
+      "lesson_id": "a2_word_order_negation",
+      "title": "Word Order Upgrade: pronouns, time, nicht, and the middle field",
+      "category": "sentence building",
+      "order": 158,
+      "summary": "A2 learners often know the right words but still sound unstable because the middle of the sentence is messy. This lesson fixes that.",
+      "why_it_matters": "It makes messages, office talk, and everyday explanations much clearer and easier to understand.",
+      "memory_hook": "Put the sentence on rails: verb early, then pronouns and small pieces, then time and details, and let nicht land near what it negates.",
+      "pattern": "Ich schicke es dir morgen nicht per Post, sondern per E-Mail.",
+      "core_rules": [
+        "German keeps the conjugated verb early, but the middle field needs a natural rhythm.",
+        "Short pronouns often come before longer noun phrases: Ich gebe es dir morgen.",
+        "nicht usually comes before the part it negates or late in the sentence if it negates the whole action.",
+        "At A2, learners should practice whole sentence frames, not only isolated rules."
+      ],
+      "quick_frames": [
+        "Ich schicke es dir später.",
+        "Ich kann morgen nicht kommen.",
+        "Ich habe das Formular heute noch nicht ausgefüllt."
+      ],
+      "examples": [
+        {"de": "Ich gebe dir die Unterlagen morgen.", "en": "I will give you the documents tomorrow.", "tip": "The short recipient pronoun stays close to the verb."},
+        {"de": "Ich habe die Rechnung noch nicht bezahlt.", "en": "I have not paid the bill yet.", "tip": "nicht comes before the final participle group it negates."},
+        {"de": "Ich schicke es Ihnen heute per E-Mail.", "en": "I am sending it to you today by email.", "tip": "A strong practical office sentence frame."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich schicke heute Ihnen es.", "right": "Ich schicke es Ihnen heute.", "why": "Short pronouns normally come earlier and sound lighter."},
+        {"wrong": "Ich habe nicht heute die Rechnung bezahlt.", "right": "Ich habe die Rechnung heute nicht bezahlt.", "why": "Keep the negation in a more natural middle-field position."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am sending it to you tomorrow.", "answer": "Ich schicke es dir morgen.", "hint": "Small pronouns come before the time phrase."},
+        {"prompt": "Say: I cannot come today.", "answer": "Ich kann heute nicht kommen.", "hint": "nicht stands before the infinitive group here."}
+      ],
+      "real_life_mission": "Take five useful admin or planning sentences and rebuild them with one pronoun and one negation without breaking the word order.",
+      "related_pack_ids": ["phone_texting", "everyday_verbs_a2", "public_services_a2"],
+      "related_lessons": ["a2_object_pronouns", "a2_polite_requests"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a2_indirect_questions",
+      "title": "Indirect Questions: Können Sie mir sagen, ob ... / wann ...",
+      "category": "communication",
+      "order": 175,
+      "summary": "Indirect questions make A2 German sound more polite and more natural in offices, stations, courses, and service situations.",
+      "why_it_matters": "Learners need this for asking about deadlines, opening times, documents, tickets, and next steps without sounding too direct.",
+      "memory_hook": "Ask softly by wrapping the real question inside a bigger sentence.",
+      "pattern": "Können Sie mir sagen, wann der Kurs beginnt? / Wissen Sie, ob ich einen Termin brauche?",
+      "core_rules": [
+        "Indirect questions often start with a main clause such as Können Sie mir sagen ... or Wissen Sie ...",
+        "If the embedded question starts with a W-word, that W-word stays at the front of the subordinate clause and the verb goes to the end.",
+        "For yes-no questions, German uses ob and verb-final order.",
+        "These patterns are especially useful in formal and service situations because they sound softer."
+      ],
+      "quick_frames": [
+        "Können Sie mir sagen, wo ... ist?",
+        "Wissen Sie, ob ... geöffnet ist?",
+        "Ich möchte wissen, wann ... beginnt."
+      ],
+      "examples": [
+        {"de": "Können Sie mir sagen, wann die Prüfung beginnt?", "en": "Can you tell me when the exam starts?", "tip": "W-question inside a polite main clause."},
+        {"de": "Wissen Sie, ob man hier mit Karte bezahlen kann?", "en": "Do you know whether one can pay by card here?", "tip": "ob introduces the yes-no idea."},
+        {"de": "Ich möchte wissen, wo ich das Paket abholen kann.", "en": "I would like to know where I can pick up the parcel.", "tip": "Very practical post-office frame."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Können Sie mir sagen, wann beginnt der Kurs?", "right": "Können Sie mir sagen, wann der Kurs beginnt?", "why": "The indirect question is subordinate, so the verb goes to the end."},
+        {"wrong": "Wissen Sie, ist die Bank offen?", "right": "Wissen Sie, ob die Bank offen ist?", "why": "Indirect yes-no questions need ob."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: Can you tell me where the office is?", "answer": "Können Sie mir sagen, wo das Büro ist?", "hint": "Use wo and place ist at the end."},
+        {"prompt": "Say: Do you know whether I need an appointment?", "answer": "Wissen Sie, ob ich einen Termin brauche?", "hint": "Use ob for yes-no meaning."}
+      ],
+      "real_life_mission": "Rewrite five direct service questions from your packs as softer indirect questions you could use at an office or counter.",
+      "related_pack_ids": ["public_services_a2", "course_office_a2", "payments_bank_post_a2"],
+      "related_lessons": ["a2_subordinate_clauses", "a2_polite_requests"],
+      "estimated_minutes": 9
+    }
+  ]
+}

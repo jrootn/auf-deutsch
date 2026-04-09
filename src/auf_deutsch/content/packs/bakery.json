@@ -1,0 +1,279 @@
+{
+  "pack_id": "bakery",
+  "pack_name": "At the Bakery",
+  "level": "A1",
+  "situation": "Ordering food and drink at a German bakery or café",
+  "cover_emoji": "🥐",
+  "phrases": [
+    {
+      "id": "bakery_001",
+      "de": "Ich hätte gern ein Brötchen.",
+      "en": "I would like a bread roll.",
+      "literal": "I would have gladly a bread roll.",
+      "usage": "Standard polite way to order something. Use in any shop or café.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Ich hätte gern zwei Brötchen, bitte.", "en": "I would like two bread rolls, please."},
+        {"de": "Ich hätte gern einen Kaffee.", "en": "I would like a coffee."}
+      ],
+      "variations": [{"de": "Ich nehme ein Brötchen.", "en": "I'll take a bread roll."}],
+      "related_ids": ["bakery_002"],
+      "grammar_note": "hätte gern = would like. More polite than 'ich will'.",
+      "tags": ["ordering", "food", "polite"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_002",
+      "de": "Was kostet das?",
+      "en": "How much does that cost?",
+      "literal": "What costs that?",
+      "usage": "Ask the price of anything. Very common, works everywhere.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Was kostet das Brot?", "en": "How much does the bread cost?"},
+        {"de": "Was kostet ein Kaffee hier?", "en": "How much is a coffee here?"}
+      ],
+      "variations": [{"de": "Wie viel kostet das?", "en": "How much does that cost? (slightly more formal)"}],
+      "related_ids": ["bakery_001", "bakery_003"],
+      "grammar_note": "kostet = costs (3rd person singular of kosten).",
+      "tags": ["price", "shopping", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_003",
+      "de": "Das macht zwei Euro fünfzig.",
+      "en": "That comes to two euros fifty.",
+      "literal": "That makes two euros fifty.",
+      "usage": "How a cashier tells you the total. 'macht' is very common for stating prices.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das macht fünf Euro.", "en": "That comes to five euros."},
+        {"de": "Das macht zusammen drei Euro zwanzig.", "en": "That comes to three euros twenty altogether."}
+      ],
+      "variations": [{"de": "Das sind zwei Euro fünfzig.", "en": "That is two euros fifty."}],
+      "related_ids": ["bakery_002"],
+      "grammar_note": "machen = to make/come to. 'Das macht...' = 'That comes to...'",
+      "tags": ["price", "payment", "numbers"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_004",
+      "de": "Sonst noch etwas?",
+      "en": "Anything else?",
+      "literal": "Otherwise still something?",
+      "usage": "Shop assistants say this after serving you. Learn to recognise it.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Darf es sonst noch etwas sein?", "en": "Can it be anything else? (more formal)"},
+        {"de": "Noch etwas?", "en": "Anything else? (short version)"}
+      ],
+      "variations": [{"de": "Noch etwas?", "en": "Anything else?"}],
+      "related_ids": ["bakery_005"],
+      "grammar_note": "sonst = otherwise/else. noch = still/more. etwas = something.",
+      "tags": ["shopping", "question", "common phrase"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_005",
+      "de": "Nein danke, das ist alles.",
+      "en": "No thank you, that's all.",
+      "literal": "No thanks, that is all.",
+      "usage": "Polite response when you don't want anything more. Very common ending to a transaction.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Das ist alles, danke.", "en": "That's all, thank you."},
+        {"de": "Danke, das ist alles.", "en": "Thanks, that's all."}
+      ],
+      "variations": [{"de": "Das ist alles, danke.", "en": "That's all, thank you."}],
+      "related_ids": ["bakery_004"],
+      "grammar_note": "alles = everything/all.",
+      "tags": ["polite", "shopping", "ending"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_006",
+      "de": "Haben Sie auch Kuchen?",
+      "en": "Do you also have cake?",
+      "literal": "Have you also cake?",
+      "usage": "Ask if a shop carries something. Replace 'Kuchen' with any item.",
+      "register": "polite",
+      "examples": [
+        {"de": "Haben Sie auch glutenfreies Brot?", "en": "Do you also have gluten-free bread?"},
+        {"de": "Haben Sie auch Croissants?", "en": "Do you also have croissants?"}
+      ],
+      "variations": [{"de": "Gibt es auch Kuchen?", "en": "Is there also cake?"}],
+      "related_ids": ["bakery_001"],
+      "grammar_note": "Haben Sie = Do you have (formal 'Sie').",
+      "tags": ["question", "shopping", "formal"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_007",
+      "de": "Einen Kaffee, bitte.",
+      "en": "A coffee, please.",
+      "literal": "A coffee, please.",
+      "usage": "Quick way to order without the full 'Ich hätte gern'. Very natural at a counter.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Einen Espresso, bitte.", "en": "An espresso, please."},
+        {"de": "Ein Wasser, bitte.", "en": "A water, please."}
+      ],
+      "variations": [{"de": "Ich nehme einen Kaffee, bitte.", "en": "I'll take a coffee, please."}],
+      "related_ids": ["bakery_001"],
+      "grammar_note": "einen = a/an (accusative masculine). Kaffee is masculine (der Kaffee).",
+      "tags": ["ordering", "drinks", "quick phrase"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_008",
+      "de": "Zum Mitnehmen oder hier essen?",
+      "en": "To take away or eat here?",
+      "literal": "For taking along or here eat?",
+      "usage": "The cashier will ask you this. Know how to understand and answer it.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Zum Mitnehmen, bitte.", "en": "To take away, please."},
+        {"de": "Hier essen, bitte.", "en": "Eat here, please."}
+      ],
+      "variations": [{"de": "Für hier oder zum Mitnehmen?", "en": "For here or to take away?"}],
+      "related_ids": ["bakery_001", "bakery_004"],
+      "grammar_note": "zum Mitnehmen = to take away. zum = zu dem (to the/for the).",
+      "tags": ["question", "food", "common phrase"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_009",
+      "de": "Ein Stück Kuchen, bitte.",
+      "en": "A slice of cake, please.",
+      "literal": "A piece cake, please.",
+      "usage": "Order a slice of something. 'Stück' works for cake or anything sold by the piece.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ein Stück Apfelkuchen, bitte.", "en": "A slice of apple cake, please."},
+        {"de": "Zwei Stück Torte, bitte.", "en": "Two slices of gateau, please."}
+      ],
+      "variations": [{"de": "Ich nehme ein Stück davon.", "en": "I'll take a piece of that."}],
+      "related_ids": ["bakery_001", "bakery_006"],
+      "grammar_note": "'Stück' is neuter (das Stück), so 'ein Stück'. The following noun takes no article in everyday speech.",
+      "tags": ["ordering", "food", "quantities"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_010",
+      "de": "Das sieht lecker aus!",
+      "en": "That looks delicious!",
+      "literal": "That looks tasty out!",
+      "usage": "A natural compliment in a bakery. Easy to say and always appreciated.",
+      "register": "casual",
+      "examples": [
+        {"de": "Oh, das sieht lecker aus! Was ist das?", "en": "Oh, that looks delicious! What is that?"},
+        {"de": "Alles sieht so lecker aus hier.", "en": "Everything looks so delicious here."}
+      ],
+      "variations": [{"de": "Das riecht gut!", "en": "That smells good!"}],
+      "related_ids": ["bakery_009"],
+      "grammar_note": "'aussehen' is a separable verb: 'sieht...aus'. The 'aus' goes to the end.",
+      "tags": ["compliment", "food", "casual"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_011",
+      "de": "Kann ich mit Karte zahlen?",
+      "en": "Can I pay by card?",
+      "literal": "Can I with card pay?",
+      "usage": "Always worth asking in Germany — many bakeries are still cash-only. Ask before you order if uncertain.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Kann ich mit Karte zahlen oder nur bar?", "en": "Can I pay by card or only cash?"},
+        {"de": "Nehmen Sie Karte?", "en": "Do you take card?"}
+      ],
+      "variations": [{"de": "Nehmen Sie Karte?", "en": "Do you accept card?"}],
+      "related_ids": ["bakery_002", "bakery_003"],
+      "grammar_note": "Modal verb 'kann' sends the main verb 'zahlen' to the end of the sentence.",
+      "tags": ["payment", "question", "practical"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_012",
+      "de": "Stimmt so!",
+      "en": "Keep the change!",
+      "literal": "That's right like that!",
+      "usage": "Say when paying cash to tip by rounding up. Very commonly used in German bakeries and cafés.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Drei Euro zwanzig, bitte. — Stimmt so!", "en": "Three euros twenty, please. — Keep the change!"},
+        {"de": "Hier sind fünf Euro. Stimmt so.", "en": "Here's five euros. Keep the change."}
+      ],
+      "variations": [{"de": "Das passt.", "en": "That's fine. / Keep the change."}],
+      "related_ids": ["bakery_003"],
+      "grammar_note": "",
+      "tags": ["payment", "tip", "everyday phrase"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_013",
+      "de": "Was empfehlen Sie?",
+      "en": "What do you recommend?",
+      "literal": "What recommend you?",
+      "usage": "Ask for a recommendation. Great for getting whatever is fresh or special. Staff usually love this question.",
+      "register": "polite",
+      "examples": [
+        {"de": "Was empfehlen Sie heute?", "en": "What do you recommend today?"},
+        {"de": "Was ist besonders gut hier?", "en": "What's particularly good here?"}
+      ],
+      "variations": [{"de": "Was ist gut hier?", "en": "What's good here?"}],
+      "related_ids": ["bakery_006"],
+      "grammar_note": "empfehlen = to recommend (irregular verb). 'Sie empfehlen' = you (formal) recommend.",
+      "tags": ["question", "recommendation", "polite"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "bakery_014",
+      "de": "Ich nehme das da.",
+      "en": "I'll take that one there.",
+      "literal": "I take that there.",
+      "usage": "Point at something in the display case. One of the most useful phrases in any food shop.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich nehme das da, bitte.", "en": "I'll take that one there, please."},
+        {"de": "Das da und das da, bitte.", "en": "That one and that one, please."}
+      ],
+      "variations": [{"de": "Das hier, bitte.", "en": "This one here, please."}],
+      "related_ids": ["bakery_001"],
+      "grammar_note": "'nehmen' = to take. 'Ich nehme' = I'll take. 'da' = there.",
+      "tags": ["ordering", "pointing", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "bakery_015",
+      "de": "Haben Sie frisches Brot?",
+      "en": "Do you have fresh bread?",
+      "literal": "Have you fresh bread?",
+      "usage": "Ask about freshness. Germans take fresh bread very seriously — this question shows you care too.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wann kommt das frische Brot?", "en": "When does the fresh bread come out?"},
+        {"de": "Haben Sie noch frische Brötchen?", "en": "Do you still have fresh rolls?"}
+      ],
+      "variations": [{"de": "Ist das noch frisch?", "en": "Is that still fresh?"}],
+      "related_ids": ["bakery_006", "bakery_013"],
+      "grammar_note": "frisches = fresh (adjective declining with neuter noun 'Brot' in accusative).",
+      "tags": ["question", "food quality", "practical"],
+      "level": "A1",
+      "difficulty": 2
+    }
+  ]
+}

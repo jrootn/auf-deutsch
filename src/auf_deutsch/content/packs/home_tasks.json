@@ -1,0 +1,414 @@
+{
+  "pack_id": "home_tasks",
+  "pack_name": "Home & Household",
+  "level": "A2",
+  "situation": "Household chores, dealing with flatmates, landlords, deliveries and home maintenance",
+  "cover_emoji": "🏠",
+  "phrases": [
+    {
+      "id": "home_tasks_001",
+      "de": "Kannst du bitte den Abwasch machen?",
+      "en": "Can you please do the washing up?",
+      "literal": "Can you please the washing-up do?",
+      "usage": "Ask a flatmate to do the dishes. 'Abwasch machen' = to do the washing up (hand washing). 'Spülmaschine' = dishwasher.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich mache heute den Abwasch, wenn du kochst.", "en": "I'll do the washing up today if you cook."},
+        {"de": "Den Abwasch von gestern muss noch jemand machen.", "en": "Someone still needs to do yesterday's washing up."}
+      ],
+      "variations": [
+        {"de": "Kannst du das Geschirr spülen?", "en": "Can you wash the dishes?"}
+      ],
+      "related_ids": ["home_tasks_002"],
+      "grammar_note": "Abwasch machen = to do the washing up (idiom). 'der Abwasch' = the washing up (noun). 'Geschirr spülen' = to wash dishes. 'spülen' = to rinse/wash.",
+      "tags": ["chores", "dishes", "flatmate"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_002",
+      "de": "Wer ist heute dran mit Saugen?",
+      "en": "Whose turn is it to hoover today?",
+      "literal": "Who is today at-it with vacuuming?",
+      "usage": "'Dran sein' = to be one's turn. 'Saugen' = to hoover/vacuum (colloquial for staubsaugen).",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich war gestern dran — heute bist du dran.", "en": "I was up yesterday — today it's your turn."},
+        {"de": "Wir sollten einen Putzplan machen.", "en": "We should make a cleaning rota."}
+      ],
+      "variations": [
+        {"de": "Ich bin dran.", "en": "It's my turn."},
+        {"de": "Du bist dran.", "en": "It's your turn."}
+      ],
+      "related_ids": ["home_tasks_001"],
+      "grammar_note": "dran sein = to be one's turn (colloquial). 'Ich bin dran' = it's my turn. 'saugen' = to vacuum (colloquial short form of 'staubsaugen'). 'der Staubsauger' = vacuum cleaner.",
+      "tags": ["chores", "turns", "cleaning"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "home_tasks_003",
+      "de": "Wir haben keinen Kaffee mehr — ich gehe einkaufen.",
+      "en": "We're out of coffee — I'll go shopping.",
+      "literal": "We have no coffee more — I go shopping.",
+      "usage": "Note a shopping need and volunteer to take action. Natural flatmate communication.",
+      "register": "casual",
+      "examples": [
+        {"de": "Wir brauchen Milch und Brot.", "en": "We need milk and bread."},
+        {"de": "Ich mache eine Einkaufsliste.", "en": "I'll make a shopping list."}
+      ],
+      "variations": [
+        {"de": "Wir brauchen noch...", "en": "We still need..."},
+        {"de": "Können wir kurz die Einkaufsliste prüfen?", "en": "Can we quickly check the shopping list?"}
+      ],
+      "related_ids": ["home_tasks_004"],
+      "grammar_note": "'keinen...mehr' = no more / run out of. 'Wir haben keinen Kaffee mehr' = we have no more coffee. 'mehr' = more (in negative context: 'nicht mehr' = no longer, 'kein...mehr' = no more).",
+      "tags": ["shopping", "supplies", "flatmate"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_004",
+      "de": "Ich gehe kurz Einkaufen — brauchst du noch was?",
+      "en": "I'm just popping out shopping — do you need anything?",
+      "literal": "I go briefly shopping — need you still something?",
+      "usage": "Offer to get things for your flatmate when going out. A considerate household phrase.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin im Supermarkt — willst du auch was?", "en": "I'm at the supermarket — do you want anything too?"},
+        {"de": "Ja! Kannst du Nudeln mitbringen?", "en": "Yes! Can you bring pasta?"}
+      ],
+      "variations": [
+        {"de": "Soll ich dir was mitbringen?", "en": "Shall I bring you something?"}
+      ],
+      "related_ids": ["home_tasks_003"],
+      "grammar_note": "'kurz' softens the action — 'just quickly'. 'was' = etwas (colloquial). 'mitbringen' = to bring along (separable: 'bringe mit').",
+      "tags": ["shopping", "offer", "considerate"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_005",
+      "de": "Hast du die Miete schon überwiesen?",
+      "en": "Have you already transferred the rent?",
+      "literal": "Have you the rent already transferred-over?",
+      "usage": "Check if the rent has been paid. 'überweisen' = to transfer (bank). Very common in shared apartments.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Die Miete muss bis zum Ersten überwiesen werden.", "en": "The rent needs to be transferred by the first."},
+        {"de": "Ich überweise dir meinen Anteil.", "en": "I'll transfer my share to you."}
+      ],
+      "variations": [
+        {"de": "Hast du deinen Anteil gezahlt?", "en": "Have you paid your share?"}
+      ],
+      "related_ids": [],
+      "grammar_note": "überweisen = to transfer (bank). Inseparable. 'die Miete' = the rent (feminine). 'bis zum Ersten' = by the first (of the month). 'der Erste' = the first (ordinal used as noun).",
+      "tags": ["rent", "money", "household"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "home_tasks_006",
+      "de": "Die Heizung funktioniert nicht richtig.",
+      "en": "The heating isn't working properly.",
+      "literal": "The heating functions not correctly.",
+      "usage": "Report a home problem. 'nicht richtig' = not properly — a useful phrase that is less absolute than 'not at all'.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das Wasser wird nicht heiß — die Heizung ist kaputt.", "en": "The water isn't getting hot — the heating is broken."},
+        {"de": "Die Heizung heizt nicht genug.", "en": "The heating isn't heating enough."}
+      ],
+      "variations": [
+        {"de": "Die Heizung ist kaputt.", "en": "The heating is broken."}
+      ],
+      "related_ids": ["home_tasks_007", "home_tasks_012"],
+      "grammar_note": "'kaputt' = broken (adjective, used as predicate: 'ist kaputt'). 'richtig' = properly/correctly. 'nicht richtig funktionieren' = not to work properly.",
+      "tags": ["heating", "problem", "apartment"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_007",
+      "de": "Wir müssen den Vermieter anrufen.",
+      "en": "We need to call the landlord.",
+      "literal": "We must the landlord call-on.",
+      "usage": "Coordinate with a flatmate about contacting the landlord. 'Vermieter' = landlord (male), 'Vermieterin' = female landlord.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich rufe jetzt den Vermieter an.", "en": "I'll call the landlord now."},
+        {"de": "Hast du die Vermieterin schon kontaktiert?", "en": "Have you already contacted the landlady?"}
+      ],
+      "variations": [
+        {"de": "Wir sollten dem Vermieter Bescheid geben.", "en": "We should let the landlord know."}
+      ],
+      "related_ids": ["home_tasks_006", "home_tasks_012"],
+      "grammar_note": "anrufen = to call (separable: 'rufe an'). 'müssen' = must/need to (modal). Vermieter = landlord (from vermieten = to rent out). Mieter = tenant (from mieten = to rent).",
+      "tags": ["landlord", "problem", "contact"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_008",
+      "de": "Kannst du den Müll rausbringen?",
+      "en": "Can you take out the rubbish?",
+      "literal": "Can you the rubbish out-bring?",
+      "usage": "Ask someone to take the rubbish out. 'rausbringen' = to bring out (colloquial for 'herausbringen').",
+      "register": "casual",
+      "examples": [
+        {"de": "Der Müll muss heute raus — die Abfuhr kommt morgen früh.", "en": "The rubbish needs to go out today — collection is tomorrow morning."},
+        {"de": "Ich habe den Müll schon rausgebracht.", "en": "I've already taken out the rubbish."}
+      ],
+      "variations": [
+        {"de": "Der Müll muss raus.", "en": "The rubbish needs to go out."}
+      ],
+      "related_ids": ["home_tasks_002"],
+      "grammar_note": "rausbringen = to take out (separable, colloquial: 'bringe raus'). 'Müll' = rubbish/garbage (der Müll). German households separate rubbish carefully: Biomüll, Restmüll, Papier, Gelbe Tonne (recycling).",
+      "tags": ["rubbish", "chores", "flatmate"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_009",
+      "de": "Ich mache das nachher.",
+      "en": "I'll do that later.",
+      "literal": "I do that later.",
+      "usage": "Commit to doing something later. 'nachher' = afterwards/later (same day). A household staple.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich wische nachher noch den Boden.", "en": "I'll mop the floor later."},
+        {"de": "Das erledige ich heute noch.", "en": "I'll sort that out today still."}
+      ],
+      "variations": [
+        {"de": "Ich kümmere mich später darum.", "en": "I'll take care of it later."},
+        {"de": "Das mache ich gleich.", "en": "I'll do that right away/shortly."}
+      ],
+      "related_ids": [],
+      "grammar_note": "'nachher' = later (same day). 'später' = later (more general). 'gleich' = right away / shortly (within minutes). 'dann' = then (after something else happens). These four have different immediacy.",
+      "tags": ["later", "promise", "household"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_010",
+      "de": "Ich habe die Waschmaschine angestellt.",
+      "en": "I've put the washing machine on.",
+      "literal": "I have the washing machine started.",
+      "usage": "Inform a flatmate the washing machine is running — important if you share one.",
+      "register": "casual",
+      "examples": [
+        {"de": "Die Waschmaschine ist fertig — kannst du die Wäsche rausnehmen?", "en": "The washing machine is done — can you take the laundry out?"},
+        {"de": "Ich muss noch Wäsche waschen.", "en": "I still need to do laundry."}
+      ],
+      "variations": [
+        {"de": "Die Waschmaschine läuft.", "en": "The washing machine is running."}
+      ],
+      "related_ids": ["home_tasks_001"],
+      "grammar_note": "anstellen = to turn on / put on (separable: 'stellt an'). Also: 'einschalten' = to switch on. 'die Wäsche' = the laundry. 'Wäsche waschen' = to do laundry. 'fertig' = done/finished.",
+      "tags": ["laundry", "appliances", "flatmate"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "home_tasks_011",
+      "de": "Wann kommt der Handwerker?",
+      "en": "When is the tradesperson coming?",
+      "literal": "When comes the craftsman?",
+      "usage": "Ask about a repair visit. 'Handwerker' = tradesperson/handyman (plumber, electrician, etc.).",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Der Handwerker kommt zwischen zehn und zwölf.", "en": "The tradesperson is coming between ten and twelve."},
+        {"de": "Jemand muss zu Hause sein, wenn der Handwerker kommt.", "en": "Someone needs to be at home when the tradesperson comes."}
+      ],
+      "variations": [
+        {"de": "Wann kommt der Klempner?", "en": "When is the plumber coming?"}
+      ],
+      "related_ids": ["home_tasks_006", "home_tasks_007"],
+      "grammar_note": "Handwerker = tradesperson (der Handwerker). Literally 'hand worker'. Specific trades: Klempner (plumber), Elektriker (electrician), Maler (painter). Germans often give a time range: 'zwischen X und Y'.",
+      "tags": ["repair", "tradesperson", "home"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_012",
+      "de": "Ich melde das dem Vermieter.",
+      "en": "I'll report that to the landlord.",
+      "literal": "I report that the landlord.",
+      "usage": "Say you'll inform the landlord of a problem. 'melden' = to report/notify.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das Fenster ist kaputt — ich melde das sofort.", "en": "The window is broken — I'll report that immediately."},
+        {"de": "Hast du das dem Vermieter schon gemeldet?", "en": "Have you already reported that to the landlord?"}
+      ],
+      "variations": [
+        {"de": "Ich informiere den Vermieter.", "en": "I'll inform the landlord."}
+      ],
+      "related_ids": ["home_tasks_007"],
+      "grammar_note": "melden = to report/notify. 'dem Vermieter' = to the landlord (dative: der Vermieter → dem Vermieter after 'melden' which takes dative for the recipient). 'etw. melden' = to report something.",
+      "tags": ["landlord", "problem", "reporting"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "home_tasks_013",
+      "de": "Kannst du kurz auf mein Paket warten?",
+      "en": "Can you wait briefly for my parcel?",
+      "literal": "Can you briefly on my parcel wait?",
+      "usage": "Ask a flatmate to accept a delivery. Very common in Germany where delivery is often timed.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin heute Nachmittag nicht da — kannst du das Paket annehmen?", "en": "I'm not home this afternoon — can you accept the parcel?"},
+        {"de": "Dein Paket ist angekommen. Ich habe es angenommen.", "en": "Your parcel arrived. I accepted it."}
+      ],
+      "variations": [
+        {"de": "Kannst du das Paket annehmen?", "en": "Can you accept the parcel?"}
+      ],
+      "related_ids": ["home_tasks_009"],
+      "grammar_note": "warten auf + accusative = to wait for. 'auf mein Paket warten' = to wait for my parcel. 'annehmen' = to accept/receive (separable: 'nimmt an'). 'das Paket' = the parcel/package.",
+      "tags": ["delivery", "parcel", "flatmate"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_014",
+      "de": "Störe mich bitte gerade nicht — ich arbeite.",
+      "en": "Please don't disturb me right now — I'm working.",
+      "literal": "Disturb me please just-now not — I work.",
+      "usage": "Set a boundary with flatmates when working from home. Direct but not rude with 'bitte'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin in einer Videokonferenz — bitte nicht stören.", "en": "I'm in a video conference — please don't disturb."},
+        {"de": "Kannst du das Fernseher leiser stellen? Ich muss mich konzentrieren.", "en": "Can you turn the TV down? I need to concentrate."}
+      ],
+      "variations": [
+        {"de": "Ich brauche gerade etwas Ruhe.", "en": "I need a bit of quiet right now."}
+      ],
+      "related_ids": [],
+      "grammar_note": "stören = to disturb. Imperativ (casual): 'Stör mich nicht'. 'bitte' softens it considerably. 'gerade' = right now. 'sich konzentrieren' = to concentrate (reflexive).",
+      "tags": ["boundary", "work from home", "quiet"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_015",
+      "de": "Kannst du das Fenster aufmachen?",
+      "en": "Can you open the window?",
+      "literal": "Can you the window open-make?",
+      "usage": "Ask someone to open a window. Germans are very particular about 'Lüften' (ventilating) — this is a cultural must.",
+      "register": "casual",
+      "examples": [
+        {"de": "Mach bitte kurz das Fenster auf — wir müssen lüften.", "en": "Please open the window for a moment — we need to air the room."},
+        {"de": "Kannst du das Fenster zumachen? Mir ist kalt.", "en": "Can you close the window? I'm cold."}
+      ],
+      "variations": [
+        {"de": "Wir sollten mal lüften.", "en": "We should air the place out."}
+      ],
+      "related_ids": ["home_tasks_009"],
+      "grammar_note": "aufmachen = to open (separable: 'macht auf'). zumachen = to close (separable: 'macht zu'). 'lüften' = to air/ventilate — a key German household concept. Germans lüften daily, especially in winter.",
+      "tags": ["window", "ventilation", "household"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_016",
+      "de": "Der Strom ist ausgefallen.",
+      "en": "The electricity has gone out.",
+      "literal": "The electricity is fallen-out.",
+      "usage": "Report a power cut. Useful to know — and dramatic enough that you'll remember it.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Plötzlich ist der Strom ausgefallen.", "en": "Suddenly the electricity went out."},
+        {"de": "Weißt du, wann der Strom wieder kommt?", "en": "Do you know when the electricity will come back?"}
+      ],
+      "variations": [
+        {"de": "Der Strom ist weg.", "en": "The power's gone. (very casual)"},
+        {"de": "Es gibt einen Stromausfall.", "en": "There's a power cut."}
+      ],
+      "related_ids": ["home_tasks_006"],
+      "grammar_note": "ausfallen = to fail / go out (separable: 'fällt aus'). 'Der Strom ist ausgefallen' = the power went out (perfect tense). 'Stromausfall' = power cut (der Stromausfall). A compound noun from Strom + Ausfall.",
+      "tags": ["power cut", "emergency", "home"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "home_tasks_017",
+      "de": "Ich kümmere mich darum.",
+      "en": "I'll take care of it.",
+      "literal": "I concern-myself about-it.",
+      "usage": "Volunteer to handle something. 'sich kümmern um' = to take care of / deal with. Very reliable phrase.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Mach dir keine Sorgen — ich kümmere mich darum.", "en": "Don't worry — I'll take care of it."},
+        {"de": "Wer kümmert sich um das Paket?", "en": "Who's taking care of the parcel?"}
+      ],
+      "variations": [
+        {"de": "Ich erledige das.", "en": "I'll sort that out."},
+        {"de": "Ich mache das.", "en": "I'll do that."}
+      ],
+      "related_ids": ["home_tasks_009"],
+      "grammar_note": "sich kümmern um + accusative = to take care of / deal with. 'darum' = about it (da + um). 'Kümmere dich nicht!' = Don't worry about it!",
+      "tags": ["responsibility", "volunteering", "helpful"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "home_tasks_018",
+      "de": "Wir sollten die Wohnung mal aufräumen.",
+      "en": "We should tidy up the flat sometime.",
+      "literal": "We should the flat sometime tidy-up.",
+      "usage": "Suggest a cleaning session without being confrontational. 'mal' softens it — 'sometime, at some point'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Das Zimmer ist ein Chaos — wir müssen aufräumen.", "en": "The room is a mess — we need to tidy up."},
+        {"de": "Ich räume am Wochenende auf.", "en": "I'll tidy up at the weekend."}
+      ],
+      "variations": [
+        {"de": "Das muss hier mal jemand aufräumen.", "en": "Someone needs to tidy up here."}
+      ],
+      "related_ids": ["home_tasks_002"],
+      "grammar_note": "aufräumen = to tidy up (separable: 'räumt auf'). 'sollten' = should (Konjunktiv II of 'sollen' — polite suggestion). 'mal' = sometime (softener). 'das Chaos' = the chaos/mess.",
+      "tags": ["tidying", "cleaning", "suggestion"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_019",
+      "de": "Ich bin heute Abend wieder früh da.",
+      "en": "I'll be back early this evening.",
+      "literal": "I am this evening again early there.",
+      "usage": "Let flatmates know your plans — considerate communication in a shared home.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin heute später da — fangt schon ohne mich an.", "en": "I'll be back later today — start without me."},
+        {"de": "Ich komme erst gegen elf nach Hause.", "en": "I won't be home until around eleven."}
+      ],
+      "variations": [
+        {"de": "Ich komme um sieben nach Hause.", "en": "I'll be home at seven."}
+      ],
+      "related_ids": [],
+      "grammar_note": "'da sein' = to be there/here. 'nach Hause kommen' = to come home. 'früh' = early (here: early in the evening, not early morning). 'gegen elf' = around eleven.",
+      "tags": ["communication", "timing", "flatmate"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "home_tasks_020",
+      "de": "Das sollten wir in der nächsten Wohnungsversammlung besprechen.",
+      "en": "We should discuss that at the next flat meeting.",
+      "literal": "That should we in the next flat-assembly discuss.",
+      "usage": "Suggest a topic for a house meeting. Wohnungsversammlung or 'WG-Meeting' — common in shared flats (WG = Wohngemeinschaft).",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Können wir eine WG-Sitzung machen? Wir müssen einiges klären.", "en": "Can we have a flat meeting? There are some things we need to sort out."},
+        {"de": "Ich schlage vor, dass wir monatlich eine Sitzung abhalten.", "en": "I suggest we hold a monthly meeting."}
+      ],
+      "variations": [
+        {"de": "Lass uns das beim nächsten WG-Meeting ansprechen.", "en": "Let's bring that up at the next flat meeting."}
+      ],
+      "related_ids": ["home_tasks_007"],
+      "grammar_note": "WG = Wohngemeinschaft = shared flat (very common living arrangement in Germany). 'besprechen' = to discuss (inseparable). 'die Versammlung' = the assembly/meeting. 'ansprechen' = to bring up / address (separable).",
+      "tags": ["flatmate meeting", "organisation", "WG"],
+      "level": "A2",
+      "difficulty": 2
+    }
+  ]
+}

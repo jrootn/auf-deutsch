@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "restaurant_cafe_d1",
+  "pack_id": "restaurant_cafe",
+  "title": "Ordering at a cafe",
+  "situation": "A customer orders drinks and food, then asks for the bill.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Service", "de": "Guten Tag. Ist hier noch frei?", "en": "Good day. Is this seat still free?"},
+    {"speaker": "Du", "de": "Ja, danke. Könnte ich bitte die Speisekarte bekommen?", "en": "Yes, thanks. Could I please get the menu?"},
+    {"speaker": "Service", "de": "Natürlich. Möchten Sie schon etwas bestellen?", "en": "Of course. Would you like to order something already?"},
+    {"speaker": "Du", "de": "Ja, ich hätte gern einen Kaffee und das Tagesgericht.", "en": "Yes, I would like a coffee and the daily special."},
+    {"speaker": "Service", "de": "Gern. Möchten Sie später getrennt oder zusammen zahlen?", "en": "Certainly. Would you like to pay separately or together later?"},
+    {"speaker": "Du", "de": "Wir zahlen zusammen. Und später die Rechnung, bitte.", "en": "We will pay together. And later the bill, please."}
+  ],
+  "target_phrase_ids": [
+    "restaurant_cafe_001",
+    "restaurant_cafe_003",
+    "restaurant_cafe_004",
+    "restaurant_cafe_007",
+    "restaurant_cafe_008",
+    "restaurant_cafe_009"
+  ]
+}

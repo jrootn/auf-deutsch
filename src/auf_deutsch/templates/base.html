@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Auf Deutsch{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <span class="nav-brand-mark">Auf Deutsch</span>
+        <span class="nav-brand-sub">German in one small session</span>
+      </a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/packs" class="nav-link">Lessons</a>
+        <a href="/vocabulary" class="nav-link">Vocabulary</a>
+        <a href="/grammar" class="nav-link">Grammar</a>
+        <a href="/listening" class="nav-link">Listening</a>
+        <a href="/stories" class="nav-link">Stories</a>
+        <a href="/progress" class="nav-link">Progress</a>
+        <a href="/settings" class="nav-link">Settings</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script src="/static/app.js"></script>
+
+  <!-- Notification engine — variables set by home.html; safe defaults on all other pages -->
+  <script>
+  (function() {
+    var enabled = (typeof _notifEnabled !== "undefined") ? _notifEnabled : false;
+    var rTime   = (typeof _reminderTime !== "undefined") ? _reminderTime : "19:00";
+    var done    = (typeof _sessionDone  !== "undefined") ? _sessionDone  : false;
+
+    if (!enabled || !("Notification" in window)) return;
+
+    setInterval(function() {
+      if (Notification.permission !== "granted") return;
+      var now   = new Date();
+      var today = now.toISOString().split("T")[0];
+      var key   = "aufDeutsch_notified_" + today;
+      if (localStorage.getItem(key) || done) return;
+
+      var parts = rTime.split(":").map(Number);
+      var diff  = Math.abs(now.getHours() * 60 + now.getMinutes() - (parts[0] * 60 + parts[1]));
+      if (diff > 2) return;
+
+      localStorage.setItem(key, "1");
+      var n = new Notification("Zeit f\u00FCr dein Deutsch! \uD83C\uDDE9\uD83C\uDDEA", {
+        body: "5 Minuten reichen. Heute wieder \u00FCben?",
+      });
+      n.onclick = function() { window.focus(); window.location.href = "/"; };
+    }, 60000);
+  })();
+  </script>
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>

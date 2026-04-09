@@ -1,0 +1,76 @@
+{
+  "story_id": "die_wohnungssuche",
+  "title_de": "Die Wohnungssuche",
+  "title_en": "Flat Hunting",
+  "level": "A2",
+  "pack_ids": ["home_tasks", "problems"],
+  "situation": "Julia wants to move out — her current flat has problems and she needs to find somewhere new.",
+  "cover_emoji": "🏠",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "Julia wohnt in München, aber sie möchte umziehen. In ihrer aktuellen Wohnung gibt es zu viele Probleme: Die Heizung funktioniert leider nicht, und das Badezimmer ist seit Wochen kaputt. Sie beschließt, eine neue Wohnung zu suchen.",
+      "en": "Julia lives in Munich, but she wants to move. In her current flat there are too many problems: the heating unfortunately doesn't work, and the bathroom has been broken for weeks. She decides to look for a new flat.",
+      "highlighted_phrases": [
+        {"phrase_id": "problems_003", "de": "Die Heizung funktioniert leider nicht"}
+      ]
+    },
+    {
+      "de": "Zuerst ruft sie ihren Vermieter an. 'Ich habe ein Problem mit der Heizung', sagt Julia ruhig. Der Vermieter seufzt: 'Da ist leider etwas schiefgelaufen — der Techniker kann erst nächste Woche kommen.' Julia ist frustriert, aber höflich. 'Ich glaube, da liegt ein Missverständnis vor — das ist jetzt das dritte Mal', sagt sie.",
+      "en": "First she calls her landlord. 'I have a problem with the heating,' says Julia calmly. The landlord sighs: 'Something went wrong unfortunately — the technician can't come until next week.' Julia is frustrated but polite. 'I think there's been a misunderstanding — this is now the third time,' she says.",
+      "highlighted_phrases": [
+        {"phrase_id": "problems_002", "de": "Ich habe ein Problem mit der Heizung"},
+        {"phrase_id": "problems_001", "de": "Da ist leider etwas schiefgelaufen"},
+        {"phrase_id": "problems_004", "de": "da liegt ein Missverständnis vor"}
+      ]
+    },
+    {
+      "de": "Zu Hause teilt Julia die Wohnung mit ihrer Freundin Lisa. Lisa fragt: 'Wer ist heute dran mit Saugen?' Julia lacht: 'Du bist dran! Ich war gestern dran.' Dann sieht Julia in die Küche: 'Wir haben keinen Kaffee mehr — ich gehe einkaufen.' Lisa ruft: 'Kannst du auch Milch mitbringen?'",
+      "en": "At home Julia shares the flat with her friend Lisa. Lisa asks: 'Whose turn is it to hoover today?' Julia laughs: 'It's your turn! It was mine yesterday.' Then Julia looks into the kitchen: 'We're out of coffee — I'll go shopping.' Lisa calls out: 'Can you bring milk too?'",
+      "highlighted_phrases": [
+        {"phrase_id": "home_tasks_002", "de": "Wer ist heute dran mit Saugen"},
+        {"phrase_id": "home_tasks_003", "de": "Wir haben keinen Kaffee mehr"}
+      ]
+    },
+    {
+      "de": "Am Samstag besichtigt Julia eine neue Wohnung. Sie ist hell, ruhig und nicht weit vom Zentrum. Auf dem Weg zum Supermarkt ruft sie Lisa an: 'Ich gehe kurz einkaufen — brauchst du noch was?' Lisa sagt: 'Ja! Nudeln und Tomaten, bitte.' Julia kauft alles und kommt glücklich nach Hause.",
+      "en": "On Saturday Julia views a new flat. It is bright, quiet and not far from the centre. On the way to the supermarket she calls Lisa: 'I'm just popping out shopping — do you need anything?' Lisa says: 'Yes! Pasta and tomatoes, please.' Julia buys everything and comes home happy.",
+      "highlighted_phrases": [
+        {"phrase_id": "home_tasks_004", "de": "Ich gehe kurz einkaufen — brauchst du noch was"}
+      ]
+    },
+    {
+      "de": "Am Ende des Monats zieht Julia aus. Sie und Lisa putzen die alte Wohnung zusammen. 'Kannst du bitte den Abwasch machen?', fragt Julia. 'Klar!', sagt Lisa. Nach zwei Stunden ist alles sauber. Ein neues Kapitel beginnt.",
+      "en": "At the end of the month Julia moves out. She and Lisa clean the old flat together. 'Can you please do the washing up?' asks Julia. 'Sure!' says Lisa. After two hours everything is clean. A new chapter begins.",
+      "highlighted_phrases": [
+        {"phrase_id": "home_tasks_001", "de": "Kannst du bitte den Abwasch machen"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "umziehen", "en": "to move (house)", "note": "Separable: Ich ziehe um. Also: ausziehen (move out), einziehen (move in)."},
+    {"de": "besichtigen", "en": "to view (a flat/property)", "note": "die Besichtigung = the viewing. Very common in flat hunting: 'Ich möchte eine Besichtigung vereinbaren.'"},
+    {"de": "kaputt", "en": "broken", "note": "Very colloquial but universal. 'Kaputt sein' can also mean 'to be exhausted': 'Ich bin total kaputt.'"},
+    {"de": "seufzen", "en": "to sigh", "note": "der Seufzer = a sigh. Germans use this freely in conversation — it communicates a lot."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Warum möchte Julia umziehen?",
+      "question_en": "Why does Julia want to move?",
+      "answer_de": "Weil es zu viele Probleme in ihrer Wohnung gibt — die Heizung und das Badezimmer sind kaputt.",
+      "answer_en": "Because there are too many problems in her flat — the heating and bathroom are broken."
+    },
+    {
+      "question_de": "Was sagt der Vermieter über den Techniker?",
+      "question_en": "What does the landlord say about the technician?",
+      "answer_de": "Der Techniker kann erst nächste Woche kommen.",
+      "answer_en": "The technician can't come until next week."
+    },
+    {
+      "question_de": "Wie ist die neue Wohnung?",
+      "question_en": "What is the new flat like?",
+      "answer_de": "Sie ist hell, ruhig und nicht weit vom Zentrum.",
+      "answer_en": "It is bright, quiet and not far from the centre."
+    }
+  ]
+}

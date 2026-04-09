@@ -1,0 +1,55 @@
+{
+  "story_id": "im_kochkurs",
+  "title_de": "Im Kochkurs",
+  "title_en": "In the Cooking Class",
+  "level": "A1",
+  "pack_ids": ["cooking_basics", "food_basics", "math_basics"],
+  "situation": "Jonas joins a beginner cooking course and follows the recipe step by step.",
+  "cover_emoji": "👨‍🍳",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "Jonas macht einen Kochkurs. Die Lehrerin sagt: 'Zuerst schneiden wir die Tomaten.' Dann nimmt Jonas eine Pfanne und stellt sie auf den Herd.",
+      "en": "Jonas is taking a cooking class. The teacher says, 'First we cut the tomatoes.' Then Jonas takes a pan and puts it on the stove.",
+      "highlighted_phrases": [
+        {"phrase_id": "cooking_basics_002", "de": "schneiden wir die Tomaten"},
+        {"phrase_id": "cooking_basics_009", "de": "eine Pfanne"}
+      ]
+    },
+    {
+      "de": "Später erklärt die Lehrerin: 'Lass das zehn Minuten kochen.' Jonas hört gut zu, aber beim nächsten Schritt fragt er: 'Kannst du das Rezept wiederholen?'",
+      "en": "Later the teacher explains, 'Let that cook for ten minutes.' Jonas listens carefully, but at the next step he asks, 'Can you repeat the recipe?'",
+      "highlighted_phrases": [
+        {"phrase_id": "cooking_basics_007", "de": "Lass das zehn Minuten kochen"},
+        {"phrase_id": "cooking_basics_008", "de": "Kannst du das Rezept wiederholen"}
+      ]
+    },
+    {
+      "de": "Am Ende würzen alle die Suppe. Jonas rechnet noch kurz nach: eineinhalb Liter Wasser plus Gemüse ist genug für vier Personen. Das Ergebnis ist gut, und die Suppe schmeckt super.",
+      "en": "At the end everyone seasons the soup. Jonas quickly calculates again: one and a half litres of water plus vegetables is enough for four people. The result is good, and the soup tastes great.",
+      "highlighted_phrases": [
+        {"phrase_id": "cooking_basics_006", "de": "würzen"},
+        {"phrase_id": "food_basics_005", "de": "Suppe"},
+        {"phrase_id": "math_basics_010", "de": "Das Ergebnis ist"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Herd", "en": "stove", "note": "A very useful kitchen noun."},
+    {"de": "genug", "en": "enough", "note": "Useful for quantities, portions, and shopping."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Was macht Jonas im Kochkurs zuerst?",
+      "question_en": "What does Jonas do first in the cooking class?",
+      "answer_de": "Er schneidet zuerst die Tomaten.",
+      "answer_en": "He cuts the tomatoes first."
+    },
+    {
+      "question_de": "Warum fragt Jonas nach dem Rezept?",
+      "question_en": "Why does Jonas ask about the recipe?",
+      "answer_de": "Er möchte den nächsten Schritt noch einmal hören.",
+      "answer_en": "He wants to hear the next step once again."
+    }
+  ]
+}

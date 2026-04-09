@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "hobbies_leisure_d1",
+  "pack_id": "hobbies_leisure",
+  "title": "Weekend hobbies",
+  "situation": "Two colleagues talk about what they like doing on weekends.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Eva", "de": "Was machst du gern am Wochenende?", "en": "What do you like doing at the weekend?"},
+    {"speaker": "Tariq", "de": "Ich lese gern und treffe Freunde.", "en": "I like reading and meeting friends."},
+    {"speaker": "Eva", "de": "Cool. Ich gehe oft spazieren oder höre Musik.", "en": "Cool. I often go for a walk or listen to music."},
+    {"speaker": "Tariq", "de": "Gehst du auch manchmal ins Kino?", "en": "Do you also sometimes go to the cinema?"},
+    {"speaker": "Eva", "de": "Ja, gern. Im Sommer reise ich außerdem viel.", "en": "Yes, gladly. In summer I also travel a lot."},
+    {"speaker": "Tariq", "de": "Klingt gut!", "en": "Sounds good!"}
+  ],
+  "target_phrase_ids": [
+    "hobbies_leisure_001",
+    "hobbies_leisure_002",
+    "hobbies_leisure_003",
+    "hobbies_leisure_008",
+    "hobbies_leisure_009",
+    "hobbies_leisure_010"
+  ]
+}

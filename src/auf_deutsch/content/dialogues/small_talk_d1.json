@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "small_talk_d1",
+  "pack_id": "small_talk",
+  "title": "Monday morning at the office",
+  "situation": "It's Monday morning and you bump into a colleague in the kitchen while making coffee. You chat briefly about the weekend.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Kollege", "de": "Morgen! Na, wie war dein Wochenende?", "en": "Morning! So, how was your weekend?"},
+    {"speaker": "Du", "de": "Ganz gut, danke! Ich war am Samstag wandern — das Wetter war perfekt. Und bei dir?", "en": "Quite good, thanks! I went hiking on Saturday — the weather was perfect. And yours?"},
+    {"speaker": "Kollege", "de": "Ach so! Kein Wunder, es war wirklich schön. Ich habe leider die ganze Zeit gearbeitet.", "en": "I see! No wonder, it really was lovely. I unfortunately worked the whole time."},
+    {"speaker": "Du", "de": "Oh nein, das ist schade. Hast du wenigstens etwas Schönes gegessen?", "en": "Oh no, that's a shame. Did you at least eat something nice?"},
+    {"speaker": "Kollege", "de": "Ha! Ja, zum Glück. Ich war gestern Abend beim Italiener — sehr lecker.", "en": "Ha! Yes, luckily. I went to the Italian restaurant last night — very tasty."},
+    {"speaker": "Du", "de": "Das klingt gut! Na ja, diese Woche wird besser. Viel Erfolg heute!", "en": "That sounds good! Well, this week will be better. Good luck today!"}
+  ],
+  "target_phrase_ids": ["small_talk_004", "small_talk_008", "small_talk_013", "small_talk_018"]
+}

@@ -1,0 +1,25 @@
+{
+  "dialogue_id": "core_verbs_d1",
+  "pack_id": "core_verbs",
+  "title": "Talking about the day",
+  "situation": "Two classmates talk after German class about work, home, and evening plans.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Mina", "de": "Arbeitest du morgen?", "en": "Are you working tomorrow?"},
+    {"speaker": "Jonas", "de": "Ja, aber ich komme erst um zehn Uhr.", "en": "Yes, but I am only coming at ten."},
+    {"speaker": "Mina", "de": "Ich wohne nicht weit weg, also gehe ich zu Fuß.", "en": "I do not live far away, so I go on foot."},
+    {"speaker": "Jonas", "de": "Gut. Kannst du bitte mein Buch mitbringen?", "en": "Good. Can you bring my book, please?"},
+    {"speaker": "Mina", "de": "Klar. Ich finde es heute Abend und nehme es morgen mit.", "en": "Sure. I will find it this evening and take it with me tomorrow."},
+    {"speaker": "Jonas", "de": "Super, danke. Dann weiß ich Bescheid.", "en": "Great, thanks. Then I know."}
+  ],
+  "target_phrase_ids": [
+    "core_verbs_001",
+    "core_verbs_002",
+    "core_verbs_003",
+    "core_verbs_004",
+    "core_verbs_005",
+    "core_verbs_007",
+    "core_verbs_009",
+    "core_verbs_010"
+  ]
+}

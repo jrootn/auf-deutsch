@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "shopping_d1",
+  "pack_id": "shopping",
+  "title": "Buying a sweater",
+  "situation": "You're in a clothing shop looking for a sweater. A shop assistant comes over to help.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Verkäufer", "de": "Kann ich Ihnen helfen?", "en": "Can I help you?"},
+    {"speaker": "Du", "de": "Ja, ich suche einen Pullover. Haben Sie das in einer anderen Größe?", "en": "Yes, I'm looking for a sweater. Do you have this in a different size?"},
+    {"speaker": "Verkäufer", "de": "Welche Größe brauchen Sie?", "en": "What size do you need?"},
+    {"speaker": "Du", "de": "Größe Medium, bitte. Und haben Sie das auch in Blau?", "en": "Size medium, please. And do you also have this in blue?"},
+    {"speaker": "Verkäufer", "de": "Ja, einen Moment. Hier — wie gefällt Ihnen das?", "en": "Yes, one moment. Here — how do you like this?"},
+    {"speaker": "Du", "de": "Das gefällt mir sehr! Ich nehme es. Was kostet das insgesamt?", "en": "I like this very much! I'll take it. What's the total?"}
+  ],
+  "target_phrase_ids": ["shopping_001", "shopping_002", "shopping_006", "shopping_012", "shopping_008", "shopping_015"]
+}

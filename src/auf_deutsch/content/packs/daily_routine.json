@@ -1,0 +1,314 @@
+{
+  "pack_id": "daily_routine",
+  "pack_name": "Daily Routine",
+  "level": "A1",
+  "situation": "Describing your everyday life from morning to night",
+  "cover_emoji": "☀️",
+  "phrases": [
+    {
+      "id": "daily_routine_001",
+      "de": "Ich stehe um sieben Uhr auf.",
+      "en": "I get up at seven o'clock.",
+      "literal": "I stand at seven clock up.",
+      "usage": "Say when you get up. The most natural way to describe your morning.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich stehe normalerweise um sechs Uhr auf.", "en": "I normally get up at six o'clock."},
+        {"de": "Am Wochenende stehe ich spät auf.", "en": "At the weekend I get up late."}
+      ],
+      "variations": [
+        {"de": "Ich wache um sieben Uhr auf.", "en": "I wake up at seven o'clock."}
+      ],
+      "related_ids": ["daily_routine_002"],
+      "grammar_note": "aufstehen = to get up (separable verb). In a sentence: 'Ich stehe ... auf'. The 'auf' goes to the end.",
+      "tags": ["morning", "routine", "wake up"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_002",
+      "de": "Ich dusche mich.",
+      "en": "I shower.",
+      "literal": "I shower myself.",
+      "usage": "Describe your morning routine. Reflexive verb — you're doing it to yourself.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich dusche mich jeden Morgen.", "en": "I shower every morning."},
+        {"de": "Ich bade lieber.", "en": "I prefer to have a bath."}
+      ],
+      "variations": [
+        {"de": "Ich nehme eine Dusche.", "en": "I take a shower."}
+      ],
+      "related_ids": ["daily_routine_001", "daily_routine_003"],
+      "grammar_note": "'sich duschen' = to shower (reflexive). 'Ich dusche mich' = I shower (myself). Reflexive verbs need a reflexive pronoun: mich (me), dich (you), sich (him/her/it/them).",
+      "tags": ["morning", "hygiene", "routine"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_003",
+      "de": "Ich putze mir die Zähne.",
+      "en": "I brush my teeth.",
+      "literal": "I clean to-myself the teeth.",
+      "usage": "Essential daily habit. Note the unusual structure with dative reflexive — 'mir' not 'mich'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Vergiss nicht, dir die Zähne zu putzen.", "en": "Don't forget to brush your teeth."},
+        {"de": "Ich putze mir zweimal täglich die Zähne.", "en": "I brush my teeth twice a day."}
+      ],
+      "variations": [
+        {"de": "Zähneputzen", "en": "Brushing teeth (noun form)"}
+      ],
+      "related_ids": ["daily_routine_002"],
+      "grammar_note": "KEY: 'mir die Zähne putzen' = to brush one's teeth. 'mir' (dative) = to/for myself. 'die Zähne' (accusative) = the teeth. German uses dative reflexive for body-part actions.",
+      "tags": ["morning", "hygiene", "teeth"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "daily_routine_004",
+      "de": "Ich frühstücke um acht Uhr.",
+      "en": "I have breakfast at eight o'clock.",
+      "literal": "I breakfast at eight clock.",
+      "usage": "Describe your breakfast time. 'frühstücken' is one word — the verb 'to breakfast'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Was frühstückst du normalerweise?", "en": "What do you normally have for breakfast?"},
+        {"de": "Ich frühstücke immer Brötchen mit Butter.", "en": "I always have bread rolls with butter for breakfast."}
+      ],
+      "variations": [
+        {"de": "Ich esse Frühstück.", "en": "I eat breakfast. (less elegant but understood)"}
+      ],
+      "related_ids": ["daily_routine_001"],
+      "grammar_note": "'frühstücken' = to have breakfast (one verb, not a phrase). Frühstück = breakfast (das Frühstück).",
+      "tags": ["morning", "meals", "breakfast"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_005",
+      "de": "Ich fahre mit dem Zug zur Arbeit.",
+      "en": "I take the train to work.",
+      "literal": "I drive with the train to-the work.",
+      "usage": "Describe how you get to work. Swap 'Zug' for Bus, U-Bahn, Rad (bicycle), Auto.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich fahre mit dem Bus zur Schule.", "en": "I take the bus to school."},
+        {"de": "Ich gehe zu Fuß zur Arbeit.", "en": "I walk to work."}
+      ],
+      "variations": [
+        {"de": "Ich gehe zu Fuß.", "en": "I walk. (literally 'I go on foot')"},
+        {"de": "Ich fahre mit dem Rad.", "en": "I cycle. (literally 'I travel by bike')"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'mit dem Zug' = by train (mit + dative). Transport: mit dem Bus, mit dem Auto, mit dem Fahrrad. Walking: zu Fuß (not 'mit den Füßen').",
+      "tags": ["commute", "transport", "work"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_006",
+      "de": "Ich arbeite von neun bis fünf.",
+      "en": "I work from nine to five.",
+      "literal": "I work from nine until five.",
+      "usage": "Describe your working hours. 'von...bis' = from...to.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich arbeite von montags bis freitags.", "en": "I work from Monday to Friday."},
+        {"de": "Ich arbeite im Homeoffice.", "en": "I work from home / in the home office."}
+      ],
+      "variations": [
+        {"de": "Ich habe Tagschicht.", "en": "I work day shift."}
+      ],
+      "related_ids": ["daily_routine_005"],
+      "grammar_note": "'von...bis' = from...to. Works for time, place, and range: von 9 bis 17 Uhr, von München bis Berlin.",
+      "tags": ["work", "schedule", "hours"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_007",
+      "de": "Ich mache eine Pause.",
+      "en": "I'm taking a break.",
+      "literal": "I make a break.",
+      "usage": "Say you're taking a break. 'Pause machen' is the standard German phrase.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich mache kurz eine Pause.", "en": "I'm taking a quick break."},
+        {"de": "Zeit für eine Pause!", "en": "Time for a break!"}
+      ],
+      "variations": [
+        {"de": "Ich mache Mittagspause.", "en": "I'm on my lunch break."}
+      ],
+      "related_ids": ["daily_routine_006"],
+      "grammar_note": "Pause machen = to take a break (literally 'to make a break'). Eine Pause = a break. Mittagspause = lunch break.",
+      "tags": ["work", "break", "rest"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_008",
+      "de": "Ich esse zu Mittag.",
+      "en": "I have lunch.",
+      "literal": "I eat to midday.",
+      "usage": "Describe your lunch. Can also say 'Ich esse Mittagessen' or simply 'Ich esse Mittag'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich esse zu Mittag in der Kantine.", "en": "I have lunch in the canteen."},
+        {"de": "Was isst du zu Mittag?", "en": "What are you having for lunch?"}
+      ],
+      "variations": [
+        {"de": "Ich esse Mittagessen.", "en": "I eat lunch."},
+        {"de": "Mittagessen = lunch", "en": "das Mittagessen"}
+      ],
+      "related_ids": ["daily_routine_004", "daily_routine_012"],
+      "grammar_note": "'zu Mittag essen' is a set phrase. 'Mittag' = midday. 'das Mittagessen' = lunch (the noun).",
+      "tags": ["meals", "lunch", "midday"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_009",
+      "de": "Nach der Arbeit gehe ich einkaufen.",
+      "en": "After work I go shopping.",
+      "literal": "After the work I go shopping.",
+      "usage": "Describe what you do after work. 'einkaufen gehen' = to go shopping.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich muss noch einkaufen gehen.", "en": "I still need to go shopping."},
+        {"de": "Wir gehen heute einkaufen.", "en": "We're going shopping today."}
+      ],
+      "variations": [
+        {"de": "Ich gehe heute noch schnell einkaufen.", "en": "I'm quickly going shopping today still."}
+      ],
+      "related_ids": ["daily_routine_006"],
+      "grammar_note": "einkaufen gehen = to go shopping (separable verb 'einkaufen' + gehen). 'nach der Arbeit' = after work (nach + dative).",
+      "tags": ["shopping", "evening", "after work"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_010",
+      "de": "Ich koche Abendessen.",
+      "en": "I cook dinner.",
+      "literal": "I cook evening-meal.",
+      "usage": "Say you're cooking dinner. 'Abendessen' is one of the most common compound nouns.",
+      "register": "casual",
+      "examples": [
+        {"de": "Was kochst du heute Abend?", "en": "What are you cooking tonight?"},
+        {"de": "Ich koche heute Pasta.", "en": "I'm making pasta tonight."}
+      ],
+      "variations": [
+        {"de": "Ich mache Abendessen.", "en": "I'm making dinner."},
+        {"de": "Ich bereite das Essen vor.", "en": "I'm preparing the food."}
+      ],
+      "related_ids": ["daily_routine_008"],
+      "grammar_note": "Abendessen = evening meal/dinner. Abendbrot = evening bread (lighter supper, common in north Germany). kochen = to cook.",
+      "tags": ["cooking", "dinner", "evening"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_011",
+      "de": "Ich treffe mich mit Freunden.",
+      "en": "I'm meeting up with friends.",
+      "literal": "I meet myself with friends.",
+      "usage": "Describe meeting up socially. 'sich treffen' = to meet up (reflexive).",
+      "register": "casual",
+      "examples": [
+        {"de": "Heute Abend treffe ich mich mit Freunden.", "en": "Tonight I'm meeting up with friends."},
+        {"de": "Wir treffen uns um acht.", "en": "We're meeting at eight."}
+      ],
+      "variations": [
+        {"de": "Wir treffen uns.", "en": "We're meeting up."}
+      ],
+      "related_ids": [],
+      "grammar_note": "'sich treffen' = to meet up (reflexive). 'Wir treffen uns' = we meet (each other). 'Ich treffe mich mit...' = I'm meeting with...",
+      "tags": ["social", "friends", "evening"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_012",
+      "de": "Ich mache Sport.",
+      "en": "I do sport / I work out.",
+      "literal": "I make sport.",
+      "usage": "Say you exercise. 'Sport machen' is the universal phrase for any physical activity.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich mache dreimal die Woche Sport.", "en": "I do sport three times a week."},
+        {"de": "Was für Sport machst du?", "en": "What kind of sport do you do?"}
+      ],
+      "variations": [
+        {"de": "Ich gehe joggen.", "en": "I go jogging."},
+        {"de": "Ich gehe ins Fitnessstudio.", "en": "I go to the gym."}
+      ],
+      "related_ids": [],
+      "grammar_note": "Sport machen = to do sport/exercise. Unlike English 'do sport', German uses 'machen'. Specific sports use 'spielen' (Fußball spielen) or 'gehen' (schwimmen gehen).",
+      "tags": ["sport", "exercise", "health"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_013",
+      "de": "Ich schaue fern.",
+      "en": "I watch TV.",
+      "literal": "I watch far.",
+      "usage": "Say you're watching TV. 'fernsehen' = to watch television (separable verb).",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich schaue abends gerne fern.", "en": "I like watching TV in the evenings."},
+        {"de": "Was schaust du gerade?", "en": "What are you watching right now?"}
+      ],
+      "variations": [
+        {"de": "Ich gucke fern.", "en": "I watch TV. ('gucken' is more casual, common in Northern Germany)"},
+        {"de": "Ich schaue eine Serie.", "en": "I'm watching a series."}
+      ],
+      "related_ids": [],
+      "grammar_note": "fernsehen = to watch TV (separable: 'sehe fern' / 'schaue fern'). 'Fernseher' = television set.",
+      "tags": ["evening", "relaxing", "TV"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_014",
+      "de": "Ich lese ein Buch.",
+      "en": "I'm reading a book.",
+      "literal": "I read a book.",
+      "usage": "Say you're reading. Straightforward and useful for describing evening activities.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich lese gerne vor dem Schlafen.", "en": "I like reading before going to sleep."},
+        {"de": "Was liest du gerade?", "en": "What are you reading right now?"}
+      ],
+      "variations": [
+        {"de": "Ich lese die Zeitung.", "en": "I'm reading the newspaper."}
+      ],
+      "related_ids": [],
+      "grammar_note": "lesen = to read (irregular: ich lese, du liest, er/sie liest). ein Buch = a book (das Buch, neuter → ein).",
+      "tags": ["reading", "evening", "relaxing"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "daily_routine_015",
+      "de": "Ich gehe um elf Uhr ins Bett.",
+      "en": "I go to bed at eleven o'clock.",
+      "literal": "I go at eleven clock into the bed.",
+      "usage": "Say when you go to bed. 'ins Bett gehen' is the natural German expression.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich sollte früher ins Bett gehen.", "en": "I should go to bed earlier."},
+        {"de": "Es ist spät, ich gehe jetzt ins Bett.", "en": "It's late, I'm going to bed now."}
+      ],
+      "variations": [
+        {"de": "Ich schlafe um elf Uhr.", "en": "I sleep at eleven. (less natural than 'gehe ins Bett')"}
+      ],
+      "related_ids": ["daily_routine_001"],
+      "grammar_note": "ins = in + das (into the, neuter accusative). 'das Bett' = the bed. 'ins Bett gehen' = to go to bed (the movement into).",
+      "tags": ["night", "sleep", "bedtime"],
+      "level": "A1",
+      "difficulty": 1
+    }
+  ]
+}

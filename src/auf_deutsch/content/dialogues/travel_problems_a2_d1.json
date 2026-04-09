@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "travel_problems_a2_d1",
+  "pack_id": "travel_problems_a2",
+  "title": "Missing a connection",
+  "situation": "A passenger asks for help at the station after a delayed train.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Reisende", "de": "Entschuldigung, mein Zug hat Verspätung und ich verpasse den Anschluss.", "en": "Excuse me, my train is delayed and I am missing the connection."},
+    {"speaker": "Mitarbeiter", "de": "Wohin möchten Sie fahren?", "en": "Where would you like to travel to?"},
+    {"speaker": "Reisende", "de": "Nach Köln. Wissen Sie, von welchem Gleis der nächste Zug abfährt?", "en": "To Cologne. Do you know from which platform the next train departs?"},
+    {"speaker": "Mitarbeiter", "de": "Ja, aber das Gleis hat sich gerade geändert. Es ist jetzt Gleis neun.", "en": "Yes, but the platform has just changed. It is now platform nine."},
+    {"speaker": "Reisende", "de": "Danke. Kann ich meine Fahrkarte auch noch umtauschen, wenn ich später ankomme?", "en": "Thanks. Can I still exchange my ticket if I arrive later?"},
+    {"speaker": "Mitarbeiter", "de": "Ja, am Servicezentrum kann man Ihnen weiterhelfen.", "en": "Yes, they can help you at the service centre."}
+  ],
+  "target_phrase_ids": [
+    "travel_problems_a2_001",
+    "travel_problems_a2_004",
+    "travel_problems_a2_005",
+    "travel_problems_a2_006",
+    "travel_problems_a2_008",
+    "travel_problems_a2_010"
+  ]
+}

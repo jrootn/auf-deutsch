@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a2_service_counter",
+  "title": "At the Service Counter",
+  "level": "A2",
+  "cover_emoji": "🧾",
+  "situation": "A resident asks at a city office what documents are needed and how long the process will take.",
+  "focus": "forms, documents, polite office talk",
+  "estimated_minutes": 7,
+  "recommended_order": 155,
+  "related_pack_ids": ["public_services_a2", "housing_services"],
+  "tips": [
+    "At a service desk, the most useful details are documents, missing items, and next steps.",
+    "Listen for what the person already has and what is still missing.",
+    "The answer about time often comes near the end."
+  ],
+  "lines": [
+    {"speaker": "Du", "de": "Guten Tag. Ich möchte meinen neuen Wohnsitz anmelden.", "en": "Good day. I would like to register my new address."},
+    {"speaker": "Mitarbeiter", "de": "Guten Tag. Haben Sie Ihren Ausweis und das Formular schon dabei?", "en": "Good day. Do you already have your ID card and the form with you?"},
+    {"speaker": "Du", "de": "Ja, den Ausweis habe ich, aber auf dem Formular fehlt noch meine Unterschrift.", "en": "Yes, I have the ID card, but my signature is still missing on the form."},
+    {"speaker": "Mitarbeiter", "de": "Dann unterschreiben Sie bitte zuerst und gehen danach an Schalter drei.", "en": "Then please sign first and go to counter three afterwards."},
+    {"speaker": "Du", "de": "Wie lange dauert die Bearbeitung ungefähr?", "en": "About how long does processing take?"},
+    {"speaker": "Mitarbeiter", "de": "Normalerweise ungefähr eine Woche.", "en": "Normally about one week."}
+  ],
+  "questions": [
+    {
+      "question_de": "Welche zwei Dinge fragt der Mitarbeiter zuerst ab?",
+      "question_en": "Which two things does the employee first ask about?",
+      "hint": "They are both documents or document-related items.",
+      "answer_de": "Er fragt nach dem Ausweis und dem Formular.",
+      "answer_en": "He asks about the ID card and the form.",
+      "explanation": "These are the first practical items the office checks."
+    },
+    {
+      "question_de": "Was fehlt noch?",
+      "question_en": "What is still missing?",
+      "hint": "The answer is on the form, not a separate document.",
+      "answer_de": "Auf dem Formular fehlt noch die Unterschrift.",
+      "answer_en": "The signature is still missing on the form.",
+      "explanation": "The missing signature blocks the process until it is added."
+    },
+    {
+      "question_de": "Wie lange dauert die Bearbeitung normalerweise?",
+      "question_en": "How long does processing normally take?",
+      "hint": "The final line gives an approximate time.",
+      "answer_de": "Normalerweise ungefähr eine Woche.",
+      "answer_en": "Normally about one week.",
+      "explanation": "Approximate time lengths are common in office listening tasks."
+    }
+  ]
+}

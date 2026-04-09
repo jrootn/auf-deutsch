@@ -1,0 +1,24 @@
+{
+  "dialogue_id": "adjectives_basics_d1",
+  "pack_id": "adjectives_basics",
+  "title": "Choosing a place to meet",
+  "situation": "Two friends compare two cafes and decide where to meet.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Nora", "de": "Kennst du das neue Cafe am Park?", "en": "Do you know the new cafe by the park?"},
+    {"speaker": "Luis", "de": "Ja. Es ist schön, aber etwas teuer.", "en": "Yes. It is nice, but a bit expensive."},
+    {"speaker": "Nora", "de": "Stimmt. Das kleine Cafe an der Ecke ist billiger.", "en": "True. The small cafe on the corner is cheaper."},
+    {"speaker": "Luis", "de": "Ist dort heute noch ein Tisch frei?", "en": "Is a table still free there today?"},
+    {"speaker": "Nora", "de": "Ich glaube schon. Es ist kein großes Cafe, aber sehr gemütlich.", "en": "I think so. It is not a big cafe, but very cosy."},
+    {"speaker": "Luis", "de": "Perfekt, dann treffen wir uns dort.", "en": "Perfect, then we will meet there."}
+  ],
+  "target_phrase_ids": [
+    "adjectives_basics_001",
+    "adjectives_basics_002",
+    "adjectives_basics_003",
+    "adjectives_basics_005",
+    "adjectives_basics_006",
+    "adjectives_basics_007",
+    "adjectives_basics_011"
+  ]
+}

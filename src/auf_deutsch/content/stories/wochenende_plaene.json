@@ -1,0 +1,72 @@
+{
+  "story_id": "wochenende_plaene",
+  "title_de": "Pläne für das Wochenende",
+  "title_en": "Weekend Plans",
+  "level": "A2",
+  "pack_ids": ["making_plans", "opinions"],
+  "situation": "Mia and Jonas try to plan their weekend together — and discover they have different tastes.",
+  "cover_emoji": "🗓️",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "Es ist Freitagabend. Mia schreibt Jonas eine Nachricht: 'Sollen wir heute Abend was unternehmen? Ich habe Lust, ins Kino zu gehen.' Jonas antwortet sofort: 'Das klingt super! Ich bin dabei.' Eine Stunde später sitzen sie im Kino.",
+      "en": "It's Friday evening. Mia sends Jonas a message: 'Shall we do something tonight? I fancy going to the cinema.' Jonas replies immediately: 'That sounds great! I'm in.' An hour later they are sitting in the cinema.",
+      "highlighted_phrases": [
+        {"phrase_id": "making_plans_003", "de": "Sollen wir heute Abend was unternehmen"},
+        {"phrase_id": "making_plans_001", "de": "Lust, ins Kino zu gehen"},
+        {"phrase_id": "making_plans_005", "de": "Das klingt super! Ich bin dabei"}
+      ]
+    },
+    {
+      "de": "Nach dem Film sitzen sie in einem Café. Jonas fragt: 'Wie findest du den Film?' Mia überlegt: 'Ich finde das gut — aber meiner Meinung nach war das Ende zu lang.' Jonas lacht: 'Da bin ich anderer Meinung! Das Ende war das Beste.'",
+      "en": "After the film they sit in a café. Jonas asks: 'What do you think of the film?' Mia thinks: 'I think it's good — but in my opinion the ending was too long.' Jonas laughs: 'I have a different opinion on that! The ending was the best part.'",
+      "highlighted_phrases": [
+        {"phrase_id": "opinions_001", "de": "Ich finde das gut"},
+        {"phrase_id": "opinions_002", "de": "meiner Meinung nach war das Ende"},
+        {"phrase_id": "opinions_003", "de": "Da bin ich anderer Meinung"}
+      ]
+    },
+    {
+      "de": "Dann planen sie das Wochenende. 'Was hältst du davon, morgen wandern zu gehen?', fragt Mia. Jonas überlegt: 'Hm... ich würde gerne mal ein Museum besuchen. Was denkst du?' Mia nickt: 'Auch eine gute Idee! Wir könnten beides machen.'",
+      "en": "Then they plan the weekend. 'What do you think about going hiking tomorrow?' asks Mia. Jonas considers: 'Hm... I'd love to visit a museum sometime. What do you think?' Mia nods: 'Also a good idea! We could do both.'",
+      "highlighted_phrases": [
+        {"phrase_id": "making_plans_002", "de": "Was hältst du davon, morgen wandern zu gehen"},
+        {"phrase_id": "making_plans_004", "de": "ich würde gerne mal ein Museum besuchen"}
+      ]
+    },
+    {
+      "de": "Jonas denkt kurz nach. 'Meiner Meinung nach ist das Stadtmuseum besser als das Kunstmuseum. Was findest du?' Mia antwortet: 'Da hast du vollkommen recht — das Stadtmuseum ist viel interessanter.' Sie einigen sich: Samstag wandern, Sonntag Museum.",
+      "en": "Jonas thinks briefly. 'In my opinion the city museum is better than the art museum. What do you think?' Mia replies: 'You're absolutely right about that — the city museum is much more interesting.' They agree: hiking on Saturday, museum on Sunday.",
+      "highlighted_phrases": [
+        {"phrase_id": "opinions_002", "de": "Meiner Meinung nach ist das Stadtmuseum"},
+        {"phrase_id": "opinions_004", "de": "Da hast du vollkommen recht"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "überlegen", "en": "to think / consider", "note": "'Ich überlege' = I'm thinking it over. 'Überleg mal!' = Think about it! Very natural filler in conversation."},
+    {"de": "sich einigen", "en": "to agree / reach an agreement", "note": "Reflexive: 'Wir einigen uns.' The noun 'die Einigung' = agreement/deal."},
+    {"de": "beides", "en": "both (things)", "note": "Neuter pronoun: 'Ich möchte beides' = I want both. 'beides ist gut' = both are good."},
+    {"de": "das Beste", "en": "the best (thing/part)", "note": "Superlative noun: gut → besser → das Beste. 'Das war das Beste!' = That was the best bit!"}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wohin gehen Mia und Jonas am Freitagabend?",
+      "question_en": "Where do Mia and Jonas go on Friday evening?",
+      "answer_de": "Sie gehen ins Kino.",
+      "answer_en": "They go to the cinema."
+    },
+    {
+      "question_de": "Was denkt Mia über das Ende des Films?",
+      "question_en": "What does Mia think of the film's ending?",
+      "answer_de": "Ihrer Meinung nach war das Ende zu lang.",
+      "answer_en": "In her opinion the ending was too long."
+    },
+    {
+      "question_de": "Was machen Mia und Jonas am Samstag?",
+      "question_en": "What do Mia and Jonas do on Saturday?",
+      "answer_de": "Sie gehen wandern.",
+      "answer_en": "They go hiking."
+    }
+  ]
+}

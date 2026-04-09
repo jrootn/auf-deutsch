@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "greetings_d1",
+  "pack_id": "greetings",
+  "title": "Meeting a neighbour",
+  "situation": "You run into your neighbour on the stairs of your apartment building on a Tuesday morning.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Nachbar", "de": "Guten Morgen! Wie geht es Ihnen?", "en": "Good morning! How are you?"},
+    {"speaker": "Du", "de": "Guten Morgen! Mir geht's gut, danke. Und Ihnen?", "en": "Good morning! I'm doing well, thanks. And you?"},
+    {"speaker": "Nachbar", "de": "Danke, auch gut. Ich bin übrigens Klaus.", "en": "Thanks, good as well. I'm Klaus, by the way."},
+    {"speaker": "Du", "de": "Freut mich! Ich heiße Anna. Ich bin neu hier.", "en": "Nice to meet you! My name is Anna. I'm new here."},
+    {"speaker": "Nachbar", "de": "Willkommen! Na dann, bis bald!", "en": "Welcome! Well then, see you soon!"},
+    {"speaker": "Du", "de": "Bis bald! Einen schönen Tag noch!", "en": "See you soon! Have a nice day!"}
+  ],
+  "target_phrase_ids": ["greetings_002", "greetings_009", "greetings_010", "greetings_014", "greetings_007"]
+}

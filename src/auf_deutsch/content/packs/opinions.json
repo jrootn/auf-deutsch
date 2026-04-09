@@ -1,0 +1,421 @@
+{
+  "pack_id": "opinions",
+  "pack_name": "Opinions & Views",
+  "level": "A2",
+  "situation": "Agreeing, disagreeing, sharing your view on topics in everyday conversation",
+  "cover_emoji": "💬",
+  "phrases": [
+    {
+      "id": "opinions_001",
+      "de": "Ich finde das gut.",
+      "en": "I think that's good. / I like that.",
+      "literal": "I find that good.",
+      "usage": "'finden' is the go-to verb for opinions in German. More natural than 'Ich denke, das ist gut'.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich finde das wirklich gut!", "en": "I really think that's great!"},
+        {"de": "Wie findest du die Idee?", "en": "What do you think of the idea?"}
+      ],
+      "variations": [
+        {"de": "Das finde ich gut.", "en": "I find that good. (same meaning, different word order for emphasis)"}
+      ],
+      "related_ids": ["opinions_002", "opinions_019"],
+      "grammar_note": "finden = to find/think (for opinions). 'Ich finde das gut/schlecht/interessant' = I find that good/bad/interesting. More idiomatic than 'Ich denke, es ist gut'.",
+      "tags": ["opinion", "positive", "everyday"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "opinions_002",
+      "de": "Meiner Meinung nach ist das falsch.",
+      "en": "In my opinion, that's wrong.",
+      "literal": "My opinion according is that wrong.",
+      "usage": "Introduce your opinion clearly. 'Meiner Meinung nach' = in my opinion — a formal but common opener.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Meiner Meinung nach sollten wir das anders machen.", "en": "In my opinion, we should do that differently."},
+        {"de": "Das ist meiner Meinung nach die beste Lösung.", "en": "That is, in my opinion, the best solution."}
+      ],
+      "variations": [
+        {"de": "Ich bin der Meinung, dass...", "en": "I'm of the opinion that..."},
+        {"de": "Ich glaube, dass...", "en": "I believe that..."}
+      ],
+      "related_ids": ["opinions_001"],
+      "grammar_note": "'meiner Meinung nach' = in my opinion. 'meiner' is genitive of 'meine' (my). 'nach' here means 'according to'. This phrase always introduces a personal view.",
+      "tags": ["opinion", "formal", "view"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_003",
+      "de": "Ich bin anderer Meinung.",
+      "en": "I have a different opinion. / I disagree.",
+      "literal": "I am of different opinion.",
+      "usage": "Disagree diplomatically. More polite than 'Das stimmt nicht'. Opens a discussion rather than shutting it down.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich sehe das anders — ich bin anderer Meinung.", "en": "I see that differently — I have a different opinion."},
+        {"de": "Da bin ich anderer Meinung als du.", "en": "On that I have a different opinion from you."}
+      ],
+      "variations": [
+        {"de": "Das sehe ich anders.", "en": "I see that differently."},
+        {"de": "Ich widerspreche.", "en": "I disagree. (more formal)"}
+      ],
+      "related_ids": ["opinions_006", "opinions_014"],
+      "grammar_note": "'anderer Meinung sein' = to be of a different opinion. 'anderer' = other/different (adjective without article: genitive). A set phrase — don't need to analyse too deeply.",
+      "tags": ["disagreement", "polite", "discussion"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_004",
+      "de": "Da hast du vollkommen recht.",
+      "en": "You're absolutely right about that.",
+      "literal": "There have you completely right.",
+      "usage": "Agree emphatically. 'vollkommen' = completely, adds warmth. 'Da' refers to the specific point just made.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Da haben Sie vollkommen recht.", "en": "You are absolutely right about that. (formal)"},
+        {"de": "Ja, da hast du recht.", "en": "Yes, you're right about that."}
+      ],
+      "variations": [
+        {"de": "Genau!", "en": "Exactly! (very common, very natural)"},
+        {"de": "Stimmt!", "en": "That's right! / True!"}
+      ],
+      "related_ids": ["opinions_005"],
+      "grammar_note": "Recht haben = to be right (literally 'to have right'). 'Du hast recht' = you are right. Never 'du bist recht'. 'vollkommen' = completely, totally.",
+      "tags": ["agreement", "positive", "affirmation"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "opinions_005",
+      "de": "Ich stimme dir zu.",
+      "en": "I agree with you.",
+      "literal": "I agree to you.",
+      "usage": "Formal-leaning agreement. Works in discussions, meetings, debates.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich stimme Ihnen vollkommen zu.", "en": "I completely agree with you. (formal)"},
+        {"de": "In diesem Punkt stimme ich dir nicht zu.", "en": "On this point I don't agree with you."}
+      ],
+      "variations": [
+        {"de": "Das sehe ich genauso.", "en": "I see it exactly the same way."},
+        {"de": "Ich bin ganz deiner Meinung.", "en": "I'm completely of your opinion."}
+      ],
+      "related_ids": ["opinions_004"],
+      "grammar_note": "zustimmen + dative = to agree with someone. 'dir' = dative of 'du'. 'Ihnen' = dative of 'Sie' (formal). A separable verb: 'ich stimme zu'.",
+      "tags": ["agreement", "formal", "discussion"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_006",
+      "de": "Das sehe ich ein bisschen anders.",
+      "en": "I see that a little differently.",
+      "literal": "That see I a little differently.",
+      "usage": "Disagree gently. The 'ein bisschen' softens it — not a flat contradiction but a divergence.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das sehe ich anders — ich glaube, wir sollten warten.", "en": "I see that differently — I think we should wait."},
+        {"de": "Das sehe ich komplett anders.", "en": "I see that completely differently."}
+      ],
+      "variations": [
+        {"de": "Ich sehe das nicht so.", "en": "I don't see it that way."}
+      ],
+      "related_ids": ["opinions_003", "opinions_014"],
+      "grammar_note": "anders = differently (adverb). 'Das sehe ich anders' = I see that differently. Word order: verb stays second when the object ('das') is fronted for emphasis.",
+      "tags": ["disagreement", "gentle", "discussion"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "opinions_007",
+      "de": "Einerseits... andererseits...",
+      "en": "On the one hand... on the other hand...",
+      "literal": "One-side... other-side...",
+      "usage": "Structure a balanced argument. One of the most useful phrases for discussing complex topics.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Einerseits ist es praktisch, andererseits kostet es viel.", "en": "On the one hand it's practical, on the other hand it costs a lot."},
+        {"de": "Einerseits verstehe ich dich, andererseits sehe ich das Problem.", "en": "On the one hand I understand you, on the other hand I see the problem."}
+      ],
+      "variations": [
+        {"de": "Zum einen... zum anderen...", "en": "For one thing... for another..."}
+      ],
+      "related_ids": ["opinions_013", "opinions_017"],
+      "grammar_note": "'einerseits' / 'andererseits' — both take verb-second word order in their clauses. A classic argument structure: present both sides, then give your view.",
+      "tags": ["balance", "argument", "discussion"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_008",
+      "de": "Ich bin nicht sicher, ob das stimmt.",
+      "en": "I'm not sure if that's correct.",
+      "literal": "I am not sure, whether that is-correct.",
+      "usage": "Express doubt about a claim without being aggressive. Polite and intellectually honest.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich bin nicht sicher, ob ich das richtig verstanden habe.", "en": "I'm not sure if I understood that correctly."},
+        {"de": "Das stimmt, glaube ich, nicht ganz.", "en": "I don't think that's entirely correct."}
+      ],
+      "variations": [
+        {"de": "Das stimmt nicht ganz.", "en": "That's not quite right."},
+        {"de": "Da bin ich nicht so sicher.", "en": "I'm not so sure about that."}
+      ],
+      "related_ids": ["opinions_003"],
+      "grammar_note": "'ob' = whether/if (introduces an indirect question — subordinate clause with verb at end). 'ob das stimmt' = whether that is correct. Compare: 'Stimmt das?' (direct) vs 'ob das stimmt' (subordinate).",
+      "tags": ["doubt", "uncertainty", "polite"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_009",
+      "de": "Was denkst du darüber?",
+      "en": "What do you think about it?",
+      "literal": "What think you about-it?",
+      "usage": "Invite the other person's opinion. 'darüber' = about it/that (da + über).",
+      "register": "casual",
+      "examples": [
+        {"de": "Das ist meine Meinung — was denkst du darüber?", "en": "That's my view — what do you think about it?"},
+        {"de": "Was denken Sie darüber?", "en": "What do you think about it? (formal)"}
+      ],
+      "variations": [
+        {"de": "Wie siehst du das?", "en": "How do you see it? / What's your take?"},
+        {"de": "Was ist deine Meinung?", "en": "What's your opinion?"}
+      ],
+      "related_ids": ["opinions_001"],
+      "grammar_note": "'darüber' = about that/it (da + über, replaces 'über das' or 'über es'). In German, prepositions combine with 'da-' before pronouns referring to things: daran, dabei, dafür, darüber.",
+      "tags": ["invitation", "opinion", "conversation"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_010",
+      "de": "Das hängt davon ab.",
+      "en": "It depends.",
+      "literal": "That hangs from-it off.",
+      "usage": "Say something depends on circumstances. Very common response when there's no simple answer.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das hängt davon ab, wie viel Zeit wir haben.", "en": "It depends on how much time we have."},
+        {"de": "Das kommt darauf an.", "en": "It depends. (equally common alternative)"}
+      ],
+      "variations": [
+        {"de": "Das kommt darauf an.", "en": "It depends on that."},
+        {"de": "Es kommt auf die Situation an.", "en": "It depends on the situation."}
+      ],
+      "related_ids": [],
+      "grammar_note": "abhängen von = to depend on (separable: 'hängt...ab'). 'davon' = from that. 'Das hängt davon ab, ob...' = It depends on whether... (followed by 'ob' + verb at end).",
+      "tags": ["nuance", "context", "honest"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_011",
+      "de": "Das finde ich ein bisschen übertrieben.",
+      "en": "I find that a bit exaggerated.",
+      "literal": "That find I a bit exaggerated.",
+      "usage": "Express that something seems over the top without being harsh. 'ein bisschen übertrieben' is diplomatic.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Diese Reaktion finde ich etwas übertrieben.", "en": "I find that reaction a bit exaggerated."},
+        {"de": "Das ist doch etwas übertrieben, oder?", "en": "That's a bit much, isn't it?"}
+      ],
+      "variations": [
+        {"de": "Das ist doch etwas viel.", "en": "That's a bit much."},
+        {"de": "Das schießt übers Ziel hinaus.", "en": "That's going overboard. (idiom)"}
+      ],
+      "related_ids": ["opinions_003"],
+      "grammar_note": "übertrieben = exaggerated (adjective/adverb, from übertreiben = to exaggerate). 'ein bisschen' and 'etwas' both = a little/somewhat — interchangeable here.",
+      "tags": ["reaction", "disagreement", "nuance"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_012",
+      "de": "Das ist ein guter Punkt.",
+      "en": "That's a good point.",
+      "literal": "That is a good point.",
+      "usage": "Acknowledge a good argument from the other person. Keeps conversation constructive.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das ist ein sehr guter Punkt — daran hatte ich nicht gedacht.", "en": "That's a very good point — I hadn't thought of that."},
+        {"de": "Guter Punkt!", "en": "Good point!"}
+      ],
+      "variations": [
+        {"de": "Daran hatte ich nicht gedacht.", "en": "I hadn't thought of that."},
+        {"de": "Das stimmt.", "en": "That's true."}
+      ],
+      "related_ids": ["opinions_004", "opinions_013"],
+      "grammar_note": "",
+      "tags": ["acknowledgement", "discussion", "positive"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "opinions_013",
+      "de": "Ich verstehe deinen Standpunkt, aber...",
+      "en": "I understand your point of view, but...",
+      "literal": "I understand your standpoint, but...",
+      "usage": "The classic diplomatic disagreement structure. Acknowledge, then counter.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich verstehe deinen Standpunkt, aber ich sehe das anders.", "en": "I understand your point of view, but I see it differently."},
+        {"de": "Ich verstehe Ihre Bedenken, aber...", "en": "I understand your concerns, but..."}
+      ],
+      "variations": [
+        {"de": "Das verstehe ich, aber...", "en": "I understand that, but..."}
+      ],
+      "related_ids": ["opinions_003", "opinions_006"],
+      "grammar_note": "Standpunkt = point of view/standpoint (der Standpunkt). The pattern 'Ich verstehe ..., aber ...' = acknowledge + counter is the gold standard for polite disagreement.",
+      "tags": ["diplomacy", "disagreement", "structure"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_014",
+      "de": "Grundsätzlich hast du recht, aber...",
+      "en": "In principle you're right, but...",
+      "literal": "Fundamentally have you right, but...",
+      "usage": "Partially agree while introducing a qualification. Very sophisticated for A2.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Grundsätzlich hast du recht, aber im Detail gibt es Probleme.", "en": "In principle you're right, but there are problems in the detail."},
+        {"de": "Grundsätzlich stimmt das, aber es ist komplizierter.", "en": "In principle that's correct, but it's more complicated."}
+      ],
+      "variations": [
+        {"de": "Im Grunde genommen hast du recht.", "en": "At heart/basically you're right."}
+      ],
+      "related_ids": ["opinions_004", "opinions_013"],
+      "grammar_note": "'grundsätzlich' = in principle / fundamentally. A strong adverb that signals partial agreement. Pairs naturally with 'aber' (but) to introduce a nuance or exception.",
+      "tags": ["nuance", "partial agreement", "discussion"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_015",
+      "de": "Das kann ich so nicht sagen.",
+      "en": "I can't say that exactly.",
+      "literal": "That can I like-that not say.",
+      "usage": "Hedge or express that it's not that simple. Avoids being pinned down without seeming evasive.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das kann ich so pauschal nicht sagen.", "en": "I can't say that as a blanket statement."},
+        {"de": "Das ist schwer zu sagen.", "en": "That's hard to say."}
+      ],
+      "variations": [
+        {"de": "Das ist schwer zu sagen.", "en": "That's hard to say."},
+        {"de": "Das ist nicht so einfach.", "en": "It's not that simple."}
+      ],
+      "related_ids": ["opinions_010"],
+      "grammar_note": "'so' = like that / in that way. 'Das kann ich so nicht sagen' = I can't say it like that / in that blanket way. A useful hedge in any language.",
+      "tags": ["hedge", "nuance", "honest"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_016",
+      "de": "Ich tendiere dazu zu denken, dass...",
+      "en": "I tend to think that...",
+      "literal": "I tend to-that to think, that...",
+      "usage": "Express a soft opinion — you lean toward a view without being certain. Sounds considered and balanced.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Ich tendiere dazu zu denken, dass wir zu schnell entschieden haben.", "en": "I tend to think that we decided too quickly."},
+        {"de": "Ich neige dazu, das positiv zu sehen.", "en": "I tend to see that positively."}
+      ],
+      "variations": [
+        {"de": "Ich neige dazu zu denken...", "en": "I tend to think..."},
+        {"de": "Ich glaube eher, dass...", "en": "I tend to believe that..."}
+      ],
+      "related_ids": ["opinions_002"],
+      "grammar_note": "tendieren zu + infinitive = to tend to. 'dazu' = to that (da + zu). The zu-infinitive goes to the end: 'ich tendiere dazu, das zu tun' = I tend to do that.",
+      "tags": ["opinion", "soft", "considered"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_017",
+      "de": "Was sind die Vor- und Nachteile?",
+      "en": "What are the pros and cons?",
+      "literal": "What are the advantages and disadvantages?",
+      "usage": "Invite a structured discussion of advantages and disadvantages. Very useful in any decision context.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Lass uns die Vor- und Nachteile besprechen.", "en": "Let's discuss the pros and cons."},
+        {"de": "Das hat Vor- und Nachteile.", "en": "That has pros and cons."}
+      ],
+      "variations": [
+        {"de": "Was spricht dafür, was spricht dagegen?", "en": "What speaks for it, what speaks against it?"}
+      ],
+      "related_ids": ["opinions_007"],
+      "grammar_note": "Vorteil = advantage (der Vorteil). Nachteil = disadvantage (der Nachteil). In compound form 'Vor- und Nachteile' — the 'Vor-' hangs with a hyphen. Very commonly listed in German writing.",
+      "tags": ["analysis", "pros cons", "discussion"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "opinions_018",
+      "de": "Das kommt ganz auf die Situation an.",
+      "en": "That completely depends on the situation.",
+      "literal": "That comes completely on the situation down.",
+      "usage": "A more elaborate version of 'Das hängt davon ab'. Shows contextual thinking.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ob das gut ist, kommt ganz auf die Situation an.", "en": "Whether that's good completely depends on the situation."},
+        {"de": "Das kommt auf den Einzelfall an.", "en": "It depends on the individual case."}
+      ],
+      "variations": [
+        {"de": "Es kommt darauf an.", "en": "It depends."}
+      ],
+      "related_ids": ["opinions_010"],
+      "grammar_note": "ankommen auf + accusative = to depend on. Separable verb: 'kommt...an'. 'Das kommt auf die Situation an' = it depends on the situation. Very common in spoken German.",
+      "tags": ["context", "nuance", "situation"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_019",
+      "de": "Ich halte das für eine sehr gute Idee.",
+      "en": "I think that's a very good idea.",
+      "literal": "I hold that for a very good idea.",
+      "usage": "'halten für' = to consider something to be. More emphatic and slightly more formal than 'finden'.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich halte das für unnötig.", "en": "I consider that unnecessary."},
+        {"de": "Für wie sinnvoll hältst du das?", "en": "How sensible do you think that is?"}
+      ],
+      "variations": [
+        {"de": "Das finde ich eine sehr gute Idee.", "en": "I think that's a very good idea."}
+      ],
+      "related_ids": ["opinions_001"],
+      "grammar_note": "halten für + accusative = to consider to be / to think something is. 'Ich halte das für falsch' = I consider that wrong. Stronger than 'finden' — implies a firm assessment.",
+      "tags": ["opinion", "positive", "considered"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "opinions_020",
+      "de": "Lass mich kurz darüber nachdenken.",
+      "en": "Let me briefly think about it.",
+      "literal": "Let me briefly about-it think.",
+      "usage": "Buy yourself time to think. Mature response that shows you don't rush into opinions.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Gute Frage — lass mich kurz nachdenken.", "en": "Good question — let me think for a moment."},
+        {"de": "Ich muss noch mal darüber nachdenken.", "en": "I need to think about it again."}
+      ],
+      "variations": [
+        {"de": "Das muss ich mir noch überlegen.", "en": "I still need to think that over."},
+        {"de": "Ich melde mich dazu.", "en": "I'll get back to you on that."}
+      ],
+      "related_ids": [],
+      "grammar_note": "nachdenken über + accusative = to think about (separable: 'denke nach'). 'darüber nachdenken' = to think about it (darüber = über + das). 'Lass mich' = let me (Imperativ of lassen + mich).",
+      "tags": ["pause", "thinking", "reflection"],
+      "level": "A2",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a2_hobby_meetup",
+  "title": "Planning a Hobby Meetup",
+  "level": "A2",
+  "cover_emoji": "🎟️",
+  "situation": "Two friends talk about a photography workshop, the weather, and whether they should go.",
+  "focus": "interests, future plans, verb-preposition patterns",
+  "estimated_minutes": 7,
+  "recommended_order": 135,
+  "related_pack_ids": ["hobbies_leisure", "verb_patterns_a2", "making_plans"],
+  "tips": [
+    "Listen for how interested each person is and what might change the plan.",
+    "A2 listening often uses one connector like deshalb or aber to change direction.",
+    "The main decision may depend on the weather or another condition."
+  ],
+  "lines": [
+    {"speaker": "Lukas", "de": "Interessierst du dich noch für den Fotoworkshop am Samstag?", "en": "Are you still interested in the photography workshop on Saturday?"},
+    {"speaker": "Hanna", "de": "Ja, ich freue mich eigentlich sehr darauf.", "en": "Yes, I am actually really looking forward to it."},
+    {"speaker": "Lukas", "de": "Ich auch, aber der Kurs ist draußen, und es soll den ganzen Tag regnen.", "en": "Me too, but the course is outdoors, and it is supposed to rain all day."},
+    {"speaker": "Hanna", "de": "Dann hängt alles wohl vom Wetterbericht morgen ab.", "en": "Then everything probably depends on tomorrow's weather report."},
+    {"speaker": "Lukas", "de": "Stimmt. Wenn es trocken bleibt, nehmen wir teil.", "en": "True. If it stays dry, we will take part."},
+    {"speaker": "Hanna", "de": "Und wenn nicht, gehen wir einfach ins Kino.", "en": "And if not, we will simply go to the cinema."}
+  ],
+  "questions": [
+    {
+      "question_de": "Wofür interessiert sich Hanna?",
+      "question_en": "What is Hanna interested in?",
+      "hint": "The first line names the event exactly.",
+      "answer_de": "Sie interessiert sich für den Fotoworkshop am Samstag.",
+      "answer_en": "She is interested in the photography workshop on Saturday.",
+      "explanation": "The phrase sich interessieren für is one of the key A2 verb frames."
+    },
+    {
+      "question_de": "Warum sind die beiden unsicher?",
+      "question_en": "Why are the two of them unsure?",
+      "hint": "The problem is connected to the location and the forecast.",
+      "answer_de": "Weil der Kurs draußen ist und es den ganzen Tag regnen soll.",
+      "answer_en": "Because the course is outdoors and it is supposed to rain all day.",
+      "explanation": "The outside location makes the weather especially important."
+    },
+    {
+      "question_de": "Was machen sie, wenn das Wetter schlecht bleibt?",
+      "question_en": "What do they do if the weather stays bad?",
+      "hint": "The last line gives the backup plan.",
+      "answer_de": "Dann gehen sie einfach ins Kino.",
+      "answer_en": "Then they simply go to the cinema.",
+      "explanation": "The final line shows a practical alternative plan."
+    }
+  ]
+}

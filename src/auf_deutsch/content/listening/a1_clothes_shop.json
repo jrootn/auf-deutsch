@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a1_clothes_shop",
+  "title": "Buying a Jacket",
+  "level": "A1",
+  "cover_emoji": "🧥",
+  "situation": "A customer asks about size, fit, and trying on a jacket in a clothing shop.",
+  "focus": "clothes, size, fitting-room phrases",
+  "estimated_minutes": 6,
+  "recommended_order": 65,
+  "related_pack_ids": ["clothes_basics", "shopping"],
+  "tips": [
+    "Listen for the size number and the final decision.",
+    "In shop dialogues, the key information often appears in short fixed phrases.",
+    "Notice whether the customer keeps the item or not."
+  ],
+  "lines": [
+    {"speaker": "Verkäufer", "de": "Guten Tag, kann ich Ihnen helfen?", "en": "Good day, can I help you?"},
+    {"speaker": "Kundin", "de": "Ja, ich suche eine warme Jacke für den Frühling.", "en": "Yes, I am looking for a warm jacket for spring."},
+    {"speaker": "Verkäufer", "de": "Welche Größe brauchen Sie?", "en": "Which size do you need?"},
+    {"speaker": "Kundin", "de": "Normalerweise Größe achtunddreißig. Kann ich diese hier anprobieren?", "en": "Normally size thirty-eight. Can I try this one on?"},
+    {"speaker": "Verkäufer", "de": "Natürlich. Die Umkleidekabine ist dort rechts.", "en": "Of course. The changing room is there on the right."},
+    {"speaker": "Kundin", "de": "Danke. Die Jacke passt gut, ich nehme sie.", "en": "Thanks. The jacket fits well, I will take it."}
+  ],
+  "questions": [
+    {
+      "question_de": "Was sucht die Kundin?",
+      "question_en": "What is the customer looking for?",
+      "hint": "The second line tells you the item and a small detail about it.",
+      "answer_de": "Sie sucht eine warme Jacke für den Frühling.",
+      "answer_en": "She is looking for a warm jacket for spring.",
+      "explanation": "The noun Jacke is the key word, and warm and Frühling add the useful context."
+    },
+    {
+      "question_de": "Welche Größe braucht sie normalerweise?",
+      "question_en": "Which size does she normally need?",
+      "hint": "Listen carefully for the number after Größe.",
+      "answer_de": "Normalerweise braucht sie Größe achtunddreißig.",
+      "answer_en": "She normally needs size thirty-eight.",
+      "explanation": "German number order can be tricky in listening, so this is worth repeating."
+    },
+    {
+      "question_de": "Kauft sie die Jacke am Ende?",
+      "question_en": "Does she buy the jacket in the end?",
+      "hint": "The final line contains a very common shop phrase.",
+      "answer_de": "Ja, weil die Jacke gut passt, nimmt sie sie.",
+      "answer_en": "Yes, because the jacket fits well, she takes it.",
+      "explanation": "'Ich nehme sie' is a common way to say you will buy an item."
+    }
+  ]
+}

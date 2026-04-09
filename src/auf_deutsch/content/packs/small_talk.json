@@ -1,0 +1,424 @@
+{
+  "pack_id": "small_talk",
+  "pack_name": "Small Talk",
+  "level": "A2",
+  "situation": "Keeping a conversation going, reacting naturally, chatting with colleagues and neighbours",
+  "cover_emoji": "☕",
+  "phrases": [
+    {
+      "id": "small_talk_001",
+      "de": "Wie war dein Wochenende?",
+      "en": "How was your weekend?",
+      "literal": "How was your weekend?",
+      "usage": "The classic Monday morning opener. Expect a short, honest answer — not an essay.",
+      "register": "casual",
+      "examples": [
+        {"de": "Wie war dein Wochenende? — Ganz entspannt, und deins?", "en": "How was your weekend? — Very relaxed, and yours?"},
+        {"de": "Wie war Ihr Wochenende?", "en": "How was your weekend? (formal — to a colleague you use 'Sie' with)"}
+      ],
+      "variations": [
+        {"de": "Hattest du ein schönes Wochenende?", "en": "Did you have a nice weekend?"}
+      ],
+      "related_ids": ["small_talk_002"],
+      "grammar_note": "'wie war...?' = how was? (past tense of 'sein'). 'dein' = your (casual). 'Ihr' = your (formal). Standard small talk opener — learning to receive and give a brief, friendly answer is key.",
+      "tags": ["Monday", "weekend", "opener"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_002",
+      "de": "Nicht schlecht! Ziemlich entspannt, und du?",
+      "en": "Not bad! Pretty relaxed, and you?",
+      "literal": "Not bad! Quite relaxed, and you?",
+      "usage": "A warm, non-committal answer that invites the other person to share too. Very natural.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ganz gut, danke! War viel los, aber es war schön.", "en": "Pretty good, thanks! It was busy but nice."},
+        {"de": "Nicht so schlecht — ich war am See.", "en": "Not so bad — I was at the lake."}
+      ],
+      "variations": [
+        {"de": "Ganz gut, danke! Und dir?", "en": "Pretty good, thanks! And you?"},
+        {"de": "Es war okay — ziemlich ruhig.", "en": "It was okay — pretty quiet."}
+      ],
+      "related_ids": ["small_talk_001"],
+      "grammar_note": "'nicht schlecht' = not bad (understated — Germans often understate positive things). 'ziemlich' = quite/pretty (more neutral than 'sehr'). Always redirect with 'und du/Ihnen?' — it's expected.",
+      "tags": ["response", "weekend", "casual"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_003",
+      "de": "Schönes Wetter heute, oder?",
+      "en": "Nice weather today, isn't it?",
+      "literal": "Nice weather today, or?",
+      "usage": "The universal conversation starter. 'oder?' (or? = isn't it?) turns a statement into an invitation to agree.",
+      "register": "casual",
+      "examples": [
+        {"de": "Typisch deutsches Wetter, oder?", "en": "Typical German weather, isn't it?"},
+        {"de": "Endlich Sonne! Das tut gut.", "en": "Finally sunshine! That feels good."}
+      ],
+      "variations": [
+        {"de": "Was für ein Wetter!", "en": "What weather!"},
+        {"de": "Heute ist es aber kalt, oder?", "en": "It's really cold today, isn't it?"}
+      ],
+      "related_ids": ["small_talk_001"],
+      "grammar_note": "'oder?' at the end of a statement = isn't it? / right? — a question tag. Very common in German. 'Schönes Wetter' = nice weather (adjective without article: nominative neuter strong).",
+      "tags": ["weather", "opener", "universal"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_004",
+      "de": "Wie läuft's so?",
+      "en": "How's it going?",
+      "literal": "How runs it so?",
+      "usage": "Very casual check-in. 'läuft's' = läuft es (colloquial). 'so' adds a casual filler vibe.",
+      "register": "casual",
+      "examples": [
+        {"de": "Hey! Wie läuft's? — Alles gut, danke!", "en": "Hey! How's it going? — All good, thanks!"},
+        {"de": "Wie läuft's so bei der Arbeit?", "en": "How's it going at work?"}
+      ],
+      "variations": [
+        {"de": "Wie geht's?", "en": "How are you? / How's it going?"},
+        {"de": "Alles gut?", "en": "Everything good?"}
+      ],
+      "related_ids": ["small_talk_001"],
+      "grammar_note": "'laufen' = to run/go (colloquial for how things are going). 'Wie läuft's?' is more casual than 'Wie geht es Ihnen?' Contraction: 'läuft's' = läuft + es. The 'so' is a filler that doesn't change the meaning.",
+      "tags": ["check-in", "casual", "friend"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_005",
+      "de": "Ach so!",
+      "en": "Oh, I see! / Ah, right!",
+      "literal": "Ah so!",
+      "usage": "Show you've understood or realised something. One of the most German expressions there is. Use it constantly.",
+      "register": "casual",
+      "examples": [
+        {"de": "Das Café ist jetzt zu. — Ach so! Das wusste ich nicht.", "en": "The café is closed now. — Ah, I see! I didn't know that."},
+        {"de": "Ach so, deshalb warst du nicht da!", "en": "Oh I see, that's why you weren't there!"}
+      ],
+      "variations": [
+        {"de": "Ah, verstehe!", "en": "Ah, I understand!"},
+        {"de": "Achso...", "en": "I see... (slightly uncertain)"}
+      ],
+      "related_ids": ["small_talk_006"],
+      "grammar_note": "'Ach so!' = realisation/understanding. Very German. 'Ach' alone = a sigh of mild regret or surprise. 'Ach ja!' = oh yes, of course. 'Ach nein!' = oh no! Learning these interjections makes you sound instantly more natural.",
+      "tags": ["realisation", "filler", "very German"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_006",
+      "de": "Wirklich? Das hätte ich nicht gedacht.",
+      "en": "Really? I wouldn't have thought that.",
+      "literal": "Really? That would-have I not thought.",
+      "usage": "Show genuine surprise at new information. Shows you're engaged and listening.",
+      "register": "casual",
+      "examples": [
+        {"de": "Er hat das Studium aufgehört. — Wirklich? Das hätte ich nicht gedacht.", "en": "He quit his studies. — Really? I wouldn't have thought that."},
+        {"de": "Wirklich?! Erzähl mir mehr!", "en": "Really?! Tell me more!"}
+      ],
+      "variations": [
+        {"de": "Das überrascht mich!", "en": "That surprises me!"},
+        {"de": "Ehrlich?", "en": "Seriously? / Honestly?"}
+      ],
+      "related_ids": ["small_talk_005"],
+      "grammar_note": "'Wirklich?' = really? (one of the most versatile words). 'hätte gedacht' = Konjunktiv II past: 'would have thought'. 'Das hätte ich nicht gedacht' = I wouldn't have thought that.",
+      "tags": ["surprise", "reaction", "engaged"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_007",
+      "de": "Das glaube ich gerne.",
+      "en": "I can well believe that.",
+      "literal": "That believe I gladly.",
+      "usage": "A sympathetic, agreeable reaction. Shows empathy without fully committing your own opinion.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Die Strecke war total anstrengend. — Das glaube ich gerne!", "en": "The journey was completely exhausting. — I can well believe that!"},
+        {"de": "Das glaube ich dir sofort.", "en": "I believe you immediately."}
+      ],
+      "variations": [
+        {"de": "Das kann ich mir gut vorstellen.", "en": "I can imagine that well."},
+        {"de": "Das ist nachvollziehbar.", "en": "That's understandable."}
+      ],
+      "related_ids": ["small_talk_006"],
+      "grammar_note": "'gerne/gern' adds warmth — 'I'm glad to believe it' = 'I can well believe it'. 'Das kann ich mir gut vorstellen' = I can imagine that well (reflexive: vorstellen = to imagine).",
+      "tags": ["empathy", "agreement", "soft"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_008",
+      "de": "Oh je! Das ist ja schade.",
+      "en": "Oh dear! What a shame.",
+      "literal": "Oh my! That is indeed a pity.",
+      "usage": "'Oh je' = oh dear (mild). 'Schade' = a shame/pity. Together: sympathetic reaction to bad news.",
+      "register": "casual",
+      "examples": [
+        {"de": "Das Konzert wurde abgesagt. — Oh je, das ist schade!", "en": "The concert was cancelled. — Oh dear, what a shame!"},
+        {"de": "Schade, dass du nicht kommen konntest.", "en": "What a shame you couldn't come."}
+      ],
+      "variations": [
+        {"de": "Das ist wirklich schade.", "en": "That's really a shame."},
+        {"de": "Ach, wie schade!", "en": "Oh, what a shame!"}
+      ],
+      "related_ids": ["small_talk_005"],
+      "grammar_note": "'Oh je!' = oh dear (mild surprise or sympathy). 'schade' = a shame/pity (indeclinable adjective — doesn't change form). 'Das ist schade' = that's a shame. 'Wie schade!' = what a shame!",
+      "tags": ["sympathy", "disappointment", "reaction"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_009",
+      "de": "Hauptsache, du bist gesund!",
+      "en": "The main thing is you're healthy!",
+      "literal": "Main-thing, you are healthy!",
+      "usage": "Reassuring response to someone who's had trouble. A very German way of putting things in perspective.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich habe die Prüfung nicht bestanden. — Ach, das schaffst du nächstes Mal! Hauptsache, du bist gesund.", "en": "I didn't pass the exam. — Oh, you'll do it next time! The main thing is you're healthy."},
+        {"de": "Hauptsache, es ist nichts Schlimmes passiert.", "en": "The main thing is nothing serious happened."}
+      ],
+      "variations": [
+        {"de": "Das Wichtigste ist, dass es dir gut geht.", "en": "The most important thing is that you're doing well."}
+      ],
+      "related_ids": ["small_talk_008"],
+      "grammar_note": "'Hauptsache' = main thing / most important thing (die Hauptsache). Used as a standalone clause before a reason: 'Hauptsache, [clause]' = the main thing is [clause].",
+      "tags": ["reassurance", "health", "perspective"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_010",
+      "de": "Das ist ja interessant!",
+      "en": "That's really interesting!",
+      "literal": "That is indeed interesting!",
+      "usage": "'ja' here is a flavour particle meaning 'indeed/really' — not a question word. It adds emphasis and warmth.",
+      "register": "casual",
+      "examples": [
+        {"de": "Das ist ja lustig — ich kenne sie auch!", "en": "That's funny — I know her too!"},
+        {"de": "Das war ja zu erwarten.", "en": "That was to be expected, really."}
+      ],
+      "variations": [
+        {"de": "Das ist wirklich interessant.", "en": "That's really interesting."},
+        {"de": "Oh, das klingt spannend!", "en": "Oh, that sounds exciting!"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'ja' as a modal particle (Modalpartikel) = indeed/really (not a yes/no word here). It adds emphasis: 'Das ist ja schön!' = that's really nice! Modal particles are a key feature of German — they colour the feeling of a sentence.",
+      "tags": ["reaction", "interest", "particle"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_011",
+      "de": "Wie lange wohnst du schon hier?",
+      "en": "How long have you been living here?",
+      "literal": "How long live you already here?",
+      "usage": "Get to know a neighbour or new acquaintance. 'schon' = already/for (indicates ongoing situation).",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich wohne seit drei Jahren hier.", "en": "I've been living here for three years."},
+        {"de": "Und wie gefällt es dir hier?", "en": "And how do you like it here?"}
+      ],
+      "variations": [
+        {"de": "Bist du schon lange hier?", "en": "Have you been here long?"}
+      ],
+      "related_ids": ["small_talk_012"],
+      "grammar_note": "'schon' = already (in questions: 'how long already?'). KEY: German uses present tense for ongoing situations with 'seit': 'Ich wohne seit drei Jahren' = I have been living here for three years (NOT past tense).",
+      "tags": ["getting to know", "neighbourhood", "question"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_012",
+      "de": "Warst du schon mal in Österreich?",
+      "en": "Have you ever been to Austria?",
+      "literal": "Were you already sometime in Austria?",
+      "usage": "Ask about travel experience. 'schon mal' = ever/at some point (in questions). Leads to great conversations.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich war noch nie in der Schweiz — du?", "en": "I've never been to Switzerland — you?"},
+        {"de": "Warst du schon mal in Berlin?", "en": "Have you ever been to Berlin?"}
+      ],
+      "variations": [
+        {"de": "Kennst du Wien?", "en": "Do you know Vienna?"},
+        {"de": "Ich war noch nie dort.", "en": "I've never been there."}
+      ],
+      "related_ids": ["small_talk_011"],
+      "grammar_note": "'schon mal' = ever (in questions, suggesting they've had the opportunity). 'noch nie' = never (in negative: 'Ich war noch nie...'). KEY: 'Warst du...?' = past tense of 'sein' for completed trips.",
+      "tags": ["travel", "experience", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_013",
+      "de": "Was machst du so in deiner Freizeit?",
+      "en": "What do you do in your free time?",
+      "literal": "What do you so in your free-time?",
+      "usage": "'so' here = generally / as a rule (casual filler). A great question for getting to know someone.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich lese viel und spiele manchmal Tennis.", "en": "I read a lot and sometimes play tennis."},
+        {"de": "Was sind deine Hobbys?", "en": "What are your hobbies?"}
+      ],
+      "variations": [
+        {"de": "Hast du Hobbys?", "en": "Do you have hobbies?"}
+      ],
+      "related_ids": ["small_talk_012"],
+      "grammar_note": "'so' as a casual filler in questions = generally/as a rule. 'die Freizeit' = free time (die Freit + Zeit). 'In deiner Freizeit' = in your free time (dative after 'in' for location).",
+      "tags": ["hobbies", "getting to know", "leisure"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_014",
+      "de": "Das kenne ich! Das geht mir genauso.",
+      "en": "I know that feeling! That's exactly the same for me.",
+      "literal": "That know I! That goes me exactly-so.",
+      "usage": "Bond over shared experiences. 'genauso' = just the same / exactly like that.",
+      "register": "casual",
+      "examples": [
+        {"de": "Montagmorgen ist so schwer. — Das kenne ich!", "en": "Monday morning is so hard. — I know that feeling!"},
+        {"de": "Bei mir ist das genauso.", "en": "It's exactly the same for me."}
+      ],
+      "variations": [
+        {"de": "Das geht mir genauso!", "en": "That's exactly how it is for me!"},
+        {"de": "Das kenn ich!", "en": "I know that! (casual, 'e' often dropped)"}
+      ],
+      "related_ids": ["small_talk_015"],
+      "grammar_note": "'Das kenne ich' = I know that (kennen = to know, be familiar with). Different from 'wissen' (to know a fact). 'genauso' = just the same / exactly like that.",
+      "tags": ["empathy", "shared experience", "bonding"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_015",
+      "de": "Ich auch!",
+      "en": "Me too!",
+      "literal": "I also!",
+      "usage": "Quick agreement. 'Ich auch' (me too) vs 'Ich auch nicht' (me neither). Two small words, endlessly useful.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich brauche einen Kaffee. — Ich auch!", "en": "I need a coffee. — Me too!"},
+        {"de": "Ich mag keinen Montag. — Ich auch nicht!", "en": "I don't like Mondays. — Me neither!"}
+      ],
+      "variations": [
+        {"de": "Ich auch nicht!", "en": "Me neither! (after a negative statement)"}
+      ],
+      "related_ids": ["small_talk_014"],
+      "grammar_note": "KEY: 'Ich auch' = me too (after a positive statement). 'Ich auch nicht' = me neither (after a negative). Don't confuse: 'Ich auch nicht' ≠ 'Ich nicht auch'. The order matters.",
+      "tags": ["agreement", "short response", "essential"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_016",
+      "de": "Das ist mir neu.",
+      "en": "That's news to me.",
+      "literal": "That is to-me new.",
+      "usage": "React to information you didn't know. Understated and natural.",
+      "register": "casual",
+      "examples": [
+        {"de": "Das Geschäft ist umgezogen. — Das ist mir neu!", "en": "The shop has moved. — That's news to me!"},
+        {"de": "Das wusste ich nicht.", "en": "I didn't know that."}
+      ],
+      "variations": [
+        {"de": "Das wusste ich nicht.", "en": "I didn't know that."},
+        {"de": "Ah, wirklich?", "en": "Ah, really?"}
+      ],
+      "related_ids": ["small_talk_005"],
+      "grammar_note": "'Das ist mir neu' = that is new to me (mir = dative). A set phrase. Compare to 'Das ist neu für mich' (also possible but less idiomatic). Great for showing you're engaged without being over-dramatic.",
+      "tags": ["new information", "reaction", "casual"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_017",
+      "de": "Kein Wunder!",
+      "en": "No wonder! / It's no surprise!",
+      "literal": "No wonder!",
+      "usage": "Validate someone's feelings or a logical outcome. Empathetic and warm.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin total müde — ich habe bis zwei gearbeitet. — Kein Wunder!", "en": "I'm totally tired — I worked until two. — No wonder!"},
+        {"de": "Es ist kein Wunder, dass er krank ist.", "en": "It's no wonder that he's ill."}
+      ],
+      "variations": [
+        {"de": "Das überrascht mich nicht.", "en": "That doesn't surprise me."},
+        {"de": "Das ist doch logisch!", "en": "That's logical! / Of course!"}
+      ],
+      "related_ids": ["small_talk_007"],
+      "grammar_note": "'Wunder' = wonder/miracle (das Wunder). 'Kein Wunder' = no wonder. Can be expanded: 'Es ist kein Wunder, dass...' = it's no wonder that... + verb at end.",
+      "tags": ["validation", "empathy", "reaction"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_018",
+      "de": "Die Zeit vergeht so schnell!",
+      "en": "Time flies so fast!",
+      "literal": "The time passes so fast!",
+      "usage": "A universal observation that bonds people. Perfect when catching up after time apart.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ist das schon drei Jahre her? Die Zeit vergeht wirklich schnell.", "en": "Has it already been three years? Time really does fly."},
+        {"de": "Das Jahr ist schon fast vorbei!", "en": "The year is almost over already!"}
+      ],
+      "variations": [
+        {"de": "Wie die Zeit vergeht!", "en": "How time flies!"},
+        {"de": "Das war schon vor fünf Jahren!", "en": "That was already five years ago!"}
+      ],
+      "related_ids": ["small_talk_011"],
+      "grammar_note": "vergehen = to pass/elapse (for time). 'Die Zeit vergeht' = time passes. 'schon' = already. 'Wie die Zeit vergeht!' = how time flies! An exclamation that turns the clause order.",
+      "tags": ["time", "reminiscing", "bonding"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "small_talk_019",
+      "de": "Man gewöhnt sich daran.",
+      "en": "You get used to it.",
+      "literal": "One gets oneself to-it used.",
+      "usage": "Reassure someone who's adjusting to something new. Very German attitude — practical acceptance.",
+      "register": "casual",
+      "examples": [
+        {"de": "Der Winter hier ist so dunkel. — Ja, aber man gewöhnt sich daran.", "en": "The winter here is so dark. — Yes, but you get used to it."},
+        {"de": "Ich habe mich schon daran gewöhnt.", "en": "I've already gotten used to it."}
+      ],
+      "variations": [
+        {"de": "Das wird schon.", "en": "It'll work out. / It'll be fine."},
+        {"de": "Ich habe mich daran gewöhnt.", "en": "I've gotten used to it."}
+      ],
+      "related_ids": [],
+      "grammar_note": "sich gewöhnen an + accusative = to get used to. 'daran' = to it (da + an). 'man' = one/you (impersonal). 'Ich habe mich daran gewöhnt' = I've gotten used to it (perfect tense).",
+      "tags": ["adaptation", "reassurance", "practical"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "small_talk_020",
+      "de": "Es war schön, mit dir zu reden!",
+      "en": "It was nice talking to you!",
+      "literal": "It was nice, with you to talk!",
+      "usage": "A warm conversation closer. Natural, genuine, works in any setting.",
+      "register": "casual",
+      "examples": [
+        {"de": "Es war schön, Sie kennenzulernen!", "en": "It was nice meeting you! (formal)"},
+        {"de": "Wir sollten das öfter machen!", "en": "We should do this more often!"}
+      ],
+      "variations": [
+        {"de": "Schön, dich mal wieder gesehen zu haben.", "en": "Nice to have seen you again."},
+        {"de": "Das war ein schönes Gespräch!", "en": "That was a nice conversation!"}
+      ],
+      "related_ids": ["small_talk_001"],
+      "grammar_note": "'zu + infinitive' in a zu-clause: 'mit dir zu reden' = to talk with you. 'Es war schön, [zu-clause]' = It was nice to [do something]. 'kennenlernen' = to get to know / to meet.",
+      "tags": ["farewell", "warm", "conversation closer"],
+      "level": "A2",
+      "difficulty": 1
+    }
+  ]
+}

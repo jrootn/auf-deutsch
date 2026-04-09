@@ -1,0 +1,229 @@
+{
+  "pack_id": "alphabet_spelling",
+  "pack_name": "Alphabet & Spelling",
+  "level": "A1",
+  "situation": "Learning the ABC, spelling names, and giving email or phone details clearly",
+  "cover_emoji": "🔤",
+  "phrases": [
+    {
+      "id": "alphabet_spelling_001",
+      "de": "Wie schreibt man das?",
+      "en": "How do you spell that?",
+      "literal": "How writes one that?",
+      "usage": "Use this whenever you hear a new name, street, or word and want the spelling.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Entschuldigung, wie schreibt man Ihren Nachnamen?", "en": "Excuse me, how do you spell your surname?"},
+        {"de": "Wie schreibt man das auf Deutsch?", "en": "How do you spell that in German?"}
+      ],
+      "variations": [
+        {"de": "Wie schreibt sich das?", "en": "How is that spelled? (slightly less direct)"}
+      ],
+      "related_ids": ["alphabet_spelling_002", "alphabet_spelling_003"],
+      "grammar_note": "'man' means 'one/you/people' in a general sense. German often uses 'Wie schreibt man...?' where English uses 'How do you...?'.",
+      "tags": ["alphabet", "spelling", "question"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_002",
+      "de": "Können Sie das bitte buchstabieren?",
+      "en": "Could you spell that, please?",
+      "literal": "Can you that please spell-out?",
+      "usage": "Polite phrase for reception desks, appointments, and official forms.",
+      "register": "formal",
+      "examples": [
+        {"de": "Können Sie die Straße bitte buchstabieren?", "en": "Could you spell the street name, please?"},
+        {"de": "Können Sie Ihren Namen bitte buchstabieren?", "en": "Could you spell your name, please?"}
+      ],
+      "variations": [
+        {"de": "Kannst du das bitte buchstabieren?", "en": "Could you spell that, please? (casual)"}
+      ],
+      "related_ids": ["alphabet_spelling_001", "alphabet_spelling_003"],
+      "grammar_note": "'buchstabieren' = to spell out letter by letter. 'Können Sie ... bitte?' is a very safe polite request pattern.",
+      "tags": ["alphabet", "spelling", "formal"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_003",
+      "de": "Ich buchstabiere meinen Namen.",
+      "en": "I'll spell my name.",
+      "literal": "I spell my name.",
+      "usage": "Natural phrase before giving your name letter by letter.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich buchstabiere meinen Namen: M-A-R-I-A.", "en": "I'll spell my name: M-A-R-I-A."},
+        {"de": "Moment, ich buchstabiere das.", "en": "One moment, I'll spell it."}
+      ],
+      "variations": [
+        {"de": "Mein Name ist mit M am Anfang.", "en": "My name starts with M."}
+      ],
+      "related_ids": ["alphabet_spelling_001", "alphabet_spelling_004"],
+      "grammar_note": "'meinen Namen' is accusative because 'buchstabieren' takes a direct object.",
+      "tags": ["alphabet", "name", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_004",
+      "de": "Das ist mit A.",
+      "en": "That's with an A.",
+      "literal": "That is with A.",
+      "usage": "Quick clarification when a word or name could use different letters.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Marta, das ist mit A.", "en": "Marta, that's with an A."},
+        {"de": "Leon, das ist mit E, nicht mit I.", "en": "Leon, that's with an E, not with an I."}
+      ],
+      "variations": [
+        {"de": "Das schreibt man mit A.", "en": "You write that with an A."}
+      ],
+      "related_ids": ["alphabet_spelling_003", "alphabet_spelling_005"],
+      "grammar_note": "'mit' always takes dative: mit A, mit Umlaut, mit Doppel-L.",
+      "tags": ["alphabet", "clarification"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_005",
+      "de": "A wie Anton.",
+      "en": "A as in Anton.",
+      "literal": "A like Anton.",
+      "usage": "Classic German spelling-alphabet pattern. Very useful on the phone.",
+      "register": "neutral",
+      "examples": [
+        {"de": "B wie Berta, D wie Dora.", "en": "B as in Berta, D as in Dora."},
+        {"de": "A wie Anton, N wie Nordpol.", "en": "A as in Anton, N as in North Pole."}
+      ],
+      "variations": [
+        {"de": "A wie Apfel.", "en": "A as in apple. (informal homemade example)"}
+      ],
+      "related_ids": ["alphabet_spelling_004", "alphabet_spelling_006"],
+      "grammar_note": "German often says 'wie' in spelling examples: 'M wie Martha', 'S wie Samuel'.",
+      "tags": ["alphabet", "phone", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_006",
+      "de": "Mit Umlaut: ä, ö, ü.",
+      "en": "With an umlaut: ae, oe, ue sounds.",
+      "literal": "With umlaut: ä, ö, ü.",
+      "usage": "Important when spelling names, places, and email addresses in German.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Müller ist mit Umlaut: M-Ü-L-L-E-R.", "en": "Müller has an umlaut: M-U-umlaut-L-L-E-R."},
+        {"de": "Schröder ist mit Ö.", "en": "Schröder is with O-umlaut."}
+      ],
+      "variations": [
+        {"de": "Ohne Umlaut.", "en": "Without an umlaut."}
+      ],
+      "related_ids": ["alphabet_spelling_005"],
+      "grammar_note": "ä, ö, ü are separate letters in German spelling. If needed in email or web addresses, they are often written as ae, oe, ue.",
+      "tags": ["alphabet", "umlaut", "spelling"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "alphabet_spelling_007",
+      "de": "Wie spricht man das aus?",
+      "en": "How do you pronounce that?",
+      "literal": "How speaks one that out?",
+      "usage": "Best question when you can read a word but are not sure how to say it.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie spricht man 'ch' aus?", "en": "How do you pronounce 'ch'?"},
+        {"de": "Wie spricht man das Wort aus?", "en": "How do you pronounce the word?"}
+      ],
+      "variations": [
+        {"de": "Können Sie das einmal sagen?", "en": "Could you say that once?"}
+      ],
+      "related_ids": ["alphabet_spelling_001", "alphabet_spelling_002"],
+      "grammar_note": "'aussprechen' is a separable verb: 'Wie spricht man das aus?'",
+      "tags": ["pronunciation", "question", "basic"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_008",
+      "de": "Meine E-Mail-Adresse ist ...",
+      "en": "My email address is ...",
+      "literal": "My email address is ...",
+      "usage": "Useful for forms, school registration, landlords, and doctors' offices.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Meine E-Mail-Adresse ist lara@example.com.", "en": "My email address is lara@example.com."},
+        {"de": "Meine E-Mail-Adresse ist mit Punkt und Bindestrich.", "en": "My email address has a dot and a hyphen."}
+      ],
+      "variations": [
+        {"de": "Ich schicke Ihnen meine E-Mail-Adresse.", "en": "I'll send you my email address."}
+      ],
+      "related_ids": ["alphabet_spelling_009", "alphabet_spelling_010"],
+      "grammar_note": "'Adresse' is feminine: die Adresse. 'meine Adresse' changes with case, but here it stays nominative.",
+      "tags": ["email", "details", "practical"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_009",
+      "de": "Meine Telefonnummer ist ...",
+      "en": "My phone number is ...",
+      "literal": "My telephone number is ...",
+      "usage": "Essential for any registration or exchange of contact details.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Meine Telefonnummer ist null eins sieben sechs ...", "en": "My phone number is zero one seven six ..."},
+        {"de": "Meine Telefonnummer beginnt mit null.", "en": "My phone number starts with zero."}
+      ],
+      "variations": [
+        {"de": "Meine Nummer ist ...", "en": "My number is ... (casual)"}
+      ],
+      "related_ids": ["alphabet_spelling_008", "alphabet_spelling_010", "alphabet_spelling_011"],
+      "grammar_note": "'Telefonnummer' is a compound noun: Telefon + Nummer. German loves long compounds like this.",
+      "tags": ["numbers", "phone", "details"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_010",
+      "de": "Können Sie die Nummer wiederholen?",
+      "en": "Could you repeat the number?",
+      "literal": "Can you the number repeat?",
+      "usage": "Useful when someone says a phone number too fast.",
+      "register": "formal",
+      "examples": [
+        {"de": "Entschuldigung, können Sie die Nummer wiederholen?", "en": "Excuse me, could you repeat the number?"},
+        {"de": "Können Sie das bitte noch einmal wiederholen?", "en": "Could you repeat that once more, please?"}
+      ],
+      "variations": [
+        {"de": "Können Sie das langsamer sagen?", "en": "Could you say that more slowly?"}
+      ],
+      "related_ids": ["alphabet_spelling_009", "alphabet_spelling_011"],
+      "grammar_note": "'wiederholen' = to repeat. 'noch einmal' makes the request even more natural.",
+      "tags": ["numbers", "listening", "repair"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "alphabet_spelling_011",
+      "de": "Null am Anfang.",
+      "en": "Zero at the beginning.",
+      "literal": "Zero at the beginning.",
+      "usage": "A short but important clarification for German phone numbers and postal codes.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Die Telefonnummer hat null am Anfang.", "en": "The phone number has zero at the beginning."},
+        {"de": "Bei deutschen Handynummern steht oft null am Anfang.", "en": "German mobile numbers often start with zero."}
+      ],
+      "variations": [
+        {"de": "Die erste Zahl ist null.", "en": "The first number is zero."}
+      ],
+      "related_ids": ["alphabet_spelling_009", "alphabet_spelling_010"],
+      "grammar_note": "'am Anfang' = at the beginning. Another useful pair: 'am Ende' = at the end.",
+      "tags": ["numbers", "phone", "basic"],
+      "level": "A1",
+      "difficulty": 1
+    }
+  ]
+}

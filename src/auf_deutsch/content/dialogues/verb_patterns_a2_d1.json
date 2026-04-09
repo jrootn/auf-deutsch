@@ -1,0 +1,24 @@
+{
+  "dialogue_id": "verb_patterns_a2_d1",
+  "pack_id": "verb_patterns_a2",
+  "title": "Talking through a plan",
+  "situation": "Two friends talk about a workshop, a concert, and a service complaint.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Mia", "de": "Interessierst du dich noch für den Fotoworkshop?", "en": "Are you still interested in the photography workshop?"},
+    {"speaker": "Noah", "de": "Ja, ich freue mich schon auf Samstag.", "en": "Yes, I am already looking forward to Saturday."},
+    {"speaker": "Mia", "de": "Super. Wir nehmen an dem Workshop teil und sprechen danach über das Konzert.", "en": "Great. We are taking part in the workshop and talking about the concert afterwards."},
+    {"speaker": "Noah", "de": "Gern. Ob wir hingehen, hängt aber vom Wetter ab.", "en": "Gladly. Whether we go, however, depends on the weather."},
+    {"speaker": "Mia", "de": "Stimmt. Und ich möchte mich noch über die letzte Rechnung beschweren.", "en": "True. And I still want to complain about the last bill."},
+    {"speaker": "Noah", "de": "Dann kümmere ich mich um die Tickets, und du schreibst die E-Mail.", "en": "Then I will take care of the tickets, and you write the email."}
+  ],
+  "target_phrase_ids": [
+    "verb_patterns_a2_002",
+    "verb_patterns_a2_003",
+    "verb_patterns_a2_006",
+    "verb_patterns_a2_007",
+    "verb_patterns_a2_008",
+    "verb_patterns_a2_009",
+    "verb_patterns_a2_010"
+  ]
+}

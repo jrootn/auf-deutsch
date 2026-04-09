@@ -1,0 +1,24 @@
+{
+  "dialogue_id": "payments_bank_post_a2_d1",
+  "pack_id": "payments_bank_post_a2",
+  "title": "Parcel pickup and card problem",
+  "situation": "A resident picks up a parcel and then needs a second payment option because the card does not work.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Du", "de": "Guten Tag. Ich möchte mein Paket abholen.", "en": "Good day. I would like to pick up my parcel."},
+    {"speaker": "Mitarbeiter", "de": "Gerne. Haben Sie die Sendungsnummer und einen Ausweis dabei?", "en": "Gladly. Do you have the tracking number and an ID with you?"},
+    {"speaker": "Du", "de": "Ja. Wie viel Porto oder Gebühr muss ich noch bezahlen?", "en": "Yes. How much postage or fee do I still have to pay?"},
+    {"speaker": "Mitarbeiter", "de": "Nur drei Euro. Sie können bar oder mit Karte bezahlen.", "en": "Only three euros. You can pay in cash or by card."},
+    {"speaker": "Du", "de": "Meine Karte funktioniert leider nicht. Dann bezahle ich bar.", "en": "My card unfortunately is not working. Then I will pay in cash."},
+    {"speaker": "Mitarbeiter", "de": "Kein Problem. Möchten Sie auch eine Quittung?", "en": "No problem. Would you also like a receipt?"}
+  ],
+  "target_phrase_ids": [
+    "payments_bank_post_a2_001",
+    "payments_bank_post_a2_002",
+    "payments_bank_post_a2_005",
+    "payments_bank_post_a2_006",
+    "payments_bank_post_a2_007",
+    "payments_bank_post_a2_008",
+    "payments_bank_post_a2_009"
+  ]
+}

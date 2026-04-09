@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "course_office_a2_d1",
+  "pack_id": "course_office_a2",
+  "title": "At the language school office",
+  "situation": "A student asks about registration, group placement, course fee, and materials.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Du", "de": "Guten Tag. Ich möchte mich für den Abendkurs anmelden.", "en": "Good day. I would like to register for the evening course."},
+    {"speaker": "Mitarbeiterin", "de": "Gerne. Die Anmeldung ist noch bis Freitag offen.", "en": "Gladly. Registration is still open until Friday."},
+    {"speaker": "Du", "de": "In welcher Gruppe bin ich dann?", "en": "Which group will I be in then?"},
+    {"speaker": "Mitarbeiterin", "de": "Das sehen wir nach dem kurzen Test. Die Kursgebühr können Sie online bezahlen.", "en": "We will see that after the short test. You can pay the course fee online."},
+    {"speaker": "Du", "de": "Könnten Sie mir das Material vorher schicken?", "en": "Could you send me the material beforehand?"},
+    {"speaker": "Mitarbeiterin", "de": "Ja, und nach dem Kurs bekommen Sie auch eine Teilnahmebescheinigung.", "en": "Yes, and after the course you will also get an attendance certificate."}
+  ],
+  "target_phrase_ids": [
+    "course_office_a2_001",
+    "course_office_a2_002",
+    "course_office_a2_003",
+    "course_office_a2_007",
+    "course_office_a2_009",
+    "course_office_a2_010"
+  ]
+}

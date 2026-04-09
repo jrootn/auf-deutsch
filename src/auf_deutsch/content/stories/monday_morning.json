@@ -1,0 +1,74 @@
+{
+  "story_id": "monday_morning",
+  "title_de": "Der Montagmorgen",
+  "title_en": "Monday Morning",
+  "level": "A1",
+  "pack_ids": ["greetings", "daily_routine"],
+  "situation": "Thomas wakes up on Monday and goes through his day in Berlin.",
+  "cover_emoji": "🌅",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Thomas wohnt in Berlin. Sein Wecker klingelt früh am Montag. Er steht um sieben Uhr auf und duscht sich schnell. Montage sind nicht sein Lieblingstag, aber er ist trotzdem pünktlich.",
+      "en": "Thomas lives in Berlin. His alarm clock rings early on Monday. He gets up at seven o'clock and showers quickly. Mondays aren't his favourite day, but he's punctual all the same.",
+      "highlighted_phrases": [
+        {"phrase_id": "daily_routine_001", "de": "steht um sieben Uhr auf"},
+        {"phrase_id": "daily_routine_002", "de": "duscht sich"}
+      ]
+    },
+    {
+      "de": "Um acht Uhr frühstückt er: ein Brötchen mit Butter und einen starken Kaffee. Seine Nachbarin kommt in den Flur. 'Guten Morgen!' sagt Thomas. 'Morgen, Thomas!', antwortet sie. 'Wie geht's?' — 'Mir geht's gut, danke!'",
+      "en": "At eight o'clock he has breakfast: a bread roll with butter and a strong coffee. His neighbour comes into the hallway. 'Good morning!' says Thomas. 'Morning, Thomas!' she replies. 'How are you?' — 'I'm doing well, thanks!'",
+      "highlighted_phrases": [
+        {"phrase_id": "daily_routine_004", "de": "frühstückt er"},
+        {"phrase_id": "greetings_002", "de": "Guten Morgen"},
+        {"phrase_id": "greetings_009", "de": "Mir geht's gut, danke"}
+      ]
+    },
+    {
+      "de": "Thomas fährt mit dem Zug zur Arbeit. Im Büro sagt er 'Guten Tag!' zu seinen Kollegen. Er setzt sich an seinen Schreibtisch und arbeitet von neun bis fünf. Um zwölf Uhr macht er eine Pause und isst zu Mittag.",
+      "en": "Thomas takes the train to work. In the office he says 'Good day!' to his colleagues. He sits down at his desk and works from nine to five. At twelve o'clock he takes a break and has lunch.",
+      "highlighted_phrases": [
+        {"phrase_id": "daily_routine_005", "de": "fährt mit dem Zug zur Arbeit"},
+        {"phrase_id": "greetings_003", "de": "Guten Tag"},
+        {"phrase_id": "daily_routine_006", "de": "arbeitet von neun bis fünf"},
+        {"phrase_id": "daily_routine_007", "de": "macht er eine Pause"}
+      ]
+    },
+    {
+      "de": "Am Abend macht Thomas Sport — er geht joggen. Danach kocht er Abendessen und schaut kurz fern. Um elf Uhr geht er ins Bett. Er denkt: 'Der Montag war gar nicht so schlimm!'",
+      "en": "In the evening Thomas does sport — he goes jogging. Afterwards he cooks dinner and watches a bit of TV. At eleven o'clock he goes to bed. He thinks: 'Monday wasn't so bad after all!'",
+      "highlighted_phrases": [
+        {"phrase_id": "daily_routine_012", "de": "macht Thomas Sport"},
+        {"phrase_id": "daily_routine_013", "de": "schaut kurz fern"},
+        {"phrase_id": "daily_routine_015", "de": "geht er ins Bett"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Wecker", "en": "alarm clock", "note": "klingeln = to ring — 'Der Wecker klingelt' = the alarm goes off"},
+    {"de": "der Flur", "en": "hallway / corridor", "note": "In German apartment blocks, neighbours often meet briefly in the Flur"},
+    {"de": "der Schreibtisch", "en": "desk", "note": "Compound: Schreib (writing) + Tisch (table)"},
+    {"de": "der Lieblingstag", "en": "favourite day", "note": "Lieblings- prefix = favourite: Lieblingsfilm, Lieblingsessen, Lieblingsfarbe"}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wann steht Thomas auf?",
+      "question_en": "When does Thomas get up?",
+      "answer_de": "Er steht um sieben Uhr auf.",
+      "answer_en": "He gets up at seven o'clock."
+    },
+    {
+      "question_de": "Wie fährt Thomas zur Arbeit?",
+      "question_en": "How does Thomas get to work?",
+      "answer_de": "Er fährt mit dem Zug.",
+      "answer_en": "He takes the train."
+    },
+    {
+      "question_de": "Was macht Thomas am Abend?",
+      "question_en": "What does Thomas do in the evening?",
+      "answer_de": "Er macht Sport, kocht Abendessen und schaut fern.",
+      "answer_en": "He does sport, cooks dinner and watches TV."
+    }
+  ]
+}

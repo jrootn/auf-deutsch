@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "numbers_time_d1",
+  "pack_id": "numbers_time",
+  "title": "Making plans on the phone",
+  "situation": "Your German friend calls to make plans for the week. You need to agree on a time and day.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Freundin", "de": "Hallo! Wollen wir uns diese Woche treffen?", "en": "Hello! Do you want to meet up this week?"},
+    {"speaker": "Du", "de": "Gern! Welcher Tag ist gut für dich?", "en": "Sure! Which day is good for you?"},
+    {"speaker": "Freundin", "de": "Am Donnerstag bin ich frei. Um wie viel Uhr passt es dir?", "en": "I'm free on Thursday. What time works for you?"},
+    {"speaker": "Du", "de": "Um halb vier? Ich habe einen Termin bis drei Uhr.", "en": "Half past three? I have an appointment until three o'clock."},
+    {"speaker": "Freundin", "de": "Perfekt! Dann bis Donnerstag, halb vier!", "en": "Perfect! See you Thursday at half past three!"},
+    {"speaker": "Du", "de": "Bis dann! Tschüss!", "en": "See you then! Bye!"}
+  ],
+  "target_phrase_ids": ["numbers_time_004", "numbers_time_005", "numbers_time_002", "numbers_time_013"]
+}

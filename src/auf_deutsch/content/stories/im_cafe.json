@@ -1,0 +1,68 @@
+{
+  "story_id": "im_cafe",
+  "title_de": "Im Café",
+  "title_en": "In the Café",
+  "level": "A1",
+  "pack_ids": ["bakery", "shopping"],
+  "situation": "Maria spends Saturday morning at a bakery, then goes clothes shopping.",
+  "cover_emoji": "☕",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Es ist Samstagmorgen. Maria geht in ihre Lieblingsbäckerei. Es riecht wunderbar nach frischem Brot und Kaffee. Sie tritt ein und lächelt.",
+      "en": "It's Saturday morning. Maria goes to her favourite bakery. It smells wonderful of fresh bread and coffee. She steps in and smiles.",
+      "highlighted_phrases": []
+    },
+    {
+      "de": "'Ich hätte gern ein Brötchen und einen Kaffee, bitte', sagt Maria zur Bäckerin. 'Sonst noch etwas?' fragt die Bäckerin. 'Ja — was kostet das Croissant?' 'Das macht einen Euro zwanzig', sagt die Bäckerin. Maria zahlt und findet einen Platz am Fenster.",
+      "en": "'I would like a bread roll and a coffee, please,' says Maria to the baker. 'Anything else?' asks the baker. 'Yes — how much is the croissant?' 'That comes to one euro twenty,' says the baker. Maria pays and finds a seat by the window.",
+      "highlighted_phrases": [
+        {"phrase_id": "bakery_001", "de": "Ich hätte gern ein Brötchen"},
+        {"phrase_id": "bakery_004", "de": "Sonst noch etwas?"},
+        {"phrase_id": "bakery_002", "de": "was kostet das Croissant"},
+        {"phrase_id": "bakery_003", "de": "Das macht einen Euro zwanzig"}
+      ]
+    },
+    {
+      "de": "Nach dem Frühstück geht Maria in ein Kleidungsgeschäft nebenan. Sie sucht eine Jacke für den Winter. Ein Verkäufer kommt: 'Kann ich Ihnen helfen?' 'Ja, ich suche eine Jacke in Größe 36', antwortet Maria.",
+      "en": "After breakfast Maria goes to a clothes shop next door. She is looking for a jacket for winter. A shop assistant comes over: 'Can I help you?' 'Yes, I'm looking for a jacket in size 36,' Maria replies.",
+      "highlighted_phrases": [
+        {"phrase_id": "shopping_001", "de": "sucht eine Jacke"}
+      ]
+    },
+    {
+      "de": "Der Verkäufer zeigt ihr eine schwarze Jacke. Maria probiert sie an. 'Das ist leider zu klein', sagt sie. 'Haben Sie das in einer anderen Größe?' 'Natürlich! Einen Moment', sagt der Verkäufer. Er kommt mit einer größeren Jacke zurück. Sie passt perfekt. Maria ist sehr zufrieden.",
+      "en": "The shop assistant shows her a black jacket. Maria tries it on. 'That's unfortunately too small,' she says. 'Do you have this in a different size?' 'Of course! Just a moment,' says the shop assistant. He comes back with a larger jacket. It fits perfectly. Maria is very pleased.",
+      "highlighted_phrases": [
+        {"phrase_id": "shopping_003", "de": "Das ist leider zu klein"},
+        {"phrase_id": "shopping_002", "de": "Haben Sie das in einer anderen Größe?"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die Bäckerei", "en": "bakery", "note": "The -ei suffix often signals a shop: Metzgerei (butcher's), Konditorei (patisserie), Buchhandlung (bookshop)"},
+    {"de": "die Bäckerin", "en": "female baker", "note": "Adding -in makes a noun feminine: Bäcker → Bäckerin, Verkäufer → Verkäuferin"},
+    {"de": "nebenan", "en": "next door / nearby", "note": "neben = next to, nebenan = right next door. Very useful: 'Das Café ist gleich nebenan.'"},
+    {"de": "anprobieren", "en": "to try on (clothes)", "note": "Separable verb: Ich probiere es an. Umkleidekabine = fitting room."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Was kauft Maria in der Bäckerei?",
+      "question_en": "What does Maria buy at the bakery?",
+      "answer_de": "Ein Brötchen, einen Kaffee und ein Croissant.",
+      "answer_en": "A bread roll, a coffee and a croissant."
+    },
+    {
+      "question_de": "Was sucht Maria im Kleidungsgeschäft?",
+      "question_en": "What is Maria looking for in the clothes shop?",
+      "answer_de": "Sie sucht eine Jacke in Größe 36.",
+      "answer_en": "She is looking for a jacket in size 36."
+    },
+    {
+      "question_de": "Warum braucht Maria eine andere Größe?",
+      "question_en": "Why does Maria need a different size?",
+      "answer_de": "Die Jacke ist zu klein.",
+      "answer_en": "The jacket is too small."
+    }
+  ]
+}

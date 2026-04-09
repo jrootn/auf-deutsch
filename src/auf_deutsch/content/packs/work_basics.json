@@ -1,0 +1,415 @@
+{
+  "pack_id": "work_basics",
+  "pack_name": "Work Basics",
+  "level": "A2",
+  "situation": "Navigating the office, talking to colleagues, managing tasks and schedules",
+  "cover_emoji": "💼",
+  "phrases": [
+    {
+      "id": "work_basics_001",
+      "de": "Ich habe heute viel zu tun.",
+      "en": "I have a lot to do today.",
+      "literal": "I have today much to do.",
+      "usage": "A classic opener with colleagues. Explains why you're busy without being rude.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich habe heute viel zu tun — können wir das morgen besprechen?", "en": "I have a lot to do today — can we discuss that tomorrow?"},
+        {"de": "Uff, ich habe diese Woche so viel zu tun.", "en": "Ugh, I have so much to do this week."}
+      ],
+      "variations": [
+        {"de": "Ich bin heute sehr beschäftigt.", "en": "I'm very busy today."}
+      ],
+      "related_ids": ["work_basics_018", "work_basics_017"],
+      "grammar_note": "'viel zu tun' = a lot to do. 'zu' + infinitive makes an infinitive clause: 'etwas zu tun haben' = to have something to do.",
+      "tags": ["busy", "workload", "everyday"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_002",
+      "de": "Haben Sie kurz Zeit?",
+      "en": "Do you have a moment?",
+      "literal": "Have you briefly time?",
+      "usage": "Politely check if a colleague can spare a moment. 'kurz' softens the request — implies it won't take long.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Entschuldigung, haben Sie kurz Zeit? Ich habe eine Frage.", "en": "Excuse me, do you have a moment? I have a question."},
+        {"de": "Hast du kurz Zeit für mich?", "en": "Do you have a moment for me? (casual)"}
+      ],
+      "variations": [
+        {"de": "Darf ich Sie kurz stören?", "en": "May I briefly disturb you?"},
+        {"de": "Einen Moment?", "en": "A moment?"}
+      ],
+      "related_ids": ["work_basics_001"],
+      "grammar_note": "'kurz' = briefly/quickly, used here to minimise the imposition. Compare: 'Haben Sie Zeit?' (do you have time?) vs 'Haben Sie kurz Zeit?' (just a quick moment?).",
+      "tags": ["attention", "polite", "colleague"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_003",
+      "de": "Die Besprechung fängt um zehn Uhr an.",
+      "en": "The meeting starts at ten o'clock.",
+      "literal": "The meeting starts at ten clock on.",
+      "usage": "State when a meeting begins. 'anfangen' is the everyday verb for starting — more natural than 'beginnen' in speech.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Die Besprechung fängt in zehn Minuten an.", "en": "The meeting starts in ten minutes."},
+        {"de": "Wann fängt die Konferenz an?", "en": "When does the conference start?"}
+      ],
+      "variations": [
+        {"de": "Das Meeting beginnt um zehn Uhr.", "en": "The meeting begins at ten o'clock. (more formal)"}
+      ],
+      "related_ids": ["work_basics_013", "work_basics_019"],
+      "grammar_note": "anfangen = to start (separable verb: 'fängt...an'). 'beginnen' is a synonym but more formal. Both are correct.",
+      "tags": ["meeting", "schedule", "time"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_004",
+      "de": "Ich bin gerade in einer Besprechung.",
+      "en": "I'm in a meeting right now.",
+      "literal": "I am just now in a meeting.",
+      "usage": "Explain you're unavailable. 'gerade' = right now, at this moment. Works in person, on the phone, or as a text reply.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Tut mir leid, ich bin gerade in einer Besprechung. Ich rufe zurück.", "en": "Sorry, I'm in a meeting right now. I'll call back."},
+        {"de": "Können wir später reden? Ich bin gerade beschäftigt.", "en": "Can we talk later? I'm busy right now."}
+      ],
+      "variations": [
+        {"de": "Ich bin gerade nicht verfügbar.", "en": "I'm not available right now."}
+      ],
+      "related_ids": ["work_basics_003"],
+      "grammar_note": "'gerade' = right now / currently. Very useful adverb: 'Ich mache das gerade' = I'm doing that right now.",
+      "tags": ["availability", "meeting", "busy"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_005",
+      "de": "Könnten wir das auf morgen verschieben?",
+      "en": "Could we postpone that to tomorrow?",
+      "literal": "Could we that to tomorrow shift?",
+      "usage": "Politely ask to reschedule. 'könnten' (subjunctive) is softer and more professional than 'können'.",
+      "register": "polite/formal",
+      "examples": [
+        {"de": "Könnten wir die Besprechung auf nächste Woche verschieben?", "en": "Could we postpone the meeting to next week?"},
+        {"de": "Leider muss ich unseren Termin verschieben.", "en": "Unfortunately I need to postpone our appointment."}
+      ],
+      "variations": [
+        {"de": "Können wir einen neuen Termin finden?", "en": "Can we find a new time?"}
+      ],
+      "related_ids": ["work_basics_003"],
+      "grammar_note": "verschieben = to postpone/shift. 'könnten' = could (Konjunktiv II of können) — always more polite than 'können'. Use when asking a favour.",
+      "tags": ["reschedule", "polite", "meeting"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_006",
+      "de": "Ich schicke Ihnen die Unterlagen per E-Mail.",
+      "en": "I'll send you the documents by email.",
+      "literal": "I send you the documents by email.",
+      "usage": "Confirm you'll send something over. Very common in any office setting.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Ich schicke Ihnen das heute noch.", "en": "I'll send that to you today still."},
+        {"de": "Können Sie mir die Datei schicken?", "en": "Can you send me the file?"}
+      ],
+      "variations": [
+        {"de": "Ich sende Ihnen die Dokumente zu.", "en": "I'll send you the documents. (zuschicken — slightly more formal)"}
+      ],
+      "related_ids": ["work_basics_007", "work_basics_020"],
+      "grammar_note": "'per E-Mail' = by email (per = via). 'schicken' and 'senden' are synonyms for 'to send'. 'Ihnen' = to you (formal dative).",
+      "tags": ["email", "documents", "office"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_007",
+      "de": "Haben Sie meine E-Mail bekommen?",
+      "en": "Did you receive my email?",
+      "literal": "Have you my email received?",
+      "usage": "Follow up when you haven't heard back. Polite and direct.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Ich wollte fragen, ob Sie meine E-Mail bekommen haben.", "en": "I wanted to ask whether you received my email."},
+        {"de": "Hast du meine Nachricht gesehen?", "en": "Did you see my message? (casual)"}
+      ],
+      "variations": [
+        {"de": "Ist meine E-Mail angekommen?", "en": "Did my email arrive?"}
+      ],
+      "related_ids": ["work_basics_006"],
+      "grammar_note": "bekommen = to receive/get (perfect: habe bekommen). 'Haben Sie ... bekommen?' = Did you receive? Perfect tense for completed past actions.",
+      "tags": ["email", "follow-up", "communication"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_008",
+      "de": "Ich arbeite heute von zu Hause.",
+      "en": "I'm working from home today.",
+      "literal": "I work today from at home.",
+      "usage": "Inform colleagues you're remote. Very commonly used since 2020. Also say 'im Homeoffice'.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich bin diese Woche im Homeoffice.", "en": "I'm working from home this week."},
+        {"de": "Wir haben Montag und Mittwoch Homeoffice-Tage.", "en": "We have Monday and Wednesday as home office days."}
+      ],
+      "variations": [
+        {"de": "Ich bin im Homeoffice.", "en": "I'm working from home. (Homeoffice is now a standard German word)"}
+      ],
+      "related_ids": ["work_basics_001"],
+      "grammar_note": "'von zu Hause' = from home. 'zu Hause' = at home (fixed phrase). 'nach Hause' = (going) home. These three: von zu Hause, zu Hause, nach Hause — common mix-up point.",
+      "tags": ["remote work", "modern", "schedule"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_009",
+      "de": "Bis wann ist die Deadline?",
+      "en": "When is the deadline?",
+      "literal": "Until when is the deadline?",
+      "usage": "'Bis wann?' = by when / until when. Essential for managing tasks and expectations.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Bis wann muss das fertig sein?", "en": "By when does that need to be finished?"},
+        {"de": "Die Deadline ist übermorgen.", "en": "The deadline is the day after tomorrow."}
+      ],
+      "variations": [
+        {"de": "Bis wann soll das fertig sein?", "en": "By when should that be finished?"}
+      ],
+      "related_ids": ["work_basics_010", "work_basics_015"],
+      "grammar_note": "'bis wann?' = by when / until when. 'Bis' sets a time limit: 'bis Freitag' = by Friday / until Friday. 'Deadline' is used directly in German (borrowed from English).",
+      "tags": ["deadline", "schedule", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_010",
+      "de": "Das schaffe ich bis Freitag.",
+      "en": "I can get that done by Friday.",
+      "literal": "That manage I by Friday.",
+      "usage": "Commit to a deadline. 'schaffen' here means to manage/get done — not to create.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das schaffe ich bis Ende der Woche.", "en": "I can get that done by end of the week."},
+        {"de": "Ich schaffe das nicht bis morgen. Ich brauche mehr Zeit.", "en": "I can't get that done by tomorrow. I need more time."}
+      ],
+      "variations": [
+        {"de": "Das erledige ich bis Freitag.", "en": "I'll take care of that by Friday."}
+      ],
+      "related_ids": ["work_basics_009", "work_basics_015"],
+      "grammar_note": "'schaffen' = to manage/accomplish (not always 'to create'). 'Das schaffe ich' = I can manage that / I'll get it done. Very common in work contexts.",
+      "tags": ["commitment", "deadline", "task"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_011",
+      "de": "Könnten Sie das bitte überprüfen?",
+      "en": "Could you please check that?",
+      "literal": "Could you that please check-over?",
+      "usage": "Ask a colleague to review your work. 'überprüfen' = to check/verify. More specific than just 'anschauen'.",
+      "register": "polite/formal",
+      "examples": [
+        {"de": "Könnten Sie das Dokument bitte noch einmal überprüfen?", "en": "Could you please check the document once more?"},
+        {"de": "Kannst du das kurz gegenlesen?", "en": "Can you quickly proofread that? (casual)"}
+      ],
+      "variations": [
+        {"de": "Kannst du das für mich checken?", "en": "Can you check that for me? (casual, borrowed English)"}
+      ],
+      "related_ids": ["work_basics_002"],
+      "grammar_note": "überprüfen = to check/verify (inseparable: 'überprüfe', never 'prüfe über'). 'könnten' = could (Konjunktiv II) — more polite than 'können'.",
+      "tags": ["review", "request", "polite"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_012",
+      "de": "Ich bin für dieses Projekt zuständig.",
+      "en": "I'm responsible for this project.",
+      "literal": "I am for this project responsible.",
+      "usage": "Clarify your role or responsibility. 'zuständig sein' = to be in charge of / responsible for.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Wer ist dafür zuständig?", "en": "Who is responsible for that?"},
+        {"de": "Das fällt in meinen Zuständigkeitsbereich.", "en": "That falls within my area of responsibility."}
+      ],
+      "variations": [
+        {"de": "Das liegt in meiner Verantwortung.", "en": "That is my responsibility."},
+        {"de": "Ich kümmere mich darum.", "en": "I'll take care of it."}
+      ],
+      "related_ids": ["work_basics_001"],
+      "grammar_note": "zuständig für + accusative = responsible for. A very common work phrase. 'Wer ist zuständig?' = Who is responsible? / Who handles this?",
+      "tags": ["responsibility", "role", "project"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_013",
+      "de": "Wir müssen das besprechen.",
+      "en": "We need to discuss that.",
+      "literal": "We must that discuss.",
+      "usage": "Initiate a conversation about something that needs attention. Direct but not aggressive.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wir müssen das vor dem Meeting besprechen.", "en": "We need to discuss that before the meeting."},
+        {"de": "Können wir das kurz besprechen?", "en": "Can we briefly discuss that?"}
+      ],
+      "variations": [
+        {"de": "Ich würde das gerne mit Ihnen besprechen.", "en": "I'd like to discuss that with you."}
+      ],
+      "related_ids": ["work_basics_003", "work_basics_002"],
+      "grammar_note": "besprechen = to discuss (inseparable). 'müssen' = must/need to (modal verb). Modal verbs send the infinitive to the end: 'Wir müssen das besprechen'.",
+      "tags": ["discussion", "meeting", "important"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_014",
+      "de": "Ich habe die Aufgabe erledigt.",
+      "en": "I've completed the task.",
+      "literal": "I have the task completed.",
+      "usage": "Report that something is done. 'erledigen' = to deal with / complete. Very satisfying word.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich habe alles erledigt.", "en": "I've taken care of everything."},
+        {"de": "Ist das schon erledigt?", "en": "Is that already done?"}
+      ],
+      "variations": [
+        {"de": "Das ist fertig.", "en": "That's done/finished."},
+        {"de": "Ich habe das abgeschlossen.", "en": "I've concluded/finished that."}
+      ],
+      "related_ids": ["work_basics_010", "work_basics_009"],
+      "grammar_note": "erledigen = to take care of / complete. 'habe erledigt' = perfect tense for a completed action. 'erledigt' is also used as an adjective: 'Das ist erledigt' = That's done.",
+      "tags": ["completion", "task", "update"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_015",
+      "de": "Ich brauche noch etwas mehr Zeit dafür.",
+      "en": "I need a bit more time for that.",
+      "literal": "I need still something more time for-that.",
+      "usage": "Ask for more time without over-explaining. Honest and professional.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich brauche noch bis Montag dafür.", "en": "I need until Monday for that."},
+        {"de": "Das dauert noch ein bisschen länger.", "en": "That's going to take a bit longer."}
+      ],
+      "variations": [
+        {"de": "Ich brauche mehr Zeit.", "en": "I need more time. (direct)"},
+        {"de": "Kann ich etwas mehr Zeit haben?", "en": "Can I have a bit more time?"}
+      ],
+      "related_ids": ["work_basics_009", "work_basics_010"],
+      "grammar_note": "'noch' = still / a bit more (here). 'dafür' = for that (da + für). 'Ich brauche dafür mehr Zeit' = I need more time for that.",
+      "tags": ["time management", "request", "honest"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_016",
+      "de": "Das liegt nicht in meiner Zuständigkeit.",
+      "en": "That's not within my responsibility.",
+      "literal": "That lies not in my responsibility.",
+      "usage": "Politely clarify that something is not your department. Use carefully — can sound evasive.",
+      "register": "formal/neutral",
+      "examples": [
+        {"de": "Dafür ist die andere Abteilung zuständig.", "en": "The other department is responsible for that."},
+        {"de": "Das ist nicht mein Bereich.", "en": "That's not my area."}
+      ],
+      "variations": [
+        {"de": "Das ist nicht mein Bereich.", "en": "That's not my area."},
+        {"de": "Dafür ist Frau Müller zuständig.", "en": "Ms Müller is responsible for that."}
+      ],
+      "related_ids": ["work_basics_012"],
+      "grammar_note": "'liegen in' = to lie within / fall within. 'Zuständigkeit' = responsibility/jurisdiction. In practice, 'Das ist nicht mein Bereich' is more natural.",
+      "tags": ["boundaries", "responsibility", "formal"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_017",
+      "de": "Ich leite die E-Mail an Sie weiter.",
+      "en": "I'll forward the email to you.",
+      "literal": "I lead the email to you onward.",
+      "usage": "Tell someone you're forwarding an email. 'weiterleiten' is the standard German word for forwarding.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Ich leite das an die zuständige Kollegin weiter.", "en": "I'll forward that to the responsible colleague."},
+        {"de": "Kannst du mir die E-Mail weiterleiten?", "en": "Can you forward me the email?"}
+      ],
+      "variations": [
+        {"de": "Ich schicke Ihnen das weiter.", "en": "I'll forward that to you."}
+      ],
+      "related_ids": ["work_basics_006", "work_basics_007"],
+      "grammar_note": "weiterleiten = to forward (separable: 'leite...weiter'). Very common in office German. Also: 'Ich leite das weiter' = I'll pass that on.",
+      "tags": ["email", "communication", "forwarding"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_018",
+      "de": "Darf ich Sie kurz stören?",
+      "en": "May I briefly disturb you?",
+      "literal": "May I you briefly disturb?",
+      "usage": "More formal version of 'Haben Sie kurz Zeit?'. Very polite, good with senior colleagues or when someone is visibly busy.",
+      "register": "polite/formal",
+      "examples": [
+        {"de": "Entschuldigung, darf ich Sie kurz stören? Ich habe eine dringende Frage.", "en": "Excuse me, may I briefly disturb you? I have an urgent question."},
+        {"de": "Darf ich kurz reinkommen?", "en": "May I quickly come in?"}
+      ],
+      "variations": [
+        {"de": "Haben Sie einen kurzen Moment?", "en": "Do you have a brief moment?"}
+      ],
+      "related_ids": ["work_basics_002"],
+      "grammar_note": "'dürfen' = may/be allowed to (modal). 'darf ich?' = may I? One of the most polite ways to make a request. 'kurz' softens the interruption further.",
+      "tags": ["polite", "interruption", "colleague"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "work_basics_019",
+      "de": "Können wir einen Termin vereinbaren?",
+      "en": "Can we arrange an appointment?",
+      "literal": "Can we an appointment arrange?",
+      "usage": "Formally arrange a time to meet. 'vereinbaren' = to arrange/agree on. More formal than just 'treffen'.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Wann können wir einen Termin vereinbaren?", "en": "When can we arrange an appointment?"},
+        {"de": "Ich würde gerne einen Termin mit Ihnen vereinbaren.", "en": "I'd like to arrange an appointment with you."}
+      ],
+      "variations": [
+        {"de": "Wann passt es Ihnen?", "en": "When is convenient for you?"}
+      ],
+      "related_ids": ["work_basics_003", "work_basics_005"],
+      "grammar_note": "vereinbaren = to arrange/agree upon. 'einen Termin vereinbaren' = to make/schedule an appointment. More formal than 'ausmachen' (casual: 'lass uns was ausmachen').",
+      "tags": ["appointment", "formal", "scheduling"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "work_basics_020",
+      "de": "Schönes Wochenende!",
+      "en": "Have a nice weekend!",
+      "literal": "Nice weekend!",
+      "usage": "The standard Friday farewell to colleagues. Short, warm, universally expected in German offices.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Tschüss, schönes Wochenende! — Danke, Ihnen auch!", "en": "Bye, have a nice weekend! — Thanks, you too!"},
+        {"de": "Schönen Feierabend!", "en": "Enjoy the end of the working day! (after-work equivalent)"}
+      ],
+      "variations": [
+        {"de": "Schönen Feierabend!", "en": "Have a nice end-of-workday! (any weekday evening)"},
+        {"de": "Gutes Wochenende!", "en": "Good weekend! (also used)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'Schönes' is an accusative adjective without an article (neuter strong declension). 'Feierabend' = end of the working day/clocking off time. A very German concept.",
+      "tags": ["farewell", "weekend", "office culture"],
+      "level": "A2",
+      "difficulty": 1
+    }
+  ]
+}

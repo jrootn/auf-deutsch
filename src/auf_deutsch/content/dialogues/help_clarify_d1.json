@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "help_clarify_d1",
+  "pack_id": "help_clarify",
+  "title": "At the doctor's reception",
+  "situation": "You need to register at a doctor's surgery. The receptionist speaks quickly and you need to slow things down.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Rezeptionistin", "de": "Guten Tag! Haben Sie einen Termin?", "en": "Good day! Do you have an appointment?"},
+    {"speaker": "Du", "de": "Ja, ich habe einen Termin um zehn Uhr. Entschuldigung — ich spreche ein bisschen Deutsch. Können Sie bitte langsamer sprechen?", "en": "Yes, I have an appointment at ten o'clock. Sorry — I speak a little German. Can you please speak more slowly?"},
+    {"speaker": "Rezeptionistin", "de": "Natürlich! Kein Problem. Wie heißen Sie, bitte?", "en": "Of course! No problem. What is your name, please?"},
+    {"speaker": "Du", "de": "Ich heiße James Miller. Wie schreibt man das? M-I-L-L-E-R.", "en": "My name is James Miller. How do you write that? M-I-L-L-E-R."},
+    {"speaker": "Rezeptionistin", "de": "Danke. Moment mal — ich schaue kurz nach.", "en": "Thank you. Just a moment — I'll look it up."},
+    {"speaker": "Du", "de": "Danke für Ihre Geduld!", "en": "Thank you for your patience!"}
+  ],
+  "target_phrase_ids": ["help_clarify_008", "help_clarify_002", "help_clarify_006", "help_clarify_015"]
+}

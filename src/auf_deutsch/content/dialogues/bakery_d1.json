@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "bakery_d1",
+  "pack_id": "bakery",
+  "title": "Monday morning at the bakery",
+  "situation": "You walk into a bakery on a Monday morning. The smell of fresh bread fills the air.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Verkäuferin", "de": "Guten Morgen! Was darf es sein?", "en": "Good morning! What can I get you?"},
+    {"speaker": "Du", "de": "Guten Morgen! Ich hätte gern ein Brötchen und einen Kaffee, bitte.", "en": "Good morning! I would like a bread roll and a coffee, please."},
+    {"speaker": "Verkäuferin", "de": "Zum Mitnehmen oder hier essen?", "en": "To take away or eat here?"},
+    {"speaker": "Du", "de": "Hier essen, bitte. Was kostet das?", "en": "Eat here, please. How much is that?"},
+    {"speaker": "Verkäuferin", "de": "Das macht zwei Euro achtzig.", "en": "That comes to two euros eighty."},
+    {"speaker": "Du", "de": "Bitte sehr. Stimmt so!", "en": "Here you go. Keep the change!"}
+  ],
+  "target_phrase_ids": ["bakery_001", "bakery_007", "bakery_008", "bakery_002", "bakery_003", "bakery_012"]
+}

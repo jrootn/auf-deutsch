@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "daily_routine_d1",
+  "pack_id": "daily_routine",
+  "title": "Talking about your day",
+  "situation": "You're chatting with a colleague over coffee during the lunch break. She asks about your typical day.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Kollegin", "de": "Wie sieht dein Alltag aus? Wann stehst du auf?", "en": "What does your daily life look like? When do you get up?"},
+    {"speaker": "Du", "de": "Ich stehe um sieben Uhr auf, frühstücke kurz und fahre dann mit dem Zug zur Arbeit.", "en": "I get up at seven, have a quick breakfast, and then take the train to work."},
+    {"speaker": "Kollegin", "de": "Oh, mit dem Zug! Ist das stressig?", "en": "Oh, by train! Is that stressful?"},
+    {"speaker": "Du", "de": "Manchmal. Abends mache ich nach der Arbeit Sport. Das hilft!", "en": "Sometimes. In the evenings I do sport after work. That helps!"},
+    {"speaker": "Kollegin", "de": "Super! Und wann gehst du ins Bett?", "en": "Great! And when do you go to bed?"},
+    {"speaker": "Du", "de": "Meistens um elf Uhr. Ich schaue erst noch kurz fern.", "en": "Usually at eleven. I watch a bit of TV first."}
+  ],
+  "target_phrase_ids": ["daily_routine_001", "daily_routine_004", "daily_routine_005", "daily_routine_012", "daily_routine_015", "daily_routine_013"]
+}

@@ -1,0 +1,313 @@
+{
+  "pack_id": "greetings",
+  "pack_name": "Greetings & People",
+  "level": "A1",
+  "situation": "Meeting people, saying hello and goodbye, introducing yourself",
+  "cover_emoji": "👋",
+  "phrases": [
+    {
+      "id": "greetings_001",
+      "de": "Hallo!",
+      "en": "Hello!",
+      "literal": "Hello!",
+      "usage": "Universal greeting for any time of day, any setting. Slightly more casual than 'Guten Tag' but totally fine everywhere.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Hallo, ich bin Maria.", "en": "Hello, I'm Maria."},
+        {"de": "Hallo! Wie geht's?", "en": "Hello! How are you?"}
+      ],
+      "variations": [
+        {"de": "Hi!", "en": "Hi! (even more casual, used with friends)"}
+      ],
+      "related_ids": ["greetings_002", "greetings_003"],
+      "grammar_note": "",
+      "tags": ["greeting", "basic", "everyday"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_002",
+      "de": "Guten Morgen!",
+      "en": "Good morning!",
+      "literal": "Good morning!",
+      "usage": "Use until around midday. Perfect for shops, the office, or greeting neighbours.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Guten Morgen! Einen Kaffee, bitte.", "en": "Good morning! A coffee, please."},
+        {"de": "Guten Morgen, wie geht es Ihnen?", "en": "Good morning, how are you?"}
+      ],
+      "variations": [
+        {"de": "Morgen!", "en": "Mornin'! (very casual shortening, friends only)"}
+      ],
+      "related_ids": ["greetings_003", "greetings_004"],
+      "grammar_note": "'Guten' is the accusative form of 'gut'. 'Guten Morgen' = accusative because it's short for 'Ich wünsche Ihnen einen guten Morgen'.",
+      "tags": ["greeting", "morning", "polite"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_003",
+      "de": "Guten Tag!",
+      "en": "Good day!",
+      "literal": "Good day!",
+      "usage": "The standard neutral greeting from midday to early evening. Safe in all formal situations.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Guten Tag, kann ich Ihnen helfen?", "en": "Good day, can I help you?"},
+        {"de": "Guten Tag! Ich habe einen Termin.", "en": "Good day! I have an appointment."}
+      ],
+      "variations": [
+        {"de": "Tag!", "en": "Hi there! (very casual shortening)"}
+      ],
+      "related_ids": ["greetings_002", "greetings_004"],
+      "grammar_note": "",
+      "tags": ["greeting", "daytime", "formal"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_004",
+      "de": "Guten Abend!",
+      "en": "Good evening!",
+      "literal": "Good evening!",
+      "usage": "Use from around 6pm onwards. Common when entering a restaurant or arriving at an event.",
+      "register": "neutral/formal",
+      "examples": [
+        {"de": "Guten Abend! Einen Tisch für zwei, bitte.", "en": "Good evening! A table for two, please."},
+        {"de": "Guten Abend zusammen!", "en": "Good evening, everyone!"}
+      ],
+      "variations": [],
+      "related_ids": ["greetings_005"],
+      "grammar_note": "",
+      "tags": ["greeting", "evening"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_005",
+      "de": "Gute Nacht!",
+      "en": "Good night!",
+      "literal": "Good night!",
+      "usage": "Only used when someone is going to sleep — not a general evening goodbye. Say this when leaving someone who's heading to bed.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Gute Nacht! Schlaf gut.", "en": "Good night! Sleep well."},
+        {"de": "Gute Nacht, bis morgen.", "en": "Good night, see you tomorrow."}
+      ],
+      "variations": [
+        {"de": "Schlaf gut!", "en": "Sleep well!"}
+      ],
+      "related_ids": ["greetings_006"],
+      "grammar_note": "",
+      "tags": ["farewell", "night", "sleep"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_006",
+      "de": "Tschüss!",
+      "en": "Bye!",
+      "literal": "Bye!",
+      "usage": "The most common casual goodbye. Fine in shops, cafés, with colleagues. Not for very formal settings.",
+      "register": "casual",
+      "examples": [
+        {"de": "Tschüss, bis morgen!", "en": "Bye, see you tomorrow!"},
+        {"de": "Okay, tschüss!", "en": "Okay, bye!"}
+      ],
+      "variations": [
+        {"de": "Auf Wiedersehen!", "en": "Goodbye! (formal, literally 'until we see again')"},
+        {"de": "Ciao!", "en": "Bye! (very casual, borrowed from Italian)"}
+      ],
+      "related_ids": ["greetings_007"],
+      "grammar_note": "",
+      "tags": ["farewell", "casual", "everyday"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_007",
+      "de": "Bis bald!",
+      "en": "See you soon!",
+      "literal": "Until soon!",
+      "usage": "Use when you expect to see the person again in the near future. A warm, friendly goodbye.",
+      "register": "casual",
+      "examples": [
+        {"de": "Schön, dich zu sehen. Bis bald!", "en": "Nice to see you. See you soon!"},
+        {"de": "Bis bald, mach's gut!", "en": "See you soon, take care!"}
+      ],
+      "variations": [
+        {"de": "Bis später!", "en": "See you later! (same day)"},
+        {"de": "Bis dann!", "en": "Until then! / See you then!"}
+      ],
+      "related_ids": ["greetings_006"],
+      "grammar_note": "'bis' = until. 'Bis bald' = until soon. 'Bis morgen' = until tomorrow.",
+      "tags": ["farewell", "friendly"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_008",
+      "de": "Wie geht es Ihnen?",
+      "en": "How are you? (formal)",
+      "literal": "How goes it to you?",
+      "usage": "Formal 'how are you'. Use with strangers, in shops, at a doctor's office, with older people you don't know well.",
+      "register": "formal",
+      "examples": [
+        {"de": "Guten Morgen! Wie geht es Ihnen?", "en": "Good morning! How are you?"},
+        {"de": "Danke, wie geht es Ihnen?", "en": "Thank you, how are you?"}
+      ],
+      "variations": [
+        {"de": "Wie geht's?", "en": "How's it going? (casual — use with friends)"}
+      ],
+      "related_ids": ["greetings_009"],
+      "grammar_note": "'Ihnen' is the dative of 'Sie' (formal you). 'Wie geht's?' is a contraction of 'Wie geht es dir?' — the casual version.",
+      "tags": ["question", "polite", "formal"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_009",
+      "de": "Mir geht's gut, danke.",
+      "en": "I'm doing well, thank you.",
+      "literal": "To me it goes well, thanks.",
+      "usage": "The standard positive answer to 'Wie geht's?' or 'Wie geht es Ihnen?'. Always follow up by asking back.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Mir geht's gut, danke! Und dir?", "en": "I'm doing well, thank you! And you?"},
+        {"de": "Danke, mir geht's super!", "en": "Thanks, I'm doing great!"}
+      ],
+      "variations": [
+        {"de": "Es geht.", "en": "So-so. / I'm okay. (neutral, not great not bad)"},
+        {"de": "Nicht so gut.", "en": "Not so great."}
+      ],
+      "related_ids": ["greetings_008"],
+      "grammar_note": "'Mir' is the dative of 'ich'. 'Mir geht es gut' = literally 'to me it goes well'. German expresses feelings with dative.",
+      "tags": ["response", "wellbeing"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_010",
+      "de": "Ich heiße Anna.",
+      "en": "My name is Anna.",
+      "literal": "I am called Anna.",
+      "usage": "The most natural way to introduce yourself. Use 'heißen' rather than 'sein' for names in German.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Hallo! Ich heiße Tom. Und du?", "en": "Hello! My name is Tom. And you?"},
+        {"de": "Ich heiße Maria Schmidt.", "en": "My name is Maria Schmidt."}
+      ],
+      "variations": [
+        {"de": "Mein Name ist Anna.", "en": "My name is Anna. (more formal)"},
+        {"de": "Ich bin Anna.", "en": "I'm Anna. (very casual)"}
+      ],
+      "related_ids": ["greetings_011"],
+      "grammar_note": "heißen = to be called. 'Ich heiße' is the 1st person singular. Ask someone else: 'Wie heißt du?' (casual) or 'Wie heißen Sie?' (formal).",
+      "tags": ["introduction", "name"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_011",
+      "de": "Wie heißen Sie?",
+      "en": "What is your name? (formal)",
+      "literal": "How are you called?",
+      "usage": "Ask someone's name formally — doctor's reception, official contexts, meeting colleagues.",
+      "register": "formal",
+      "examples": [
+        {"de": "Entschuldigung, wie heißen Sie?", "en": "Excuse me, what is your name?"},
+        {"de": "Und wie heißen Sie, bitte?", "en": "And what is your name, please?"}
+      ],
+      "variations": [
+        {"de": "Wie heißt du?", "en": "What's your name? (casual, with friends or children)"}
+      ],
+      "related_ids": ["greetings_010"],
+      "grammar_note": "'Sie' (capital S) is the formal 'you'. 'du' is the casual 'you'. Mixing them up is a social error — when in doubt, use 'Sie'.",
+      "tags": ["question", "name", "formal"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_012",
+      "de": "Woher kommen Sie?",
+      "en": "Where are you from? (formal)",
+      "literal": "From where do you come?",
+      "usage": "Ask where someone is from in a formal or neutral context. Very common in first conversations.",
+      "register": "formal/neutral",
+      "examples": [
+        {"de": "Woher kommen Sie? — Ich komme aus England.", "en": "Where are you from? — I'm from England."},
+        {"de": "Woher kommst du? — Aus Australien.", "en": "Where are you from? — From Australia."}
+      ],
+      "variations": [
+        {"de": "Woher kommst du?", "en": "Where are you from? (casual)"}
+      ],
+      "related_ids": ["greetings_013"],
+      "grammar_note": "'woher' = from where. 'kommen' = to come. Note the word order: verb comes second in questions with a question word.",
+      "tags": ["question", "origin", "conversation"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_013",
+      "de": "Ich komme aus England.",
+      "en": "I'm from England.",
+      "literal": "I come from England.",
+      "usage": "Say where you're from. Swap 'England' for your country. No article needed for most countries.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich komme aus den USA.", "en": "I'm from the USA. (note: die USA needs 'den' in dative)"},
+        {"de": "Ich komme aus Australien.", "en": "I'm from Australia."}
+      ],
+      "variations": [
+        {"de": "Ich bin aus England.", "en": "I'm from England. (slightly more casual)"}
+      ],
+      "related_ids": ["greetings_012"],
+      "grammar_note": "Most countries: no article, just 'aus' + country name. Exceptions: die Schweiz → aus der Schweiz; die USA → aus den USA; der Iran → aus dem Iran.",
+      "tags": ["introduction", "origin"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_014",
+      "de": "Freut mich!",
+      "en": "Nice to meet you!",
+      "literal": "It pleases me!",
+      "usage": "The standard thing to say when being introduced to someone. Short, natural, universally appropriate.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das ist meine Kollegin Lisa. — Freut mich!", "en": "This is my colleague Lisa. — Nice to meet you!"},
+        {"de": "Ich heiße Tom. — Freut mich, Tom! Ich bin Sara.", "en": "I'm Tom. — Nice to meet you, Tom! I'm Sara."}
+      ],
+      "variations": [
+        {"de": "Sehr erfreut.", "en": "Very pleased to meet you. (quite formal)"},
+        {"de": "Schön, dich kennenzulernen.", "en": "Nice to get to know you. (casual)"}
+      ],
+      "related_ids": ["greetings_010", "greetings_011"],
+      "grammar_note": "'Freut mich' = literally 'pleases me'. It's short for 'Es freut mich, Sie kennenzulernen'.",
+      "tags": ["introduction", "polite", "social"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "greetings_015",
+      "de": "Entschuldigung!",
+      "en": "Excuse me! / Sorry!",
+      "literal": "Excuse!",
+      "usage": "Works for getting someone's attention AND for apologising. One of the most useful words in German daily life.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Entschuldigung, wo ist der Bahnhof?", "en": "Excuse me, where is the train station?"},
+        {"de": "Entschuldigung! — Kein Problem.", "en": "Sorry! — No problem."}
+      ],
+      "variations": [
+        {"de": "Entschuldige!", "en": "Sorry! (casual, to a friend)"},
+        {"de": "Tut mir leid.", "en": "I'm sorry. (expressing genuine regret)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'Entschuldigung' = the noun 'excuse'. You can also use the verb form: 'Entschuldigen Sie!' (formal) or 'Entschuldige!' (casual).",
+      "tags": ["apology", "attention", "essential"],
+      "level": "A1",
+      "difficulty": 1
+    }
+  ]
+}

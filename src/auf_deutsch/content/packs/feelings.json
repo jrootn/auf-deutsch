@@ -1,0 +1,320 @@
+{
+  "pack_id": "feelings",
+  "pack_name": "How You Feel",
+  "level": "A1",
+  "situation": "Expressing your physical and emotional state, basic feelings and reactions",
+  "cover_emoji": "😊",
+  "phrases": [
+    {
+      "id": "feelings_001",
+      "de": "Ich bin müde.",
+      "en": "I'm tired.",
+      "literal": "I am tired.",
+      "usage": "Say you're tired. One of the first and most needed words in any new language.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin so müde heute.", "en": "I'm so tired today."},
+        {"de": "Ich bin total erschöpft.", "en": "I'm completely exhausted."}
+      ],
+      "variations": [
+        {"de": "Ich bin total müde.", "en": "I'm totally tired."},
+        {"de": "Ich bin erschöpft.", "en": "I'm exhausted."}
+      ],
+      "related_ids": ["feelings_002"],
+      "grammar_note": "",
+      "tags": ["feelings", "tired", "physical state"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_002",
+      "de": "Ich bin hungrig.",
+      "en": "I'm hungry.",
+      "literal": "I am hungry.",
+      "usage": "Say you're hungry. Pair with 'Ich habe Durst' (I'm thirsty).",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin hungrig. Lass uns essen!", "en": "I'm hungry. Let's eat!"},
+        {"de": "Ich habe Hunger.", "en": "I'm hungry. (literally 'I have hunger' — equally common)"}
+      ],
+      "variations": [
+        {"de": "Ich habe Hunger.", "en": "I'm hungry. (very common alternative)"},
+        {"de": "Ich habe Durst.", "en": "I'm thirsty. (literally 'I have thirst')"}
+      ],
+      "related_ids": ["feelings_001"],
+      "grammar_note": "Both 'Ich bin hungrig' and 'Ich habe Hunger' are equally common. The 'haben' construction is also used for Durst (thirst), Angst (fear), Spaß (fun).",
+      "tags": ["hunger", "physical state", "food"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_003",
+      "de": "Mir ist kalt.",
+      "en": "I'm cold.",
+      "literal": "To me is cold.",
+      "usage": "Say you feel cold or hot. Note: German uses 'mir ist' (dative) not 'ich bin' for temperature feelings.",
+      "register": "casual",
+      "examples": [
+        {"de": "Mir ist kalt. Können wir das Fenster schließen?", "en": "I'm cold. Can we close the window?"},
+        {"de": "Mir ist heiß.", "en": "I'm hot."}
+      ],
+      "variations": [
+        {"de": "Mir ist heiß.", "en": "I'm hot."},
+        {"de": "Mir ist warm.", "en": "I'm warm."}
+      ],
+      "related_ids": [],
+      "grammar_note": "KEY PATTERN: Use 'mir ist kalt/heiß/warm' — NOT 'ich bin kalt'. In German, temperature feelings use 'mir ist' (dative). 'Ich bin kalt' sounds odd and can even mean 'I'm cold-hearted'!",
+      "tags": ["temperature", "physical state", "feelings"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "feelings_004",
+      "de": "Ich bin krank.",
+      "en": "I'm ill.",
+      "literal": "I am ill.",
+      "usage": "Say you're sick. Useful at a doctor's, at work, or to explain why you can't make it somewhere.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich bin krank und kann nicht kommen.", "en": "I'm ill and can't come."},
+        {"de": "Ich fühle mich krank.", "en": "I feel ill."}
+      ],
+      "variations": [
+        {"de": "Ich fühle mich nicht gut.", "en": "I don't feel well."},
+        {"de": "Es geht mir nicht gut.", "en": "I'm not doing well / I don't feel well."}
+      ],
+      "related_ids": ["feelings_005"],
+      "grammar_note": "",
+      "tags": ["illness", "health", "important"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_005",
+      "de": "Es geht mir nicht gut.",
+      "en": "I'm not doing well.",
+      "literal": "It goes to me not well.",
+      "usage": "A natural way to say you're unwell — physically or emotionally. Very commonly used.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Wie geht es dir? — Es geht mir nicht so gut.", "en": "How are you? — I'm not doing so well."},
+        {"de": "Geht es dir gut? — Nein, nicht wirklich.", "en": "Are you okay? — No, not really."}
+      ],
+      "variations": [
+        {"de": "Ich fühle mich nicht wohl.", "en": "I don't feel well."},
+        {"de": "Mir geht's schlecht.", "en": "I'm doing badly."}
+      ],
+      "related_ids": ["feelings_004"],
+      "grammar_note": "'mir' is dative (to me). 'Es geht mir gut/schlecht' = things are going well/badly for me. The same pattern as greetings responses.",
+      "tags": ["health", "wellbeing", "honest response"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_006",
+      "de": "Ich bin glücklich.",
+      "en": "I'm happy.",
+      "literal": "I am happy.",
+      "usage": "Express happiness. 'glücklich' covers both happy and lucky in German.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin so glücklich!", "en": "I'm so happy!"},
+        {"de": "Das macht mich glücklich.", "en": "That makes me happy."}
+      ],
+      "variations": [
+        {"de": "Ich freue mich!", "en": "I'm pleased/happy! (in the moment)"},
+        {"de": "Ich bin zufrieden.", "en": "I'm content/satisfied."}
+      ],
+      "related_ids": ["feelings_010"],
+      "grammar_note": "glücklich = happy AND lucky (same word). Context makes it clear. 'Ich habe Glück' = I'm lucky.",
+      "tags": ["happiness", "positive", "feelings"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_007",
+      "de": "Ich bin traurig.",
+      "en": "I'm sad.",
+      "literal": "I am sad.",
+      "usage": "Say you're feeling sad. Germans appreciate emotional honesty — no need to always say everything is fine.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin ein bisschen traurig.", "en": "I'm a little sad."},
+        {"de": "Das macht mich traurig.", "en": "That makes me sad."}
+      ],
+      "variations": [
+        {"de": "Mir ist nicht gut.", "en": "I'm not feeling good."}
+      ],
+      "related_ids": ["feelings_006"],
+      "grammar_note": "",
+      "tags": ["sadness", "feelings", "emotional"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_008",
+      "de": "Ich bin gestresst.",
+      "en": "I'm stressed.",
+      "literal": "I am stressed.",
+      "usage": "A very commonly used word in modern German. Borrowed from English stress.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin gerade sehr gestresst.", "en": "I'm very stressed right now."},
+        {"de": "Die Arbeit macht mich gestresst.", "en": "Work is stressing me out."}
+      ],
+      "variations": [
+        {"de": "Ich stehe unter Stress.", "en": "I'm under stress."}
+      ],
+      "related_ids": ["feelings_001"],
+      "grammar_note": "'gestresst' is an adjective formed from the verb 'stressen' (to stress). Common pattern: gearbeitet, gelernt, gestresst.",
+      "tags": ["stress", "modern", "work"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_009",
+      "de": "Ich bin aufgeregt.",
+      "en": "I'm excited / nervous.",
+      "literal": "I am stirred-up.",
+      "usage": "Can mean excited or nervous — context makes it clear. Often used positively before events.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich bin so aufgeregt vor dem Konzert!", "en": "I'm so excited before the concert!"},
+        {"de": "Ich bin aufgeregt wegen des Vorstellungsgesprächs.", "en": "I'm nervous because of the job interview."}
+      ],
+      "variations": [
+        {"de": "Ich bin nervös.", "en": "I'm nervous. (more specifically nervous, not excited)"}
+      ],
+      "related_ids": ["feelings_010"],
+      "grammar_note": "'aufgeregt' = literally 'stirred up'. Can be positive (excited) or negative (anxious). Say 'positiv aufgeregt' for clearly positive excitement.",
+      "tags": ["excitement", "nervousness", "events"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "feelings_010",
+      "de": "Ich freue mich!",
+      "en": "I'm pleased! / I'm looking forward to it!",
+      "literal": "I joy myself!",
+      "usage": "Express in-the-moment happiness or anticipation. Very warm and natural phrase.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich freue mich auf das Wochenende!", "en": "I'm looking forward to the weekend!"},
+        {"de": "Ich freue mich, dich zu sehen!", "en": "I'm pleased to see you!"}
+      ],
+      "variations": [
+        {"de": "Das freut mich!", "en": "That pleases me! / I'm glad about that!"}
+      ],
+      "related_ids": ["feelings_006"],
+      "grammar_note": "freuen = to please/joy. 'sich freuen' (reflexive) = to be pleased/happy. 'sich freuen auf + accusative' = to look forward to something.",
+      "tags": ["happiness", "anticipation", "positive"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "feelings_011",
+      "de": "Das macht mir Spaß.",
+      "en": "I enjoy that. / That's fun.",
+      "literal": "That makes to-me fun.",
+      "usage": "Say you enjoy something. Very natural and commonly used.",
+      "register": "casual",
+      "examples": [
+        {"de": "Deutsch lernen macht mir Spaß!", "en": "Learning German is fun for me!"},
+        {"de": "Das macht keinen Spaß.", "en": "That's no fun. / I don't enjoy that."}
+      ],
+      "variations": [
+        {"de": "Ich mag das.", "en": "I like that."},
+        {"de": "Das ist schön.", "en": "That's nice."}
+      ],
+      "related_ids": ["feelings_010"],
+      "grammar_note": "Spaß machen = to be fun/enjoyable. 'mir' is dative (to me). 'Das macht mir Spaß' = that makes fun to me = I enjoy that.",
+      "tags": ["enjoyment", "fun", "positive"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "feelings_012",
+      "de": "Ich langweile mich.",
+      "en": "I'm bored.",
+      "literal": "I bore myself.",
+      "usage": "Say you're bored. Reflexive verb — you're boring yourself, essentially.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich langweile mich total.", "en": "I'm totally bored."},
+        {"de": "Der Film ist so langweilig.", "en": "The film is so boring."}
+      ],
+      "variations": [
+        {"de": "Das ist langweilig.", "en": "That's boring."},
+        {"de": "Mir ist langweilig.", "en": "I'm bored. (equally common alternative)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "langweilen = to bore. 'sich langweilen' = to be bored (reflexive). Adjective: langweilig = boring.",
+      "tags": ["boredom", "feelings", "casual"],
+      "level": "A1",
+      "difficulty": 2
+    },
+    {
+      "id": "feelings_013",
+      "de": "Ich habe Angst.",
+      "en": "I'm scared. / I'm afraid.",
+      "literal": "I have fear.",
+      "usage": "Express fear or worry. 'Angst' is borrowed into English — and this is where it comes from.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich habe Angst vor Hunden.", "en": "I'm afraid of dogs."},
+        {"de": "Keine Angst!", "en": "Don't be afraid! / No fear!"}
+      ],
+      "variations": [
+        {"de": "Das macht mir Angst.", "en": "That scares me."},
+        {"de": "Keine Angst!", "en": "Don't worry!"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'Angst haben' = to be afraid (literally 'to have fear'). 'Angst vor etwas haben' = to be afraid of something. Angst vor + dative.",
+      "tags": ["fear", "worry", "feelings"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_014",
+      "de": "Tut mir leid.",
+      "en": "I'm sorry.",
+      "literal": "Does me harm.",
+      "usage": "Apologise genuinely. More heartfelt than 'Entschuldigung'. Use when you feel real regret.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das tut mir wirklich leid.", "en": "I'm really sorry about that."},
+        {"de": "Tut mir leid, das war mein Fehler.", "en": "I'm sorry, that was my mistake."}
+      ],
+      "variations": [
+        {"de": "Das tut mir leid.", "en": "I'm sorry about that."},
+        {"de": "Entschuldigung.", "en": "Sorry / Excuse me. (less heartfelt, more of a quick apology)"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'tut' = does (from 'tun'). 'mir' = to me (dative). 'leid' = harm/sorrow. 'Das tut mir leid' = that causes me sorrow.",
+      "tags": ["apology", "regret", "important"],
+      "level": "A1",
+      "difficulty": 1
+    },
+    {
+      "id": "feelings_015",
+      "de": "Ich fühle mich gut.",
+      "en": "I feel good.",
+      "literal": "I feel myself good.",
+      "usage": "A positive, complete way to say you feel well. More emphatic than just 'Mir geht's gut'.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich fühle mich heute wirklich gut.", "en": "I really feel good today."},
+        {"de": "Wie fühlst du dich? — Ich fühle mich gut, danke.", "en": "How do you feel? — I feel good, thank you."}
+      ],
+      "variations": [
+        {"de": "Mir geht's gut.", "en": "I'm doing well."},
+        {"de": "Ich fühle mich nicht gut.", "en": "I don't feel well."}
+      ],
+      "related_ids": ["feelings_005"],
+      "grammar_note": "fühlen = to feel. 'sich fühlen' = to feel (reflexive, about your own state). 'Ich fühle mich gut/schlecht/krank' = I feel good/bad/ill.",
+      "tags": ["wellbeing", "positive", "health"],
+      "level": "A1",
+      "difficulty": 1
+    }
+  ]
+}

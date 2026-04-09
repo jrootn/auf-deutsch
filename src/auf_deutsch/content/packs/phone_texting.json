@@ -1,0 +1,419 @@
+{
+  "pack_id": "phone_texting",
+  "pack_name": "Phone & Texting",
+  "level": "A2",
+  "situation": "Making and receiving phone calls, leaving messages, texting a friend or colleague",
+  "cover_emoji": "📱",
+  "phrases": [
+    {
+      "id": "phone_texting_001",
+      "de": "Hallo, hier ist Anna Müller.",
+      "en": "Hello, this is Anna Müller.",
+      "literal": "Hello, here is Anna Müller.",
+      "usage": "How Germans answer or open a phone call. They say 'hier ist' (here is) not 'I am'. Always give your name on the phone.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Müller. — (standard one-word answer, very common in Germany)", "en": "Müller. — (just surname, the traditional German phone greeting)"},
+        {"de": "Hallo, hier ist Klaus vom Kundendienst.", "en": "Hello, this is Klaus from customer service."}
+      ],
+      "variations": [
+        {"de": "Müller.", "en": "Müller. (just the surname — traditional, still very common in German offices)"},
+        {"de": "Guten Tag, hier spricht Anna Müller.", "en": "Good day, Anna Müller speaking."}
+      ],
+      "related_ids": ["phone_texting_002"],
+      "grammar_note": "Germans traditionally answer the phone with just their surname, or 'Hier ist/spricht [name]'. Unlike English 'Hello?', answering with just 'Hallo?' is considered less professional.",
+      "tags": ["phone", "introduction", "essential"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_002",
+      "de": "Könnten Sie mich zurückrufen?",
+      "en": "Could you call me back?",
+      "literal": "Could you me call-back?",
+      "usage": "Ask to be called back. 'könnten' is more polite than 'können'.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Ich bin gerade unterwegs — könnten Sie mich um drei Uhr zurückrufen?", "en": "I'm out and about — could you call me back at three o'clock?"},
+        {"de": "Ruf mich bitte zurück!", "en": "Please call me back! (casual imperative)"}
+      ],
+      "variations": [
+        {"de": "Ruf mich zurück.", "en": "Call me back. (casual)"},
+        {"de": "Können Sie mich zurückrufen?", "en": "Can you call me back?"}
+      ],
+      "related_ids": ["phone_texting_001", "phone_texting_004"],
+      "grammar_note": "zurückrufen = to call back (separable: 'rufe zurück'). 'könnten Sie' = could you (Konjunktiv II, polite). 'Ruf zurück' = imperative for 'du'.",
+      "tags": ["callback", "phone", "request"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_003",
+      "de": "Der Anschluss ist leider besetzt.",
+      "en": "The line is unfortunately busy.",
+      "literal": "The connection is unfortunately occupied.",
+      "usage": "What you hear when a line is engaged — important to recognise from an automated message.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Leider ist der Anschluss gerade besetzt.", "en": "Unfortunately the line is busy right now."},
+        {"de": "Ich habe es mehrmals versucht, aber es ist immer besetzt.", "en": "I've tried several times, but it's always busy."}
+      ],
+      "variations": [
+        {"de": "Es ist besetzt.", "en": "It's busy."}
+      ],
+      "related_ids": ["phone_texting_004"],
+      "grammar_note": "'Anschluss' = connection/line (der Anschluss). 'besetzt' = occupied/busy (same word as for a seat: 'Der Platz ist besetzt'). You'll hear this in automated German phone messages.",
+      "tags": ["phone", "busy", "recognise"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_004",
+      "de": "Ich rufe später nochmal an.",
+      "en": "I'll call again later.",
+      "literal": "I call later again on.",
+      "usage": "Leave a conversation note when you can't reach someone. Natural and common.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Okay, ich rufe in einer Stunde nochmal an.", "en": "Okay, I'll call again in an hour."},
+        {"de": "Versuchen Sie es später noch einmal.", "en": "Try again later."}
+      ],
+      "variations": [
+        {"de": "Ich versuche es später noch einmal.", "en": "I'll try again later."}
+      ],
+      "related_ids": ["phone_texting_003"],
+      "grammar_note": "anrufen = to call (separable: 'rufe...an'). 'nochmal' = once more (colloquial contraction of 'noch einmal'). 'später' = later.",
+      "tags": ["phone", "callback", "common"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_005",
+      "de": "Kann ich eine Nachricht hinterlassen?",
+      "en": "Can I leave a message?",
+      "literal": "Can I a message leave-behind?",
+      "usage": "Ask to leave a message when the person isn't available. Standard phone etiquette.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Kann ich bitte eine Nachricht für Herrn Schmidt hinterlassen?", "en": "Can I please leave a message for Mr Schmidt?"},
+        {"de": "Ich hinterlasse kurz eine Nachricht auf der Mailbox.", "en": "I'll quickly leave a message on the voicemail."}
+      ],
+      "variations": [
+        {"de": "Können Sie ihm ausrichten, dass ich angerufen habe?", "en": "Can you let him know that I called?"}
+      ],
+      "related_ids": ["phone_texting_001"],
+      "grammar_note": "hinterlassen = to leave behind (inseparable: 'hinterlasse'). 'eine Nachricht hinterlassen' = to leave a message. 'ausrichten' = to relay a message (separable: 'richtet aus').",
+      "tags": ["voicemail", "message", "phone etiquette"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "phone_texting_006",
+      "de": "Ich habe Sie leider nicht gut verstanden.",
+      "en": "I'm afraid I didn't understand you well.",
+      "literal": "I have you unfortunately not well understood.",
+      "usage": "Say you couldn't hear or understand properly on the phone. Polite and direct.",
+      "register": "polite/neutral",
+      "examples": [
+        {"de": "Könnten Sie das wiederholen? Ich habe Sie nicht gut verstanden.", "en": "Could you repeat that? I didn't understand you well."},
+        {"de": "Die Verbindung ist schlecht — ich verstehe Sie kaum.", "en": "The connection is poor — I can barely understand you."}
+      ],
+      "variations": [
+        {"de": "Ich verstehe Sie nicht — können Sie lauter sprechen?", "en": "I can't understand you — can you speak louder?"}
+      ],
+      "related_ids": ["phone_texting_011", "phone_texting_007"],
+      "grammar_note": "Perfect tense: 'habe verstanden' = have understood / understood. 'Sie' (accusative) = you (formal). 'gut/schlecht verstehen' = to understand well/poorly.",
+      "tags": ["understanding", "phone", "clarity"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_007",
+      "de": "Könnten Sie das bitte buchstabieren?",
+      "en": "Could you please spell that?",
+      "literal": "Could you that please spell?",
+      "usage": "Ask for spelling on the phone — especially for names and addresses. Germans often use city names for letters (A wie Anton, B wie Berlin).",
+      "register": "polite",
+      "examples": [
+        {"de": "Könnten Sie Ihren Namen buchstabieren?", "en": "Could you spell your name?"},
+        {"de": "Das buchstabiere ich: M-Ü-L-L-E-R.", "en": "I'll spell that: M-Ü-L-L-E-R."}
+      ],
+      "variations": [
+        {"de": "Wie schreibt man das?", "en": "How do you write that?"}
+      ],
+      "related_ids": ["phone_texting_006"],
+      "grammar_note": "buchstabieren = to spell (letter by letter). Germans use city names as a phonetic alphabet: A wie Anton, B wie Berta, C wie Cäsar... useful to know.",
+      "tags": ["spelling", "phone", "practical"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "phone_texting_008",
+      "de": "Ich bin gerade nicht erreichbar.",
+      "en": "I'm not reachable right now.",
+      "literal": "I am just now not reachable.",
+      "usage": "Voicemail greeting or text explanation. 'erreichbar' = reachable — a very common word in German communication.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich bin im Meeting und nicht erreichbar.", "en": "I'm in a meeting and not reachable."},
+        {"de": "Hinterlassen Sie eine Nachricht — ich melde mich.", "en": "Leave a message — I'll get back to you."}
+      ],
+      "variations": [
+        {"de": "Ich bin im Moment nicht verfügbar.", "en": "I'm not available at the moment."}
+      ],
+      "related_ids": ["phone_texting_005", "phone_texting_016"],
+      "grammar_note": "erreichbar = reachable (from erreichen = to reach). 'nicht erreichbar' is what you hear on German voicemails: 'Der Teilnehmer ist zur Zeit nicht erreichbar' = The subscriber is not currently reachable.",
+      "tags": ["voicemail", "unavailable", "common"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_009",
+      "de": "Schreib mir kurz!",
+      "en": "Drop me a quick message!",
+      "literal": "Write me briefly!",
+      "usage": "Casual text/WhatsApp request. 'kurz' = briefly — implies just a quick note, not an essay.",
+      "register": "casual",
+      "examples": [
+        {"de": "Schreib mir kurz, wenn du da bist!", "en": "Drop me a message when you get there!"},
+        {"de": "Schreib mir einfach — ich antworte dann.", "en": "Just message me — I'll reply then."}
+      ],
+      "variations": [
+        {"de": "Schick mir eine Nachricht.", "en": "Send me a message."},
+        {"de": "Meld dich!", "en": "Get in touch! / Let me hear from you!"}
+      ],
+      "related_ids": ["phone_texting_010"],
+      "grammar_note": "schreiben = to write. Imperative (casual): 'schreib!'. 'mir' = to me (dative). 'kurz' as an adverb = briefly. In WhatsApp culture, 'schreib mir' = drop me a message.",
+      "tags": ["texting", "casual", "WhatsApp"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_010",
+      "de": "Ich melde mich!",
+      "en": "I'll get back to you!",
+      "literal": "I report myself!",
+      "usage": "Promise to be in touch. One of the most common phrases in German informal communication.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich schaue im Kalender und melde mich.", "en": "I'll check the calendar and get back to you."},
+        {"de": "Ich melde mich morgen früh.", "en": "I'll get back to you tomorrow morning."}
+      ],
+      "variations": [
+        {"de": "Ich komme auf dich zurück.", "en": "I'll come back to you on that. (more formal)"},
+        {"de": "Ich gebe Bescheid.", "en": "I'll let you know."}
+      ],
+      "related_ids": ["phone_texting_009"],
+      "grammar_note": "sich melden = to get in touch / report in (reflexive). 'Ich melde mich' = I'll be in touch. Very flexible — works for phone, text, email. 'Bescheid geben' = to inform/let know (separable).",
+      "tags": ["promise", "follow-up", "casual"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_011",
+      "de": "Die Verbindung ist leider sehr schlecht.",
+      "en": "The connection is unfortunately very poor.",
+      "literal": "The connection is unfortunately very bad.",
+      "usage": "Explain a bad connection on a call. Useful to say before the call drops completely.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich höre Sie kaum — die Verbindung ist sehr schlecht.", "en": "I can barely hear you — the connection is very poor."},
+        {"de": "Können wir auflegen und nochmal versuchen?", "en": "Can we hang up and try again?"}
+      ],
+      "variations": [
+        {"de": "Sie brechen immer weg.", "en": "You keep breaking up."},
+        {"de": "Ich kann Sie kaum hören.", "en": "I can barely hear you."}
+      ],
+      "related_ids": ["phone_texting_006"],
+      "grammar_note": "die Verbindung = the connection (feminine). schlecht = poor/bad. 'kaum' = barely/hardly. 'auflegen' = to hang up (separable: 'lege auf').",
+      "tags": ["bad connection", "phone", "practical"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_012",
+      "de": "Klingt gut! Bin dabei.",
+      "en": "Sounds good! I'm in.",
+      "literal": "Sounds good! Am there-by.",
+      "usage": "Quick agreement via text. 'Bin dabei' = I'm in / count me in. Very common in group chats.",
+      "register": "casual",
+      "examples": [
+        {"de": "Klingt super! Wann genau?", "en": "Sounds great! When exactly?"},
+        {"de": "Ich bin dabei!", "en": "I'm in! / Count me in!"}
+      ],
+      "variations": [
+        {"de": "Passt mir!", "en": "Works for me!"},
+        {"de": "Alles klar, bin dabei!", "en": "All good, I'm in!"}
+      ],
+      "related_ids": ["phone_texting_017"],
+      "grammar_note": "klingen = to sound (klingt = sounds). 'dabei sein' = to be part of something / to be in. 'Ich bin dabei' = I'm in. Very casual — subjects are often dropped in texts.",
+      "tags": ["agreement", "texting", "casual"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_013",
+      "de": "Passt das für dich?",
+      "en": "Does that work for you?",
+      "literal": "Fits that for you?",
+      "usage": "Check if a proposed time or plan suits the other person. Core planning phrase in texts and calls.",
+      "register": "casual",
+      "examples": [
+        {"de": "Samstag um drei — passt das?", "en": "Saturday at three — does that work?"},
+        {"de": "Passt es dir am Freitag?", "en": "Does Friday work for you?"}
+      ],
+      "variations": [
+        {"de": "Geht das für dich?", "en": "Does that work for you? (more casual)"}
+      ],
+      "related_ids": ["phone_texting_012"],
+      "grammar_note": "passen = to suit/fit (for schedules). 'Passt es dir?' = Does it suit you? (dir = dative casual 'you'). A texting staple when coordinating plans.",
+      "tags": ["planning", "texting", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_014",
+      "de": "Ich bin in fünf Minuten da.",
+      "en": "I'll be there in five minutes.",
+      "literal": "I am in five minutes there.",
+      "usage": "The classic 'I'm almost there' text. Works every time.",
+      "register": "casual",
+      "examples": [
+        {"de": "Bin gleich da — noch zwei Minuten!", "en": "Almost there — two more minutes!"},
+        {"de": "Ich komme in zehn Minuten an.", "en": "I'll arrive in ten minutes."}
+      ],
+      "variations": [
+        {"de": "Bin gleich da!", "en": "Be right there!"},
+        {"de": "Ich bin auf dem Weg.", "en": "I'm on my way."}
+      ],
+      "related_ids": [],
+      "grammar_note": "'da sein' = to be there. 'Ich bin da' = I'm here. 'in fünf Minuten' = in five minutes (time expression with 'in' + dative). In texts, subject often dropped: 'Bin gleich da!'",
+      "tags": ["arrival", "texting", "running late"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_015",
+      "de": "Das geht leider gerade nicht.",
+      "en": "That unfortunately doesn't work right now.",
+      "literal": "That goes unfortunately just-now not.",
+      "usage": "Quick decline via text. 'gerade' = right now. Implies it might work another time.",
+      "register": "casual",
+      "examples": [
+        {"de": "Morgen leider nicht — ich arbeite.", "en": "Unfortunately not tomorrow — I'm working."},
+        {"de": "Das geht gerade nicht, aber vielleicht nächste Woche?", "en": "That doesn't work right now, but maybe next week?"}
+      ],
+      "variations": [
+        {"de": "Klappt leider nicht.", "en": "Unfortunately doesn't work out."},
+        {"de": "Tut mir leid, geht nicht.", "en": "Sorry, can't make it."}
+      ],
+      "related_ids": ["phone_texting_013"],
+      "grammar_note": "'gehen' = to work/be possible (colloquial). 'Das geht' = that works. 'Das geht nicht' = that doesn't work. 'gerade' = right now (adds the 'at this moment' nuance).",
+      "tags": ["decline", "texting", "casual"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_016",
+      "de": "Wann bist du wieder erreichbar?",
+      "en": "When are you reachable again?",
+      "literal": "When are you again reachable?",
+      "usage": "Ask when someone will be available. 'erreichbar' covers phone, text, email — any contact method.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Ich bin ab drei Uhr wieder erreichbar.", "en": "I'll be reachable again from three o'clock."},
+        {"de": "Wann sind Sie wieder im Büro?", "en": "When are you in the office again? (formal)"}
+      ],
+      "variations": [
+        {"de": "Wann hast du wieder Zeit?", "en": "When do you have time again?"}
+      ],
+      "related_ids": ["phone_texting_008"],
+      "grammar_note": "'wieder' = again. 'ab drei Uhr' = from three o'clock (ab = from, for time). 'erreichbar' = reachable (adjective from 'erreichen' = to reach).",
+      "tags": ["availability", "phone", "question"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_017",
+      "de": "Können wir kurz telefonieren?",
+      "en": "Can we have a quick call?",
+      "literal": "Can we briefly telephone?",
+      "usage": "Propose a quick phone call. 'kurz' is key — signals it won't take long.",
+      "register": "casual/neutral",
+      "examples": [
+        {"de": "Das erkläre ich lieber am Telefon — können wir kurz telefonieren?", "en": "I'd rather explain it on the phone — can we have a quick call?"},
+        {"de": "Lass uns kurz telefonieren, das geht schneller.", "en": "Let's have a quick call, it's faster."}
+      ],
+      "variations": [
+        {"de": "Ich rufe dich kurz an.", "en": "I'll give you a quick call."}
+      ],
+      "related_ids": ["phone_texting_002"],
+      "grammar_note": "telefonieren = to telephone/have a phone call (intransitive — you don't 'telephone someone', you 'telephone with someone': 'mit jemandem telefonieren'). 'kurz' = briefly/quickly.",
+      "tags": ["phone call", "suggestion", "quick"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_018",
+      "de": "Ich schicke dir den Link.",
+      "en": "I'll send you the link.",
+      "literal": "I send you the link.",
+      "usage": "Very common in digital communication. Works for links, files, photos — anything shared digitally.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich schicke dir die Adresse per WhatsApp.", "en": "I'll send you the address via WhatsApp."},
+        {"de": "Kannst du mir das Foto schicken?", "en": "Can you send me the photo?"}
+      ],
+      "variations": [
+        {"de": "Ich leite dir das weiter.", "en": "I'll forward that to you."},
+        {"de": "Check mal dein Handy.", "en": "Check your phone. (check = borrowed English, very common)"}
+      ],
+      "related_ids": ["phone_texting_009"],
+      "grammar_note": "'dir' = to you (dative casual). 'mir' = to me. 'schicken' = to send. Pattern: 'Ich schicke [person dative] [thing accusative]' = I send [person] [thing].",
+      "tags": ["sharing", "digital", "texting"],
+      "level": "A2",
+      "difficulty": 1
+    },
+    {
+      "id": "phone_texting_019",
+      "de": "Du bist nicht rangegangen.",
+      "en": "You didn't pick up.",
+      "literal": "You are not gone-to-it.",
+      "usage": "Explain why you texted instead of called. Very colloquial but essential for everyday conversation.",
+      "register": "casual",
+      "examples": [
+        {"de": "Ich habe dreimal angerufen, aber du bist nicht rangegangen.", "en": "I called three times, but you didn't pick up."},
+        {"de": "Geh ran, wenn ich anrufe!", "en": "Pick up when I call!"}
+      ],
+      "variations": [
+        {"de": "Du hast nicht abgenommen.", "en": "You didn't pick up. (slightly more standard)"}
+      ],
+      "related_ids": ["phone_texting_004"],
+      "grammar_note": "rangehen = to pick up the phone (very colloquial, separable). Standard: 'abnehmen' (separable: 'nimmt ab'). 'Geh ran' = pick up (imperative of rangehen). These are key everyday words.",
+      "tags": ["missed call", "casual", "everyday"],
+      "level": "A2",
+      "difficulty": 2
+    },
+    {
+      "id": "phone_texting_020",
+      "de": "Alles klar, bis dann!",
+      "en": "All good, speak soon! / See you then!",
+      "literal": "Everything clear, until then!",
+      "usage": "Universal sign-off for a phone call or text exchange. Warm, casual, extremely common.",
+      "register": "casual",
+      "examples": [
+        {"de": "Okay, ich freue mich! Alles klar, bis dann!", "en": "Okay, I'm looking forward to it! All good, see you then!"},
+        {"de": "Alles klar! Ich melde mich.", "en": "All good! I'll be in touch."}
+      ],
+      "variations": [
+        {"de": "Bis dann!", "en": "Until then! / Speak later!"},
+        {"de": "Okay, tschüss!", "en": "Okay, bye!"}
+      ],
+      "related_ids": [],
+      "grammar_note": "'Alles klar' = literally 'everything clear' = all sorted / understood. One of the most versatile casual phrases in German. Works as agreement, confirmation, or farewell.",
+      "tags": ["farewell", "texting", "phone"],
+      "level": "A2",
+      "difficulty": 1
+    }
+  ]
+}

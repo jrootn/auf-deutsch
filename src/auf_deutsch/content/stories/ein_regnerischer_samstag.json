@@ -1,0 +1,69 @@
+{
+  "story_id": "ein_regnerischer_samstag",
+  "title_de": "Ein regnerischer Samstag",
+  "title_en": "A Rainy Saturday",
+  "level": "A1",
+  "pack_ids": ["weather_basics", "hobbies_leisure", "clothes_basics"],
+  "situation": "Lea and Karim have weekend plans, but the weather changes them.",
+  "cover_emoji": "🌧️",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Am Samstag wollen Lea und Karim eigentlich in den Park gehen. Am Morgen schaut Lea aber aus dem Fenster und sagt: \"Es regnet.\" Karim lacht und schaut auf sein Handy. Die Wetter-App sagt auch, dass es den ganzen Vormittag bewölkt bleibt.",
+      "en": "On Saturday Lea and Karim actually want to go to the park. But in the morning Lea looks out of the window and says: 'It is raining.' Karim laughs and looks at his phone. The weather app also says that it will stay cloudy all morning.",
+      "highlighted_phrases": [
+        {"phrase_id": "weather_basics_002", "de": "Es regnet."},
+        {"phrase_id": "weather_basics_007", "de": "bewölkt"}
+      ]
+    },
+    {
+      "de": "Lea fragt: \"Sollen wir trotzdem spazieren gehen?\" Karim schüttelt den Kopf. \"Lieber nicht. Es ist auch kalt und windig.\" Lea zieht ihre Jacke an und sagt: \"Dann bleiben wir zuerst zu Hause.\"",
+      "en": "Lea asks: 'Should we go for a walk anyway?' Karim shakes his head. 'Better not. It is also cold and windy.' Lea puts on her jacket and says: 'Then we will stay at home first.'",
+      "highlighted_phrases": [
+        {"phrase_id": "hobbies_leisure_003", "de": "spazieren gehen"},
+        {"phrase_id": "weather_basics_005", "de": "kalt"},
+        {"phrase_id": "weather_basics_006", "de": "windig"},
+        {"phrase_id": "clothes_basics_002", "de": "Jacke"}
+      ]
+    },
+    {
+      "de": "Zu Hause machen sie Tee und hören Musik. Lea liest ein Buch auf dem Sofa, und Karim schreibt später noch zwei Nachrichten an Freunde. Am Nachmittag hört der Regen auf, und die Sonne kommt kurz heraus.",
+      "en": "At home they make tea and listen to music. Lea reads a book on the sofa, and later Karim still writes two messages to friends. In the afternoon the rain stops, and the sun comes out briefly.",
+      "highlighted_phrases": [
+        {"phrase_id": "hobbies_leisure_002", "de": "hören Musik"},
+        {"phrase_id": "hobbies_leisure_001", "de": "liest"}
+      ]
+    },
+    {
+      "de": "Jetzt wollen beide doch noch raus. Lea sagt: \"Super, jetzt ist es sonnig.\" Karim nickt. \"Dann gehen wir wenigstens noch kurz in die Stadt.\" Aus einem langen grauen Morgen wird am Ende doch noch ein guter Samstag.",
+      "en": "Now both of them do want to go out after all. Lea says: 'Great, now it is sunny.' Karim nods. 'Then at least we will still go briefly into town.' In the end, a long grey morning still turns into a good Saturday.",
+      "highlighted_phrases": [
+        {"phrase_id": "weather_basics_001", "de": "sonnig"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "die Wetter-App", "en": "weather app", "note": "A very common modern compound in daily life."},
+    {"de": "raus", "en": "out / outside", "note": "Spoken shortcut for heraus or hinaus depending on context."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Warum gehen Lea und Karim am Morgen nicht in den Park?",
+      "question_en": "Why do Lea and Karim not go to the park in the morning?",
+      "answer_de": "Weil es regnet, kalt und windig ist.",
+      "answer_en": "Because it is raining, cold, and windy."
+    },
+    {
+      "question_de": "Was machen sie zuerst zu Hause?",
+      "question_en": "What do they do first at home?",
+      "answer_de": "Sie machen Tee, hören Musik und Lea liest ein Buch.",
+      "answer_en": "They make tea, listen to music, and Lea reads a book."
+    },
+    {
+      "question_de": "Was passiert am Nachmittag?",
+      "question_en": "What happens in the afternoon?",
+      "answer_de": "Der Regen hört auf, die Sonne kommt heraus, und sie gehen doch noch raus.",
+      "answer_en": "The rain stops, the sun comes out, and they still go out."
+    }
+  ]
+}

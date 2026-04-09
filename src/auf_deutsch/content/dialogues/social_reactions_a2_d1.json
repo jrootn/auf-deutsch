@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "social_reactions_a2_d1",
+  "pack_id": "social_reactions_a2",
+  "title": "Finding a time that works",
+  "situation": "Two friends react to different timing ideas and try to find a compromise.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Lena", "de": "Treffen wir uns morgen schon um fünf?", "en": "Shall we meet tomorrow already at five?"},
+    {"speaker": "Du", "de": "Eigentlich schon, aber um fünf passt es mir nicht so gut.", "en": "Actually yes, but five does not work so well for me."},
+    {"speaker": "Lena", "de": "Okay. Um sieben dann?", "en": "Okay. Then at seven?"},
+    {"speaker": "Du", "de": "Sieben passt mir gut. Ich habe nichts dagegen.", "en": "Seven works well for me. I do not mind."},
+    {"speaker": "Lena", "de": "Genau, dann machen wir das so.", "en": "Exactly, then let's do it like that."},
+    {"speaker": "Du", "de": "Super. Wenn doch etwas dazwischenkommt, finden wir einen Kompromiss.", "en": "Great. If something comes up after all, we will find a compromise."}
+  ],
+  "target_phrase_ids": [
+    "social_reactions_a2_002",
+    "social_reactions_a2_003",
+    "social_reactions_a2_007",
+    "social_reactions_a2_008",
+    "social_reactions_a2_009",
+    "social_reactions_a2_010"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dialogue_id": "cooking_basics_d1",
+  "pack_id": "cooking_basics",
+  "title": "In a cooking class",
+  "situation": "You are in a beginner cooking class and follow the teacher's instructions.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Lehrerin", "de": "Zuerst schneiden wir die Tomaten.", "en": "First we cut the tomatoes."},
+    {"speaker": "Du", "de": "Okay. Wir brauchen eine Pfanne, oder?", "en": "Okay. We need a pan, right?"},
+    {"speaker": "Lehrerin", "de": "Ja, genau. Dann lass das zehn Minuten kochen.", "en": "Yes, exactly. Then let that cook for ten minutes."},
+    {"speaker": "Du", "de": "Kannst du das Rezept wiederholen?", "en": "Can you repeat the recipe?"},
+    {"speaker": "Lehrerin", "de": "Klar. Danach würzen wir alles mit Salz und Pfeffer.", "en": "Sure. After that we season everything with salt and pepper."}
+  ],
+  "target_phrase_ids": ["cooking_basics_002", "cooking_basics_009", "cooking_basics_007", "cooking_basics_008", "cooking_basics_006"]
+}

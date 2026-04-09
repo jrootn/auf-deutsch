@@ -1,0 +1,48 @@
+{
+  "exercise_id": "a2_radio_event",
+  "title": "Short Radio Event Info",
+  "level": "A2",
+  "cover_emoji": "📻",
+  "situation": "A short radio segment recommends a city event and mentions times, tickets, and weather.",
+  "focus": "radio-style listening, event info, practical details",
+  "estimated_minutes": 7,
+  "recommended_order": 150,
+  "related_pack_ids": ["making_plans", "opinions", "hobbies_leisure"],
+  "tips": [
+    "Radio language at A2 often gives the main recommendation first, then details like time or price.",
+    "Catch where the event is, when it starts, and whether tickets are still available.",
+    "Do not worry if one adjective is unclear; the practical facts matter more."
+  ],
+  "lines": [
+    {"speaker": "Radio", "de": "Am Samstag findet im Stadtpark ein kleines Sommerfestival mit Musik, Essen und Workshops statt.", "en": "On Saturday a small summer festival with music, food, and workshops takes place in the city park."},
+    {"speaker": "Radio", "de": "Das Programm beginnt um zwölf Uhr mittags und dauert bis ungefähr achtzehn Uhr.", "en": "The programme begins at midday and lasts until about six o'clock."},
+    {"speaker": "Radio", "de": "Einige Workshops sind schon ausgebucht, aber für das Abendkonzert gibt es noch Karten.", "en": "Some workshops are already fully booked, but there are still tickets for the evening concert."},
+    {"speaker": "Radio", "de": "Das Wetter soll warm und sonnig werden, deshalb empfehlen die Veranstalter Wasser und eine Jacke für den Abend.", "en": "The weather is supposed to become warm and sunny, so the organisers recommend water and a jacket for the evening."}
+  ],
+  "questions": [
+    {
+      "question_de": "Wo findet das Festival statt?",
+      "question_en": "Where does the festival take place?",
+      "hint": "The place is in the first line.",
+      "answer_de": "Es findet im Stadtpark statt.",
+      "answer_en": "It takes place in the city park.",
+      "explanation": "The opening line gives the event and the place together."
+    },
+    {
+      "question_de": "Welche Tickets gibt es noch?",
+      "question_en": "Which tickets are still available?",
+      "hint": "Compare the workshops with the evening concert.",
+      "answer_de": "Für das Abendkonzert gibt es noch Karten.",
+      "answer_en": "There are still tickets for the evening concert.",
+      "explanation": "The workshops are partly full, but the concert still has tickets."
+    },
+    {
+      "question_de": "Was empfehlen die Veranstalter mitzunehmen?",
+      "question_en": "What do the organisers recommend bringing?",
+      "hint": "The last line gives two items.",
+      "answer_de": "Sie empfehlen Wasser und eine Jacke für den Abend.",
+      "answer_en": "They recommend water and a jacket for the evening.",
+      "explanation": "This is a practical detail hidden at the end of the report."
+    }
+  ]
+}

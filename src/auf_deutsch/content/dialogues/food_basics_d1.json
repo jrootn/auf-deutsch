@@ -1,0 +1,15 @@
+{
+  "dialogue_id": "food_basics_d1",
+  "pack_id": "food_basics",
+  "title": "Buying ingredients",
+  "situation": "You are at a small market and ask for ingredients for dinner.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Verkäuferin", "de": "Kann ich Ihnen helfen?", "en": "Can I help you?"},
+    {"speaker": "Du", "de": "Ja, ich brauche Zwiebeln und Tomaten.", "en": "Yes, I need onions and tomatoes."},
+    {"speaker": "Verkäuferin", "de": "Natürlich. Haben Sie auch Gemüse oder Obst nötig?", "en": "Of course. Do you also need vegetables or fruit?"},
+    {"speaker": "Du", "de": "Haben Sie frische Kräuter?", "en": "Do you have fresh herbs?"},
+    {"speaker": "Verkäuferin", "de": "Ja, hier sind sie.", "en": "Yes, here they are."}
+  ],
+  "target_phrase_ids": ["food_basics_007", "food_basics_001", "food_basics_002", "food_basics_008"]
+}

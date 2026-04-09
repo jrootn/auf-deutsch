@@ -1,0 +1,15 @@
+{
+  "dialogue_id": "dates_calendar_d1",
+  "pack_id": "dates_calendar",
+  "title": "Planning a dentist appointment",
+  "situation": "You call a dentist's office and talk about days and dates.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Rezeption", "de": "Guten Tag. Welcher Tag passt Ihnen?", "en": "Good day. Which day suits you?"},
+    {"speaker": "Du", "de": "Ich bin nächste Woche frei.", "en": "I am free next week."},
+    {"speaker": "Rezeption", "de": "Der Termin ist am Montag, dem fünften März.", "en": "The appointment is on Monday, March fifth."},
+    {"speaker": "Du", "de": "Gut, danke. Heute ist Dienstag, also passt das gut.", "en": "Good, thanks. Today is Tuesday, so that works well."},
+    {"speaker": "Rezeption", "de": "Perfekt. Dann bis Montag!", "en": "Perfect. See you Monday then!"}
+  ],
+  "target_phrase_ids": ["dates_calendar_001", "dates_calendar_005", "dates_calendar_007", "dates_calendar_008"]
+}

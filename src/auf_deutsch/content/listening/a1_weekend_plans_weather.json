@@ -1,0 +1,50 @@
+{
+  "exercise_id": "a1_weekend_plans_weather",
+  "title": "Weekend Plans and Weather",
+  "level": "A1",
+  "cover_emoji": "☔",
+  "situation": "Two friends talk about the weather and change their weekend plan.",
+  "focus": "weather, simple plans, hobby vocabulary",
+  "estimated_minutes": 6,
+  "recommended_order": 70,
+  "related_pack_ids": ["weather_basics", "hobbies_leisure", "numbers_time"],
+  "tips": [
+    "Track the first plan and the new plan.",
+    "Short weather words like kalt, sonnig, and regnet carry the main meaning.",
+    "The final answer is usually connected to the weather."
+  ],
+  "lines": [
+    {"speaker": "Mila", "de": "Wollen wir morgen im Park spazieren gehen?", "en": "Do we want to go for a walk in the park tomorrow?"},
+    {"speaker": "Jan", "de": "Eigentlich gern, aber es regnet am Vormittag.", "en": "Actually gladly, but it is raining in the morning."},
+    {"speaker": "Mila", "de": "Schade. Ist es auch kalt?", "en": "What a pity. Is it cold too?"},
+    {"speaker": "Jan", "de": "Ja, nur acht Grad und ziemlich windig.", "en": "Yes, only eight degrees and quite windy."},
+    {"speaker": "Mila", "de": "Dann bleiben wir erst zu Hause und hören Musik.", "en": "Then we will first stay at home and listen to music."},
+    {"speaker": "Jan", "de": "Gute Idee. Wenn es später sonnig wird, können wir immer noch rausgehen.", "en": "Good idea. If it gets sunny later, we can still go out."}
+  ],
+  "questions": [
+    {
+      "question_de": "Was war der erste Plan?",
+      "question_en": "What was the first plan?",
+      "hint": "The first line gives the original weekend idea.",
+      "answer_de": "Sie wollten im Park spazieren gehen.",
+      "answer_en": "They wanted to go for a walk in the park.",
+      "explanation": "The first activity often matters more than the later details."
+    },
+    {
+      "question_de": "Wie ist das Wetter am Vormittag?",
+      "question_en": "What is the weather like in the morning?",
+      "hint": "Listen for the rain, the temperature, and one more descriptive word.",
+      "answer_de": "Es regnet, es sind nur acht Grad, und es ist windig.",
+      "answer_en": "It is raining, it is only eight degrees, and it is windy.",
+      "explanation": "This answer combines several short weather signals."
+    },
+    {
+      "question_de": "Was machen sie stattdessen zuerst?",
+      "question_en": "What do they do instead first?",
+      "hint": "The replacement plan comes in the fifth line.",
+      "answer_de": "Sie bleiben zuerst zu Hause und hören Musik.",
+      "answer_en": "They stay at home first and listen to music.",
+      "explanation": "The word zuerst marks the new first step clearly."
+    }
+  ]
+}

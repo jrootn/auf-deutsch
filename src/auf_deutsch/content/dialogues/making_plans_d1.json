@@ -1,0 +1,16 @@
+{
+  "dialogue_id": "making_plans_d1",
+  "pack_id": "making_plans",
+  "title": "Planning a day trip",
+  "situation": "You and a German friend are trying to plan a day trip together for the weekend. You're messaging back and forth.",
+  "level": "A2",
+  "lines": [
+    {"speaker": "Freundin", "de": "Hey! Hast du am Samstag Zeit? Ich würde gerne einen Ausflug machen.", "en": "Hey! Are you free on Saturday? I'd really like to go on a day trip."},
+    {"speaker": "Du", "de": "Ja, Samstag passt mir gut! Wohin möchtest du fahren?", "en": "Yes, Saturday works well for me! Where would you like to go?"},
+    {"speaker": "Freundin", "de": "Ich dachte an den See. Oder hast du eine andere Idee?", "en": "I was thinking of the lake. Or do you have another idea?"},
+    {"speaker": "Du", "de": "Der See klingt toll. Wollen wir uns um zehn Uhr am Bahnhof treffen?", "en": "The lake sounds great. Shall we meet at the train station at ten?"},
+    {"speaker": "Freundin", "de": "Moment mal — um zehn ist mir etwas früh. Können wir uns um elf treffen?", "en": "Just a moment — ten is a bit early for me. Can we meet at eleven?"},
+    {"speaker": "Du", "de": "Klar, elf Uhr ist auch gut. Ich freue mich schon!", "en": "Sure, eleven is fine too. I'm already looking forward to it!"}
+  ],
+  "target_phrase_ids": ["making_plans_002", "making_plans_006", "making_plans_010", "making_plans_014"]
+}

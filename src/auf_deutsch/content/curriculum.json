@@ -1,0 +1,131 @@
+{
+  "levels": [
+    {
+      "level": "A1",
+      "title": "A1 Survival Path",
+      "description": "Learn enough German to handle introductions, numbers, daily needs, and short real-life conversations without getting overwhelmed.",
+      "groups": [
+        {
+          "group_id": "a1_foundations",
+          "title": "Foundations",
+          "summary": "Start with letters, numbers, first contact, and the most reusable verbs.",
+          "order": 10,
+          "pack_ids": [
+            "alphabet_spelling",
+            "numbers_basics",
+            "classroom_study",
+            "greetings",
+            "core_verbs",
+            "modal_verbs"
+          ]
+        },
+        {
+          "group_id": "a1_time_patterns",
+          "title": "Time and Daily Structure",
+          "summary": "Talk about time, dates, routines, and the basic patterns that organize daily life.",
+          "order": 20,
+          "pack_ids": [
+            "math_basics",
+            "numbers_time",
+            "dates_calendar",
+            "daily_routine",
+            "core_prepositions",
+            "weather_basics"
+          ]
+        },
+        {
+          "group_id": "a1_people_home",
+          "title": "People and Home",
+          "summary": "Build vocabulary around family, rooms, clothes, feelings, and free time.",
+          "order": 30,
+          "pack_ids": [
+            "family_basics",
+            "adjectives_basics",
+            "home_rooms",
+            "clothes_basics",
+            "feelings",
+            "hobbies_leisure"
+          ]
+        },
+        {
+          "group_id": "a1_daily_needs",
+          "title": "Daily Needs",
+          "summary": "Use German for food, shopping, movement, health, and getting help.",
+          "order": 40,
+          "pack_ids": [
+            "food_basics",
+            "cooking_basics",
+            "bakery",
+            "restaurant_cafe",
+            "shopping",
+            "city_services_basics",
+            "directions_basics",
+            "transport",
+            "body_health",
+            "help_clarify"
+          ]
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "A2 Independence Path",
+      "description": "Stretch beginner German into fuller conversations, practical admin, clearer opinions, and reusable verb patterns.",
+      "groups": [
+        {
+          "group_id": "a2_everyday_expansion",
+          "title": "Everyday Expansion",
+          "summary": "Handle appointments, home tasks, planning, and small problems with more flexibility.",
+          "order": 10,
+          "pack_ids": [
+            "appointments",
+            "small_talk",
+            "making_plans",
+            "home_tasks",
+            "problems",
+            "travel_problems_a2"
+          ]
+        },
+        {
+          "group_id": "a2_independence",
+          "title": "Practical Independence",
+          "summary": "Manage work, courses, housing, offices, money, and service systems with more confidence.",
+          "order": 20,
+          "pack_ids": [
+            "work_basics",
+            "course_office_a2",
+            "housing_services",
+            "phone_texting",
+            "public_services_a2",
+            "payments_bank_post_a2"
+          ]
+        },
+        {
+          "group_id": "a2_language_builder",
+          "title": "Flexible Speaking",
+          "summary": "Add opinion language, practical action verbs, and stronger phrase patterns that make A2 conversations feel more natural.",
+          "order": 30,
+          "pack_ids": [
+            "opinions",
+            "social_reactions_a2",
+            "everyday_verbs_a2",
+            "verb_patterns_a2",
+            "separable_verbs_a2"
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "title": "B1 Growth Path",
+      "description": "Reserved for longer narration, argument structure, and more independent social and work communication.",
+      "groups": []
+    },
+    {
+      "level": "B2",
+      "title": "B2 Fluency Path",
+      "description": "Reserved for nuance, abstraction, advanced listening, and stronger formal communication.",
+      "groups": []
+    }
+  ]
+}

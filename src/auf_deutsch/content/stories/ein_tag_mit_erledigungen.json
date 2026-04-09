@@ -1,0 +1,60 @@
+{
+  "story_id": "ein_tag_mit_erledigungen",
+  "title_de": "Ein Tag mit Erledigungen",
+  "title_en": "A Day of Errands",
+  "level": "A2",
+  "cover_emoji": "🧾",
+  "situation": "A resident moves through several everyday adult tasks: office, bank, parcel pickup, and a changed appointment.",
+  "pack_ids": ["everyday_verbs_a2", "payments_bank_post_a2", "public_services_a2", "travel_problems_a2"],
+  "read_time": 4,
+  "paragraphs": [
+    {
+      "de": "Mina hat heute viel zu erledigen. Zuerst geht sie ins Amt, weil sie ein Formular unterschreiben und eine Bescheinigung beantragen muss. Danach überprüft sie noch schnell ihre Unterlagen, damit nichts fehlt.",
+      "en": "Mina has a lot to take care of today. First she goes to the office because she has to sign a form and apply for a certificate. Afterwards she quickly checks her documents so that nothing is missing.",
+      "highlighted_phrases": [
+        {"phrase_id": "everyday_verbs_a2_001", "de": "zu erledigen"},
+        {"phrase_id": "everyday_verbs_a2_006", "de": "unterschreiben"},
+        {"phrase_id": "everyday_verbs_a2_007", "de": "beantragen"},
+        {"phrase_id": "everyday_verbs_a2_004", "de": "überprüft"}
+      ]
+    },
+    {
+      "de": "Anschließend geht Mina zur Bank. Ihre Karte funktioniert wieder, aber sie hebt trotzdem etwas Geld ab. In der Mittagspause holt sie noch ein Paket ab und nimmt die Quittung mit, weil der Inhalt wichtig für ihre neue Wohnung ist.",
+      "en": "Afterwards Mina goes to the bank. Her card is working again, but she still withdraws some money. During the lunch break she also picks up a parcel and takes the receipt with her because the contents are important for her new flat.",
+      "highlighted_phrases": [
+        {"phrase_id": "payments_bank_post_a2_009", "de": "Ihre Karte funktioniert wieder"},
+        {"phrase_id": "payments_bank_post_a2_004", "de": "Geld ab"},
+        {"phrase_id": "payments_bank_post_a2_006", "de": "ein Paket ab"},
+        {"phrase_id": "payments_bank_post_a2_005", "de": "die Quittung"}
+      ]
+    },
+    {
+      "de": "Am Nachmittag bekommt sie eine Nachricht: Ein Termin muss verschoben werden. Das ist zwar nicht ideal, aber Mina bleibt ruhig. Sie bestätigt die neue Zeit sofort und bespricht den Rest am Telefon. So endet ihr voller Tag doch noch ziemlich gut.",
+      "en": "In the afternoon she gets a message: an appointment has to be moved. That is not ideal, but Mina stays calm. She confirms the new time immediately and discusses the rest on the phone. So her full day still ends quite well.",
+      "highlighted_phrases": [
+        {"phrase_id": "everyday_verbs_a2_002", "de": "verschoben"},
+        {"phrase_id": "everyday_verbs_a2_003", "de": "bestätigt"},
+        {"phrase_id": "everyday_verbs_a2_010", "de": "bespricht"}
+      ]
+    }
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Was macht Mina zuerst?",
+      "question_en": "What does Mina do first?",
+      "answer_de": "Sie geht ins Amt, unterschreibt ein Formular und beantragt eine Bescheinigung.",
+      "answer_en": "She goes to the office, signs a form, and applies for a certificate."
+    },
+    {
+      "question_de": "Was passiert am Nachmittag?",
+      "question_en": "What happens in the afternoon?",
+      "answer_de": "Ein Termin wird verschoben, und Mina bestätigt die neue Zeit.",
+      "answer_en": "An appointment is moved, and Mina confirms the new time."
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "erledigen", "en": "to take care of"},
+    {"de": "verschieben", "en": "to move / postpone"},
+    {"de": "bestätigen", "en": "to confirm"}
+  ]
+}

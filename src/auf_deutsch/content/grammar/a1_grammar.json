@@ -1,0 +1,571 @@
+{
+  "track_id": "a1_grammar",
+  "title": "A1 Grammar Path",
+  "level": "A1",
+  "intro": "A1 grammar should make you usable fast: build one sentence frame, add high-frequency verbs, then layer cases, prepositions, and connectors only when they help real situations.",
+  "outcomes": [
+    "Build clear present-tense sentences",
+    "Ask and answer basic questions confidently",
+    "Use nominative, accusative, and core dative patterns",
+    "Handle everyday connectors, prepositions, and perfect tense basics"
+  ],
+  "lessons": [
+    {
+      "lesson_id": "a1_sentence_frame",
+      "title": "Sentence Frame: German Wants the Verb Early",
+      "category": "sentence building",
+      "order": 10,
+      "summary": "The fastest useful rule in German: in normal statements the conjugated verb is in position 2.",
+      "why_it_matters": "If you control verb position, even simple vocabulary sounds much more natural.",
+      "memory_hook": "German builds a frame: one chunk first, verb second, then the rest.",
+      "pattern": "Heute | lerne | ich Deutsch. / Ich | lerne | heute Deutsch.",
+      "core_rules": [
+        "In a normal statement, the conjugated verb is in position 2.",
+        "The first position can be the subject, a time word, a place, or another chunk.",
+        "Yes/no questions move the verb to position 1: Kommst du heute?",
+        "W-questions use question word first, verb second: Wo wohnst du?"
+      ],
+      "quick_frames": [
+        "Heute lerne ich ...",
+        "Am Abend koche ich ...",
+        "In Berlin wohne ich nicht, sondern in Leipzig."
+      ],
+      "examples": [
+        {"de": "Ich wohne in Berlin.", "en": "I live in Berlin.", "tip": "Subject first is the most neutral starting point."},
+        {"de": "Heute arbeite ich zu Hause.", "en": "Today I work from home.", "tip": "Time first pushes the subject after the verb."},
+        {"de": "Woher kommst du?", "en": "Where do you come from?", "tip": "Question word first, verb still second."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Heute ich lerne Deutsch.", "right": "Heute lerne ich Deutsch.", "why": "The verb must stay in position 2."},
+        {"wrong": "Wo du wohnst?", "right": "Wo wohnst du?", "why": "Questions still need the verb early."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: Today I have an appointment.", "answer": "Heute habe ich einen Termin.", "hint": "Put 'Heute' first, verb second."},
+        {"prompt": "Ask: Where do you work?", "answer": "Wo arbeitest du?", "hint": "W-word first, then the verb."}
+      ],
+      "real_life_mission": "Take three phrases you already know and move a time word to the front without breaking verb position.",
+      "related_pack_ids": ["greetings", "daily_routine", "appointments"],
+      "related_lessons": ["a1_present_verbs", "a1_connectors_basic"],
+      "estimated_minutes": 8
+    },
+    {
+      "lesson_id": "a1_present_verbs",
+      "title": "Present Tense: Regular Verbs, Stem Changes, and Everyday Patterns",
+      "category": "verbs",
+      "order": 20,
+      "summary": "Most daily German runs on present tense, so regular endings and a few stem changes give huge mileage.",
+      "why_it_matters": "You do not need many tenses to be useful. Present tense already covers routines, near future, and many live situations.",
+      "memory_hook": "Learn one pattern deeply: -e, -st, -t, -en, -t, -en.",
+      "pattern": "ich mache, du machst, er macht, wir machen, ihr macht, sie machen",
+      "core_rules": [
+        "Most verbs use the regular present-tense endings: -e, -st, -t, -en, -t, -en.",
+        "Some common verbs change the stem only in du/er-sie-es: fahren -> du fährst, er fährt.",
+        "The infinitive usually stays at the end only in modal constructions, not in simple present statements.",
+        "German often uses present tense for the near future when time is clear: Morgen arbeite ich nicht."
+      ],
+      "important_verbs": [
+        {"de": "machen", "en": "to do / make", "pattern": "ich mache, du machst"},
+        {"de": "lernen", "en": "to learn", "pattern": "ich lerne, du lernst"},
+        {"de": "fahren", "en": "to go / drive", "pattern": "du fährst, er fährt"},
+        {"de": "essen", "en": "to eat", "pattern": "du isst, er isst"}
+      ],
+      "examples": [
+        {"de": "Ich lerne jeden Tag Deutsch.", "en": "I learn German every day.", "tip": "Present tense covers routines very naturally."},
+        {"de": "Er fährt heute mit dem Bus.", "en": "He goes by bus today.", "tip": "Notice the stem change in fährt."},
+        {"de": "Morgen arbeite ich nicht.", "en": "Tomorrow I am not working.", "tip": "Present tense plus a time word often replaces 'will'."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich lernst Deutsch.", "right": "Ich lerne Deutsch.", "why": "Only du takes -st."},
+        {"wrong": "Er fahrt nach Hause.", "right": "Er fährt nach Hause.", "why": "fahren changes stem in er/sie/es."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: She eats bread in the morning.", "answer": "Sie isst morgens Brot.", "hint": "Use the stem-change form 'isst'."},
+        {"prompt": "Say: Tomorrow we learn German at home.", "answer": "Morgen lernen wir zu Hause Deutsch.", "hint": "Time first, verb second."}
+      ],
+      "real_life_mission": "Build five present-tense sentences about your real day, including one stem-change verb.",
+      "related_pack_ids": ["daily_routine", "food_basics", "transport"],
+      "related_lessons": ["a1_sentence_frame", "a1_power_verbs"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a1_power_verbs",
+      "title": "Power Verbs: sein, haben, modals, and brauchen",
+      "category": "verbs",
+      "order": 30,
+      "summary": "A small verb set unlocks most beginner life: being, having, wanting, needing, being able, and having to.",
+      "why_it_matters": "These verbs carry introductions, requests, ability, obligation, and plans.",
+      "memory_hook": "Think in functions, not tables: be, have, can, must, want, would like, need.",
+      "pattern": "Ich bin müde. / Ich habe einen Termin. / Ich kann heute nicht kommen.",
+      "core_rules": [
+        "sein and haben are irregular and must be memorized early because they appear everywhere.",
+        "Modal verbs send the main infinitive to the end: Ich kann heute nicht kommen.",
+        "möchten is the polite everyday form for 'would like'.",
+        "brauchen is often easier and softer than wollen in practical situations."
+      ],
+      "important_verbs": [
+        {"de": "sein", "en": "to be", "pattern": "ich bin, du bist, er ist"},
+        {"de": "haben", "en": "to have", "pattern": "ich habe, du hast, er hat"},
+        {"de": "können", "en": "can / to be able to", "pattern": "ich kann, du kannst"},
+        {"de": "müssen", "en": "must / to have to", "pattern": "ich muss, du musst"},
+        {"de": "wollen", "en": "to want", "pattern": "ich will, du willst"},
+        {"de": "möchten", "en": "would like", "pattern": "ich möchte, du möchtest"},
+        {"de": "brauchen", "en": "to need", "pattern": "ich brauche, du brauchst"}
+      ],
+      "examples": [
+        {"de": "Ich bin neu hier.", "en": "I am new here.", "tip": "sein is the backbone of introduction talk."},
+        {"de": "Ich habe heute keine Zeit.", "en": "I do not have time today.", "tip": "haben plus noun solves many everyday situations."},
+        {"de": "Ich möchte einen Kaffee.", "en": "I would like a coffee.", "tip": "Very useful polite request pattern."},
+        {"de": "Ich muss morgen früh arbeiten.", "en": "I have to work early tomorrow.", "tip": "The main verb goes to the end after the modal."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich kann komme.", "right": "Ich kann kommen.", "why": "After modals, the second verb stays in the infinitive."},
+        {"wrong": "Ich bin Hunger.", "right": "Ich habe Hunger.", "why": "German uses haben for hunger and thirst."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say politely: I would like a table for two.", "answer": "Ich möchte einen Tisch für zwei.", "hint": "Use möchten, not wollen."},
+        {"prompt": "Say: I cannot come today.", "answer": "Ich kann heute nicht kommen.", "hint": "Modal first, infinitive at the end."}
+      ],
+      "real_life_mission": "Write one sentence with each of these functions: be, have, can, must, would like, need.",
+      "related_pack_ids": ["greetings", "appointments", "bakery", "shopping"],
+      "related_lessons": ["a1_present_verbs", "a1_negation_accusative"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a1_question_words_possessives",
+      "title": "Question Words and Possessives: who, where, when, my, your",
+      "category": "communication basics",
+      "order": 35,
+      "summary": "A1 conversations stay alive when you can ask the right short question and answer with simple ownership phrases.",
+      "why_it_matters": "This is the grammar behind introductions, shopping, family talk, schedules, and classroom survival.",
+      "memory_hook": "Ask with a clear W-word, answer with one simple frame: mein, dein, sein, ihr.",
+      "pattern": "Wo wohnst du? / Mein Bruder wohnt in Bonn.",
+      "core_rules": [
+        "The most useful A1 question words are wer, wo, woher, wohin, was, wann, wie, wie viel, warum.",
+        "Question words take first position, and the verb stays in position 2: Wo wohnst du?",
+        "Possessives behave like article words: mein Bruder, meine Schwester, mein Buch.",
+        "At A1, speed matters more than full table mastery. Learn the common chunks you really say."
+      ],
+      "quick_frames": [
+        "Wie heißt du?",
+        "Wo wohnst du?",
+        "Wann beginnt der Kurs?",
+        "Mein Name ist ...",
+        "Meine Familie wohnt in ..."
+      ],
+      "examples": [
+        {"de": "Wie viel kostet das?", "en": "How much does that cost?", "tip": "A very practical question for shops and cafes."},
+        {"de": "Woher kommst du?", "en": "Where do you come from?", "tip": "woher asks about origin, not current location."},
+        {"de": "Mein Vater arbeitet im Krankenhaus.", "en": "My father works in the hospital.", "tip": "Possessives connect naturally to family vocabulary."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Wo du wohnst?", "right": "Wo wohnst du?", "why": "The verb still comes early in a W-question."},
+        {"wrong": "Meine Bruder", "right": "Mein Bruder", "why": "Masculine singular usually takes mein, not meine."}
+      ],
+      "micro_drills": [
+        {"prompt": "Ask: Where are you working today?", "answer": "Wo arbeitest du heute?", "hint": "W-word first, verb second."},
+        {"prompt": "Say: My sister is twenty years old.", "answer": "Meine Schwester ist zwanzig Jahre alt.", "hint": "Use the feminine possessive form."}
+      ],
+      "real_life_mission": "Write five real questions you need often and answer each one with one possessive phrase about your own life.",
+      "related_pack_ids": ["greetings", "family_basics", "numbers_basics"],
+      "related_lessons": ["a1_sentence_frame", "a1_power_verbs"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a1_articles_cases",
+      "title": "Nouns, Articles, Plurals, and the First Case Contrast",
+      "category": "nouns and cases",
+      "order": 40,
+      "summary": "A1 grammar becomes much easier when you stop treating nouns as isolated words and learn them with gender and plural.",
+      "why_it_matters": "Articles signal case, and case signals function. That is why article habits save you later confusion.",
+      "memory_hook": "Never learn Tisch; learn der Tisch, die Tische.",
+      "pattern": "der Mann / den Mann, die Frau / die Frau, das Kind / das Kind",
+      "core_rules": [
+        "Every noun should be learned with article and plural when possible.",
+        "Nominative marks the subject: Der Mann kommt.",
+        "Accusative often marks the direct object: Ich sehe den Mann.",
+        "Feminine and neuter often stay visually lighter in the accusative than masculine nouns."
+      ],
+      "quick_frames": [
+        "Das ist der Bus.",
+        "Ich nehme den Bus.",
+        "Ich sehe die Apotheke."
+      ],
+      "examples": [
+        {"de": "Der Bus kommt gleich.", "en": "The bus is coming soon.", "tip": "Bus is the subject, so nominative."},
+        {"de": "Ich nehme den Bus.", "en": "I take the bus.", "tip": "Bus is the object, so masculine accusative."},
+        {"de": "Ich kaufe die Tomaten.", "en": "I buy the tomatoes.", "tip": "Plural article in accusative is still 'die'."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich nehme der Bus.", "right": "Ich nehme den Bus.", "why": "Direct objects need accusative."},
+        {"wrong": "Ich kaufe Tomate.", "right": "Ich kaufe die Tomate.", "why": "German normally needs an article or determiner."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: The doctor is here.", "answer": "Der Arzt ist hier.", "hint": "Doctor is the subject."},
+        {"prompt": "Say: I see the doctor.", "answer": "Ich sehe den Arzt.", "hint": "Masculine object changes to den."}
+      ],
+      "real_life_mission": "Go through one pack and rewrite ten nouns with article and plural.",
+      "related_pack_ids": ["body_health", "transport", "food_basics"],
+      "related_lessons": ["a1_negation_accusative", "a1_dative_prepositions"],
+      "estimated_minutes": 9
+    },
+    {
+      "lesson_id": "a1_negation_accusative",
+      "title": "Negation and Accusative: nicht, kein, and direct objects",
+      "category": "nouns and cases",
+      "order": 50,
+      "summary": "A1 learners often know the words but not how to deny them naturally. German splits negation into two main tools.",
+      "why_it_matters": "This lesson upgrades simple phrases into real opinions, refusals, and corrections.",
+      "memory_hook": "kein negates nouns without a definite article; nicht negates almost everything else.",
+      "pattern": "Ich habe keinen Termin. / Ich komme heute nicht. / Das ist nicht teuer.",
+      "core_rules": [
+        "Use kein with nouns that would otherwise use ein or no article: Ich habe kein Auto.",
+        "Use nicht with verbs, adjectives, adverbs, and definite nouns: Ich komme nicht. Das Auto ist nicht billig.",
+        "In simple main clauses, nicht often appears late in the clause.",
+        "Masculine accusative still changes after kein: keinen Kaffee, keinen Termin."
+      ],
+      "examples": [
+        {"de": "Ich habe heute keine Zeit.", "en": "I do not have time today.", "tip": "kein negates the noun phrase Zeit."},
+        {"de": "Ich komme heute nicht.", "en": "I am not coming today.", "tip": "nicht negates the whole action."},
+        {"de": "Der Kuchen ist nicht süß.", "en": "The cake is not sweet.", "tip": "nicht negates the adjective."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich habe nicht Auto.", "right": "Ich habe kein Auto.", "why": "Negating an indefinite noun normally uses kein."},
+        {"wrong": "Ich trinke kein den Kaffee.", "right": "Ich trinke den Kaffee nicht.", "why": "Definite nouns are usually negated with nicht."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I do not have an appointment.", "answer": "Ich habe keinen Termin.", "hint": "Masculine accusative after kein."},
+        {"prompt": "Say: The soup is not hot.", "answer": "Die Suppe ist nicht heiß.", "hint": "Negate the adjective with nicht."}
+      ],
+      "real_life_mission": "Turn five positive pack phrases into natural negative versions.",
+      "related_pack_ids": ["appointments", "shopping", "food_basics"],
+      "related_lessons": ["a1_articles_cases", "a1_power_verbs"],
+      "estimated_minutes": 9
+    },
+    {
+      "lesson_id": "a1_dative_prepositions",
+      "title": "Dative Core: indirect objects and high-frequency prepositions",
+      "category": "prepositions and cases",
+      "order": 60,
+      "summary": "A1 does not need every dative rule. It needs the dative patterns that appear in real life every day.",
+      "why_it_matters": "This covers the forms learners meet in shops, appointments, addresses, transport, and social talk.",
+      "memory_hook": "Think 'to / with / from / at' — many practical relationships pull dative.",
+      "pattern": "Ich helfe dir. / Ich fahre mit dem Bus. / Ich bin bei meiner Freundin.",
+      "core_rules": [
+        "The dative often marks the indirect object: Ich gebe dem Mann den Zettel.",
+        "Many common prepositions always take dative: mit, bei, von, aus, nach, zu.",
+        "Time-place contractions like im and am are very common and should be learned as chunks.",
+        "The article shape changes more in dative: dem, der, dem, den (+ n in plural where possible)."
+      ],
+      "important_verbs": [
+        {"de": "helfen", "en": "to help", "pattern": "Ich helfe dir."},
+        {"de": "danken", "en": "to thank", "pattern": "Ich danke Ihnen."},
+        {"de": "gehören", "en": "to belong to", "pattern": "Das gehört mir."}
+      ],
+      "preposition_map": [
+        {"form": "mit", "case": "dative", "use": "with"},
+        {"form": "bei", "case": "dative", "use": "at / with"},
+        {"form": "von", "case": "dative", "use": "from / of"},
+        {"form": "aus", "case": "dative", "use": "from / out of"},
+        {"form": "nach", "case": "dative", "use": "to after cities, countries, directions"},
+        {"form": "zu", "case": "dative", "use": "to / at"}
+      ],
+      "examples": [
+        {"de": "Ich fahre mit dem Bus.", "en": "I am going by bus.", "tip": "mit is always dative."},
+        {"de": "Ich bin beim Arzt.", "en": "I am at the doctor's.", "tip": "beim = bei dem."},
+        {"de": "Ich danke Ihnen.", "en": "Thank you.", "tip": "danken uses dative, not accusative."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich fahre mit den Bus.", "right": "Ich fahre mit dem Bus.", "why": "mit always takes dative."},
+        {"wrong": "Ich danke Sie.", "right": "Ich danke Ihnen.", "why": "danken takes dative."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am with my friend.", "answer": "Ich bin bei meiner Freundin.", "hint": "bei + dative."},
+        {"prompt": "Say: I am going to Berlin.", "answer": "Ich fahre nach Berlin.", "hint": "Use nach with cities."}
+      ],
+      "real_life_mission": "Build five phrases with mit, bei, nach, and zu using places you actually go.",
+      "related_pack_ids": ["transport", "appointments", "directions_basics"],
+      "related_lessons": ["a1_articles_cases", "a1_separable_verbs_order"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a1_time_place_prepositions",
+      "title": "Time and Place Chunks: am, im, um, nach, zu, auf, in",
+      "category": "prepositions and cases",
+      "order": 65,
+      "summary": "Beginners learn prepositions faster when they study the chunks they really say every day instead of abstract lists alone.",
+      "why_it_matters": "These chunks power routines, appointments, transport, directions, and home descriptions.",
+      "memory_hook": "Learn the whole chunk, not only the small word: am Montag, um acht Uhr, nach Hause.",
+      "pattern": "Am Montag arbeite ich zu Hause. / Um acht Uhr fahre ich mit dem Bus.",
+      "core_rules": [
+        "Use am with weekdays and many day-time chunks: am Montag, am Morgen.",
+        "Use im with seasons and many months or periods: im Sommer, im Januar.",
+        "Use um for exact clock times: um acht Uhr.",
+        "Home and movement are best learned as fixed pairs: nach Hause, zu Hause, von zu Hause."
+      ],
+      "preposition_map": [
+        {"form": "am", "case": "dative chunk", "use": "on Monday / in the morning"},
+        {"form": "im", "case": "dative chunk", "use": "in summer / in January"},
+        {"form": "um", "case": "time chunk", "use": "at eight o'clock"},
+        {"form": "nach Hause", "case": "fixed chunk", "use": "going home"},
+        {"form": "zu Hause", "case": "fixed chunk", "use": "at home"},
+        {"form": "mit dem Bus", "case": "dative chunk", "use": "by bus"}
+      ],
+      "examples": [
+        {"de": "Am Freitag habe ich einen Termin.", "en": "On Friday I have an appointment.", "tip": "am is the normal weekday chunk."},
+        {"de": "Um halb neun beginnt das Meeting.", "en": "The meeting starts at half past eight.", "tip": "um goes with exact time expressions."},
+        {"de": "Nach der Arbeit gehe ich nach Hause.", "en": "After work I go home.", "tip": "Direction uses nach Hause, not zu Hause."}
+      ],
+      "common_mistakes": [
+        {"wrong": "In Montag", "right": "am Montag", "why": "Days take am, not in."},
+        {"wrong": "Ich bin nach Hause.", "right": "Ich bin zu Hause.", "why": "Use zu Hause for location, nach Hause for direction."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am working from home on Tuesday.", "answer": "Am Dienstag arbeite ich von zu Hause.", "hint": "Use am + day and von zu Hause as a fixed chunk."},
+        {"prompt": "Say: The bus comes at nine o'clock.", "answer": "Der Bus kommt um neun Uhr.", "hint": "Use um for exact time."}
+      ],
+      "real_life_mission": "Write tomorrow's schedule using five real chunks: a day, a time, a transport phrase, one home phrase, and one destination phrase.",
+      "related_pack_ids": ["core_prepositions", "numbers_time", "transport"],
+      "related_lessons": ["a1_dative_prepositions", "a2_two_way_prepositions"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a1_separable_verbs_order",
+      "title": "Separable Verbs and the Time-Manner-Place Habit",
+      "category": "sentence building",
+      "order": 70,
+      "summary": "German often splits verbs apart. At the same time, the middle of the sentence becomes easier if you use a stable order habit.",
+      "why_it_matters": "This makes routine speech sound much more natural, especially with plans, travel, and daily actions.",
+      "memory_hook": "Verb root in position 2, prefix at the end. In the middle, try time-manner-place.",
+      "pattern": "Ich stehe um sechs Uhr auf. / Wir fahren morgen mit dem Zug nach Berlin.",
+      "core_rules": [
+        "Separable prefixes split in main clauses: anrufen -> Ich rufe dich an.",
+        "In infinitives and perfect tense, the prefix rejoins the verb: anrufen, angerufen.",
+        "A helpful beginner order for extra information is time -> manner -> place.",
+        "This is a habit, not a prison. Clear communication matters more than perfect stylistic order."
+      ],
+      "important_verbs": [
+        {"de": "aufstehen", "en": "to get up", "pattern": "Ich stehe früh auf."},
+        {"de": "anrufen", "en": "to call", "pattern": "Ich rufe dich später an."},
+        {"de": "einkaufen", "en": "to shop", "pattern": "Wir kaufen heute Abend ein."}
+      ],
+      "examples": [
+        {"de": "Ich stehe um sechs Uhr auf.", "en": "I get up at six o'clock.", "tip": "Prefix at the end in the main clause."},
+        {"de": "Wir fahren morgen mit dem Bus in die Stadt.", "en": "We are going to town tomorrow by bus.", "tip": "Time -> manner -> place works well here."},
+        {"de": "Ich rufe dich nach dem Termin an.", "en": "I will call you after the appointment.", "tip": "The split verb creates the sentence frame."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich aufstehe um sechs Uhr.", "right": "Ich stehe um sechs Uhr auf.", "why": "The prefix separates in a main clause."},
+        {"wrong": "Wir fahren in die Stadt morgen mit dem Bus.", "right": "Wir fahren morgen mit dem Bus in die Stadt.", "why": "Time-manner-place gives a smoother default order."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I call my mother this evening.", "answer": "Ich rufe meine Mutter heute Abend an.", "hint": "Split the prefix and keep time before the end."},
+        {"prompt": "Say: We are shopping tomorrow in the city.", "answer": "Wir kaufen morgen in der Stadt ein.", "hint": "Main verb in position 2, prefix last."}
+      ],
+      "real_life_mission": "Take three separable verbs you know and make one sentence for today, tomorrow, and the weekend.",
+      "related_pack_ids": ["phone_texting", "daily_routine", "shopping"],
+      "related_lessons": ["a1_sentence_frame", "a1_perfect_intro"],
+      "estimated_minutes": 9
+    },
+    {
+      "lesson_id": "a1_connectors_basic",
+      "title": "Basic Connectors: und, aber, denn, oder, sondern, because",
+      "category": "connectors",
+      "order": 80,
+      "summary": "Connectors are where beginner German starts sounding like real thought instead of isolated lines.",
+      "why_it_matters": "You can link reasons, contrast, options, and corrections with a small high-frequency set.",
+      "memory_hook": "Coordinators keep normal word order. weil sends the verb to the end.",
+      "pattern": "Ich lerne Deutsch, weil ich in Deutschland arbeite.",
+      "core_rules": [
+        "und, aber, denn, oder, sondern connect clauses without changing normal clause order.",
+        "sondern corrects a negative idea: nicht X, sondern Y.",
+        "weil introduces a reason and pushes the conjugated verb to the end.",
+        "At A1 you should actively use und, aber, oder, denn, sondern, and one reason pattern with weil."
+      ],
+      "connector_map": [
+        {"form": "und", "meaning": "and", "word_order": "normal clause order"},
+        {"form": "aber", "meaning": "but", "word_order": "normal clause order"},
+        {"form": "oder", "meaning": "or", "word_order": "normal clause order"},
+        {"form": "denn", "meaning": "because / for", "word_order": "normal clause order"},
+        {"form": "sondern", "meaning": "but rather", "word_order": "after a negated first idea"},
+        {"form": "weil", "meaning": "because", "word_order": "verb goes to the end"}
+      ],
+      "examples": [
+        {"de": "Ich komme heute, aber ich bleibe nicht lange.", "en": "I am coming today, but I am not staying long.", "tip": "aber does not force inversion or verb-final order."},
+        {"de": "Ich trinke Tee oder Kaffee.", "en": "I drink tea or coffee.", "tip": "oder is simple and neutral."},
+        {"de": "Ich wohne in Leipzig, weil ich dort arbeite.", "en": "I live in Leipzig because I work there.", "tip": "In the weil clause, the verb goes to the end."},
+        {"de": "Ich fahre nicht mit dem Bus, sondern mit dem Zug.", "en": "I am not going by bus, but rather by train.", "tip": "sondern corrects the first idea."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich bleibe zu Hause, weil ich bin müde.", "right": "Ich bleibe zu Hause, weil ich müde bin.", "why": "In a weil clause, the verb goes to the end."},
+        {"wrong": "Ich trinke nicht Tee, aber Kaffee.", "right": "Ich trinke nicht Tee, sondern Kaffee.", "why": "Use sondern for direct correction after a negated first part."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I am tired, so I stay at home. Use weil.", "answer": "Ich bleibe zu Hause, weil ich müde bin.", "hint": "Verb-final in the weil clause."},
+        {"prompt": "Say: Not today, but tomorrow.", "answer": "Nicht heute, sondern morgen.", "hint": "Use sondern after the negation."}
+      ],
+      "real_life_mission": "Upgrade three short sentences by linking them with und, aber, oder, or weil.",
+      "related_pack_ids": ["making_plans", "small_talk", "work_basics"],
+      "related_lessons": ["a1_sentence_frame", "a2_subordinate_clauses"],
+      "estimated_minutes": 10
+    },
+    {
+      "lesson_id": "a1_verb_toolkit",
+      "title": "Essential Verb Toolkit: the verbs that carry most daily German",
+      "category": "verbs",
+      "order": 85,
+      "summary": "A1 gets easier when you stop chasing long word lists and instead master a small set of high-frequency verbs with reusable frames.",
+      "why_it_matters": "These verbs cover introducing yourself, movement, home, shopping, help, and simple opinions.",
+      "memory_hook": "Learn verbs by job: movement, giving, knowing, and speaking.",
+      "pattern": "Ich wohne in Bonn. / Ich nehme den Bus. / Ich finde das gut.",
+      "core_rules": [
+        "Do not learn only the infinitive. Learn the present form you will actually say: ich wohne, ich nehme, ich finde.",
+        "High-frequency verbs deserve one natural frame each, not ten abstract translations.",
+        "Strong verbs often change in du / er-sie-es: nehmen -> du nimmst, lesen -> du liest.",
+        "At A1, control beats quantity: a small verb set used well is better than a long unsteady list."
+      ],
+      "important_verbs": [
+        {"de": "wohnen", "en": "to live", "pattern": "Ich wohne in Hamburg."},
+        {"de": "gehen", "en": "to go", "pattern": "Ich gehe jetzt nach Hause."},
+        {"de": "kommen", "en": "to come", "pattern": "Kommst du heute?"},
+        {"de": "nehmen", "en": "to take", "pattern": "Ich nehme den Bus."},
+        {"de": "geben", "en": "to give / there is", "pattern": "Es gibt heute Suppe."},
+        {"de": "finden", "en": "to find / think", "pattern": "Ich finde das interessant."},
+        {"de": "wissen", "en": "to know facts", "pattern": "Ich weiß das nicht."},
+        {"de": "kennen", "en": "to know people / places", "pattern": "Kennst du dieses Café?"}
+      ],
+      "examples": [
+        {"de": "Ich wohne seit einem Jahr in Berlin.", "en": "I have been living in Berlin for a year.", "tip": "wohnen is one of the most useful introduction verbs."},
+        {"de": "Ich nehme morgens immer den Zug.", "en": "I always take the train in the morning.", "tip": "Use verbs inside a daily frame, not in isolation."},
+        {"de": "Ich finde den Kurs hilfreich.", "en": "I find the course helpful.", "tip": "finden is a fast way to express simple opinions."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich kenne die Antwort nicht.", "right": "Ich weiß die Antwort nicht.", "why": "wissen is for facts and information; kennen is for people, places, and familiar things."},
+        {"wrong": "Ich nehme zu Hause.", "right": "Ich bleibe zu Hause. / Ich gehe nach Hause.", "why": "Learn verbs with a real natural frame, not only the dictionary meaning."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I take the bus to work.", "answer": "Ich nehme den Bus zur Arbeit.", "hint": "Use nehmen with the transport object."},
+        {"prompt": "Say: Do you know this restaurant?", "answer": "Kennst du dieses Restaurant?", "hint": "kennen for places and people."}
+      ],
+      "real_life_mission": "Choose eight verbs from your current packs and write one real sentence frame for each one that matches your own life.",
+      "related_pack_ids": ["core_verbs", "daily_routine", "transport"],
+      "related_lessons": ["a1_present_verbs", "a1_power_verbs"],
+      "estimated_minutes": 12
+    },
+    {
+      "lesson_id": "a1_perfect_intro",
+      "title": "Perfect Tense Intro: talking about what you did",
+      "category": "past",
+      "order": 90,
+      "summary": "In spoken German, the perfect tense is the everyday past. A1 only needs the system clearly, not every exception at once.",
+      "why_it_matters": "This lets learners talk about yesterday, weekend plans that happened, and simple experiences.",
+      "memory_hook": "Helper verb in position 2, participle at the end.",
+      "pattern": "Ich habe Deutsch gelernt. / Ich bin nach Hause gegangen.",
+      "core_rules": [
+        "Most spoken past in German uses haben or sein plus a past participle.",
+        "Most verbs take haben. Movement and change-of-state verbs often take sein.",
+        "The participle usually goes to the end in a main clause.",
+        "A1 priority is recognizing and producing the structure, not mastering every irregular form."
+      ],
+      "important_verbs": [
+        {"de": "lernen -> gelernt", "en": "learned", "pattern": "Ich habe Deutsch gelernt."},
+        {"de": "machen -> gemacht", "en": "did / made", "pattern": "Ich habe das gemacht."},
+        {"de": "gehen -> gegangen", "en": "gone / went", "pattern": "Ich bin nach Hause gegangen."},
+        {"de": "kommen -> gekommen", "en": "come / came", "pattern": "Er ist spät gekommen."}
+      ],
+      "examples": [
+        {"de": "Ich habe gestern viel gearbeitet.", "en": "I worked a lot yesterday.", "tip": "haben plus participle is the default pattern."},
+        {"de": "Wir sind um acht angekommen.", "en": "We arrived at eight.", "tip": "Movement/change often uses sein."},
+        {"de": "Ich habe einen Kaffee getrunken.", "en": "I drank a coffee.", "tip": "Many common verbs are irregular in the participle."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ich habe nach Hause gegangen.", "right": "Ich bin nach Hause gegangen.", "why": "gehen takes sein in the perfect."},
+        {"wrong": "Ich gelernt habe Deutsch.", "right": "Ich habe Deutsch gelernt.", "why": "The helper verb stays early and the participle goes to the end."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say: I bought bread yesterday.", "answer": "Ich habe gestern Brot gekauft.", "hint": "Use haben + gekauft."},
+        {"prompt": "Say: We arrived late.", "answer": "Wir sind spät angekommen.", "hint": "Use sein with angekommen."}
+      ],
+      "real_life_mission": "Write a mini-diary of yesterday with three perfect-tense sentences: one with haben, one with sein, one with a time word first.",
+      "related_pack_ids": ["daily_routine", "shopping", "transport"],
+      "related_lessons": ["a1_separable_verbs_order", "a2_past_system"],
+      "estimated_minutes": 11
+    },
+    {
+      "lesson_id": "a1_pronouns_short_answers",
+      "title": "Pronouns and Short Answers: er, sie, es, wir, and fast replies",
+      "category": "pronouns",
+      "order": 55,
+      "summary": "A1 speaking gets easier when you stop repeating full nouns and learn the short answer patterns German uses all the time.",
+      "why_it_matters": "This is essential for classroom talk, introductions, family talk, and simple service conversations.",
+      "memory_hook": "Name once, then shrink it: der Kurs -> er, die Frage -> sie, das Formular -> es.",
+      "pattern": "Ist der Kurs heute? Ja, er ist heute. / Hast du das Formular? Ja, ich habe es.",
+      "core_rules": [
+        "Subject pronouns replace nouns and help you sound less repetitive: er, sie, es, wir, ihr, sie, Sie.",
+        "German often answers short questions with a pronoun plus the verb: Ja, er kommt später.",
+        "At A1, do not overthink all object-pronoun tables yet; learn the most practical short answers first.",
+        "Formal Sie is always capitalized when it means 'you'."
+      ],
+      "quick_frames": [
+        "Ja, er ist frei.",
+        "Nein, sie kommt später.",
+        "Ja, ich habe es."
+      ],
+      "examples": [
+        {"de": "Ist die Apotheke noch offen? Ja, sie ist noch offen.", "en": "Is the pharmacy still open? Yes, it is still open.", "tip": "die Apotheke becomes sie."},
+        {"de": "Hast du das Buch? Ja, ich habe es.", "en": "Do you have the book? Yes, I have it.", "tip": "A fast practical answer with es."},
+        {"de": "Kommt der Lehrer gleich? Nein, er kommt erst um neun.", "en": "Is the teacher coming soon? No, he is only coming at nine.", "tip": "Short answers sound much more natural than repeating the noun."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Ist die Post offen? Ja, die Post ist offen.", "right": "Ist die Post offen? Ja, sie ist offen.", "why": "Repeating the full noun is not wrong, but the pronoun is the more natural quick answer."},
+        {"wrong": "Haben Sie es? Ja, habe.", "right": "Haben Sie es? Ja, ich habe es.", "why": "German short answers still need the subject and the verb."}
+      ],
+      "micro_drills": [
+        {"prompt": "Answer: Is the bus stop nearby? Yes, it is nearby.", "answer": "Ja, sie ist in der Nähe.", "hint": "die Haltestelle becomes sie."},
+        {"prompt": "Answer: Do you have the homework? Yes, I have it.", "answer": "Ja, ich habe sie.", "hint": "die Hausaufgabe is feminine."}
+      ],
+      "real_life_mission": "Take five noun questions from your packs and answer them again using only a pronoun and a short natural frame.",
+      "related_pack_ids": ["greetings", "family_basics", "classroom_study"],
+      "related_lessons": ["a1_question_words_possessives", "a2_object_pronouns"],
+      "estimated_minutes": 8
+    },
+    {
+      "lesson_id": "a1_requests_imperative",
+      "title": "Requests and Imperatives: Bitte ..., Wiederholen Sie ..., Komm mit",
+      "category": "communication",
+      "order": 75,
+      "summary": "A1 learners need useful requests early: asking someone to repeat, wait, sign, come along, or help.",
+      "why_it_matters": "This is everywhere in class, cafes, transport, health, and daily coordination.",
+      "memory_hook": "For A1, the most useful imperative is not grammar theory; it is a small set of polite action frames.",
+      "pattern": "Bitte warten Sie kurz. / Komm bitte mit. / Wiederholen Sie das bitte.",
+      "core_rules": [
+        "The safest beginner imperative is often the polite form with Sie: Kommen Sie bitte morgen wieder.",
+        "du-imperatives are common with friends and family: Warte kurz. Komm mit.",
+        "Many everyday requests are easiest with bitte plus infinitive-like chunks learners hear often: bitte unterschreiben, bitte ausfüllen.",
+        "In real life, a modal request can sound even softer than a direct imperative: Können Sie das bitte wiederholen?"
+      ],
+      "quick_frames": [
+        "Bitte warten Sie kurz.",
+        "Wiederholen Sie das bitte.",
+        "Komm bitte mit.",
+        "Sei bitte vorsichtig."
+      ],
+      "examples": [
+        {"de": "Bitte sagen Sie Ihren Namen noch einmal.", "en": "Please say your name once again.", "tip": "A natural classroom or office request."},
+        {"de": "Komm bitte mit zur Apotheke.", "en": "Please come with me to the pharmacy.", "tip": "A friendly du-imperative with mit."},
+        {"de": "Bitte füllen Sie das Formular aus.", "en": "Please fill out the form.", "tip": "A very common office instruction."}
+      ],
+      "common_mistakes": [
+        {"wrong": "Bitte Sie warten kurz.", "right": "Bitte warten Sie kurz.", "why": "In German requests, the verb usually comes first in the polite imperative."},
+        {"wrong": "Wiederholen bitte das.", "right": "Wiederholen Sie das bitte.", "why": "Use a full polite frame for clarity and naturalness."}
+      ],
+      "micro_drills": [
+        {"prompt": "Say politely: Please repeat that.", "answer": "Wiederholen Sie das bitte.", "hint": "Use the polite imperative with Sie."},
+        {"prompt": "Say to a friend: Come with me.", "answer": "Komm mit.", "hint": "The separable prefix moves to the end."}
+      ],
+      "real_life_mission": "Collect five requests you hear often and turn them into your own polite classroom, cafe, or office phrases.",
+      "related_pack_ids": ["help_clarify", "classroom_study", "public_services_a2"],
+      "related_lessons": ["a1_separable_verbs_order", "a2_polite_requests"],
+      "estimated_minutes": 9
+    }
+  ]
+}

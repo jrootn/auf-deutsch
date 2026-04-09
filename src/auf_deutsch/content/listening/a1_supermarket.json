@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a1_supermarket",
+  "title": "At the Supermarket Checkout",
+  "level": "A1",
+  "cover_emoji": "🛒",
+  "situation": "You are paying for groceries and need to understand the cashier.",
+  "focus": "prices, repetition, and simple checkout phrases",
+  "estimated_minutes": 5,
+  "recommended_order": 10,
+  "related_pack_ids": ["numbers_basics", "shopping", "food_basics"],
+  "tips": [
+    "Listen once without reading.",
+    "On the second listen, focus on numbers and key nouns.",
+    "Use the hint only after a real first guess."
+  ],
+  "lines": [
+    {"speaker": "Kassiererin", "de": "Guten Tag. Das macht zwölf Euro achtzig.", "en": "Good day. That comes to twelve euros eighty."},
+    {"speaker": "Du", "de": "Entschuldigung, können Sie das bitte wiederholen?", "en": "Excuse me, could you repeat that, please?"},
+    {"speaker": "Kassiererin", "de": "Ja, natürlich. Zwölf Euro achtzig.", "en": "Yes, of course. Twelve euros eighty."},
+    {"speaker": "Du", "de": "Okay, ich zahle mit Karte.", "en": "Okay, I will pay by card."},
+    {"speaker": "Kassiererin", "de": "Kein Problem. Einen schönen Tag noch!", "en": "No problem. Have a nice day!"}
+  ],
+  "questions": [
+    {
+      "question_de": "Wie viel kostet alles zusammen?",
+      "question_en": "How much does everything cost in total?",
+      "hint": "Listen for the number after 'Das macht ...'",
+      "answer_de": "Alles kostet zwölf Euro achtzig.",
+      "answer_en": "Everything costs twelve euros eighty.",
+      "explanation": "The cashier says the final total in a standard checkout phrase: 'Das macht ...'"
+    },
+    {
+      "question_de": "Warum fragt die Person noch einmal nach?",
+      "question_en": "Why does the person ask again?",
+      "hint": "Notice the phrase with 'wiederholen'.",
+      "answer_de": "Weil die Person den Preis noch einmal hören möchte.",
+      "answer_en": "Because the person wants to hear the price again.",
+      "explanation": "'Können Sie das bitte wiederholen?' is the classic repair phrase for fast speech."
+    },
+    {
+      "question_de": "Wie bezahlt die Person?",
+      "question_en": "How does the person pay?",
+      "hint": "Listen for a payment method after the amount is clear.",
+      "answer_de": "Die Person zahlt mit Karte.",
+      "answer_en": "The person pays by card.",
+      "explanation": "'mit Karte' is the standard phrase for card payment."
+    }
+  ]
+}

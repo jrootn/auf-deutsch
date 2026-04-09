@@ -1,0 +1,22 @@
+{
+  "dialogue_id": "weather_basics_d1",
+  "pack_id": "weather_basics",
+  "title": "Checking the forecast",
+  "situation": "Two friends talk about the weather before a weekend trip.",
+  "level": "A1",
+  "lines": [
+    {"speaker": "Paula", "de": "Wie wird das Wetter morgen?", "en": "What will the weather be like tomorrow?"},
+    {"speaker": "Ben", "de": "Am Morgen ist es bewölkt, aber später wird es sonnig.", "en": "In the morning it is cloudy, but later it will be sunny."},
+    {"speaker": "Paula", "de": "Regnet es auch?", "en": "Will it rain too?"},
+    {"speaker": "Ben", "de": "Nein, aber es ist nur zehn Grad und ziemlich windig.", "en": "No, but it is only ten degrees and quite windy."},
+    {"speaker": "Paula", "de": "Dann nehme ich lieber eine Jacke mit.", "en": "Then I will better take a jacket with me."},
+    {"speaker": "Ben", "de": "Gute Idee.", "en": "Good idea."}
+  ],
+  "target_phrase_ids": [
+    "weather_basics_001",
+    "weather_basics_002",
+    "weather_basics_006",
+    "weather_basics_007",
+    "weather_basics_009"
+  ]
+}

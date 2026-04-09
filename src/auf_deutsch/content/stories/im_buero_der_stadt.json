@@ -1,0 +1,66 @@
+{
+  "story_id": "im_buero_der_stadt",
+  "title_de": "Im Büro der Stadt",
+  "title_en": "At the City Office",
+  "level": "A2",
+  "pack_ids": ["public_services_a2", "housing_services", "phone_texting"],
+  "situation": "Rami has moved and needs to handle official registration at the city office.",
+  "cover_emoji": "📄",
+  "read_time_minutes": 4,
+  "paragraphs": [
+    {
+      "de": "Rami ist vor zwei Wochen nach Leipzig gezogen. Jetzt muss er seinen neuen Wohnsitz anmelden. Auf der Webseite der Stadt liest er, dass er dafür einen Termin braucht. Also füllt er zuerst das Formular online aus.",
+      "en": "Rami moved to Leipzig two weeks ago. Now he has to register his new address. On the city's website he reads that he needs an appointment for that. So he first fills out the form online.",
+      "highlighted_phrases": [
+        {"phrase_id": "housing_services_005", "de": "anmelden"},
+        {"phrase_id": "public_services_a2_001", "de": "Formular"}
+      ]
+    },
+    {
+      "de": "Am Dienstag geht Rami mit seinem Ausweis und dem ausgedruckten Formular zum Amt. Vor dem Eingang stehen schon viele Leute. Eine Mitarbeiterin erklärt freundlich: \"Bitte zuerst eine Nummer ziehen und dann im Wartebereich Platz nehmen.\"",
+      "en": "On Tuesday Rami goes to the office with his ID card and the printed form. Many people are already standing in front of the entrance. An employee explains kindly: 'Please first take a number and then take a seat in the waiting area.'",
+      "highlighted_phrases": [
+        {"phrase_id": "public_services_a2_003", "de": "Ausweis"},
+        {"phrase_id": "public_services_a2_005", "de": "eine Nummer ziehen"}
+      ]
+    },
+    {
+      "de": "Als seine Nummer erscheint, geht Rami an den Schalter. Die Mitarbeiterin sieht schnell, dass auf dem Formular noch eine Unterschrift fehlt. Rami unterschreibt sofort. Danach sagt sie, dass die Bearbeitung ungefähr zehn Tage dauert.",
+      "en": "When his number appears, Rami goes to the counter. The employee quickly sees that a signature is still missing on the form. Rami signs immediately. Afterwards she says that processing takes about ten days.",
+      "highlighted_phrases": [
+        {"phrase_id": "public_services_a2_002", "de": "Unterschrift"},
+        {"phrase_id": "public_services_a2_010", "de": "an den Schalter"},
+        {"phrase_id": "public_services_a2_009", "de": "ungefähr zehn Tage dauert"}
+      ]
+    },
+    {
+      "de": "Rami ist erleichtert, als alles erledigt ist. Draußen schreibt er seiner Schwester: \"Es hat lange gedauert, aber jetzt ist endlich alles in Ordnung.\" Danach trinkt er erst einmal einen Kaffee.",
+      "en": "Rami is relieved when everything is finished. Outside he writes to his sister: 'It took a long time, but now everything is finally in order.' After that he first drinks a coffee.",
+      "highlighted_phrases": []
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Wartebereich", "en": "waiting area", "note": "Useful in offices, clinics, and stations."},
+    {"de": "erleichtert", "en": "relieved", "note": "A strong everyday adjective after a stressful task."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Was macht Rami vor dem Termin online?",
+      "question_en": "What does Rami do online before the appointment?",
+      "answer_de": "Er füllt das Formular online aus.",
+      "answer_en": "He fills out the form online."
+    },
+    {
+      "question_de": "Was fehlt auf dem Formular am Schalter noch?",
+      "question_en": "What is still missing on the form at the counter?",
+      "answer_de": "Es fehlt noch seine Unterschrift.",
+      "answer_en": "His signature is still missing."
+    },
+    {
+      "question_de": "Wie lange dauert die Bearbeitung laut der Mitarbeiterin?",
+      "question_en": "How long does processing take according to the employee?",
+      "answer_de": "Sie dauert ungefähr zehn Tage.",
+      "answer_en": "It takes about ten days."
+    }
+  ]
+}

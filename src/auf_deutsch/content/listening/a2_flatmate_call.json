@@ -1,0 +1,49 @@
+{
+  "exercise_id": "a2_flatmate_call",
+  "title": "Call with a Flatmate",
+  "level": "A2",
+  "cover_emoji": "🏠",
+  "situation": "Your flatmate calls because something in the apartment is not working.",
+  "focus": "problem description, scheduling, and cause-effect",
+  "estimated_minutes": 7,
+  "recommended_order": 110,
+  "related_pack_ids": ["home_tasks", "problems", "making_plans"],
+  "tips": [
+    "Listen for the problem first, then the plan.",
+    "A2 conversations often explain reason plus consequence.",
+    "Catch the action they decide on at the end."
+  ],
+  "lines": [
+    {"speaker": "Mitbewohner", "de": "Hi, ich rufe an, weil die Waschmaschine wieder nicht funktioniert.", "en": "Hi, I'm calling because the washing machine is not working again."},
+    {"speaker": "Du", "de": "Schon wieder? Was ist denn passiert?", "en": "Again? What happened?"},
+    {"speaker": "Mitbewohner", "de": "Sie startet, aber nach zwei Minuten stoppt sie einfach.", "en": "It starts, but after two minutes it simply stops."},
+    {"speaker": "Du", "de": "Okay, dann schreibe ich morgen dem Vermieter.", "en": "Okay, then I will write to the landlord tomorrow."},
+    {"speaker": "Mitbewohner", "de": "Gut. Bis dahin wasche ich die Sachen bei meiner Schwester.", "en": "Good. Until then I'll wash the things at my sister's place."}
+  ],
+  "questions": [
+    {
+      "question_de": "Warum ruft der Mitbewohner an?",
+      "question_en": "Why is the flatmate calling?",
+      "hint": "The reason appears right after 'weil'.",
+      "answer_de": "Er ruft an, weil die Waschmaschine nicht funktioniert.",
+      "answer_en": "He is calling because the washing machine is not working.",
+      "explanation": "The key problem is given immediately in a weil-clause."
+    },
+    {
+      "question_de": "Was macht die Waschmaschine genau?",
+      "question_en": "What exactly does the washing machine do?",
+      "hint": "Listen to the contrast after 'aber'.",
+      "answer_de": "Sie startet, aber nach zwei Minuten stoppt sie.",
+      "answer_en": "It starts, but after two minutes it stops.",
+      "explanation": "This is a classic A2 detail question: not only the topic, but the exact malfunction."
+    },
+    {
+      "question_de": "Welche Lösung planen die beiden?",
+      "question_en": "What solution are the two planning?",
+      "hint": "The plan comes in the last two lines.",
+      "answer_de": "Du schreibst dem Vermieter, und der Mitbewohner wäscht bis dahin bei seiner Schwester.",
+      "answer_en": "You write to the landlord, and the flatmate does laundry at his sister's place until then.",
+      "explanation": "The final part of the conversation shifts from problem to temporary solution."
+    }
+  ]
+}

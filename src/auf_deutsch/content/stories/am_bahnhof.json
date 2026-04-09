@@ -1,0 +1,70 @@
+{
+  "story_id": "am_bahnhof",
+  "title_de": "Am Bahnhof",
+  "title_en": "At the Station",
+  "level": "A1",
+  "pack_ids": ["transport", "numbers_time"],
+  "situation": "Anna is in Frankfurt for the first time and needs to navigate the main station.",
+  "cover_emoji": "🚆",
+  "read_time_minutes": 3,
+  "paragraphs": [
+    {
+      "de": "Es ist Viertel nach neun. Anna kommt aus England und ist zum ersten Mal in Frankfurt. Sie steht am Hauptbahnhof und schaut auf ihren Plan. Sie möchte in die Stadtmitte — aber wie kommt sie dahin?",
+      "en": "It's quarter past nine. Anna is from England and is in Frankfurt for the first time. She stands at the main station and looks at her map. She wants to get to the city centre — but how does she get there?",
+      "highlighted_phrases": [
+        {"phrase_id": "numbers_time_003", "de": "Viertel nach neun"},
+        {"phrase_id": "transport_006", "de": "wie kommt sie dahin"}
+      ]
+    },
+    {
+      "de": "Sie geht zum Fahrkartenschalter. 'Eine Fahrkarte nach Frankfurt Mitte, bitte', sagt sie. Der Mann fragt: 'Hin und zurück oder einfach?' Anna denkt kurz nach. 'Einfach, bitte', antwortet sie ruhig.",
+      "en": "She goes to the ticket counter. 'One ticket to Frankfurt Mitte, please,' she says. The man asks: 'Return or single?' Anna thinks briefly. 'Single, please,' she replies calmly.",
+      "highlighted_phrases": [
+        {"phrase_id": "transport_001", "de": "Eine Fahrkarte nach Frankfurt Mitte, bitte"},
+        {"phrase_id": "transport_002", "de": "Hin und zurück oder einfach?"}
+      ]
+    },
+    {
+      "de": "Dann fragt Anna: 'Wann fährt der nächste Zug nach Mitte?' 'In zehn Minuten, von Gleis vier', sagt der Mann. Anna schaut auf die Uhr — es ist halb zehn. Sie muss sich beeilen!",
+      "en": "Then Anna asks: 'When does the next train to Mitte leave?' 'In ten minutes, from platform four,' says the man. Anna looks at the clock — it's half past nine. She must hurry!",
+      "highlighted_phrases": [
+        {"phrase_id": "transport_003", "de": "Wann fährt der nächste Zug"},
+        {"phrase_id": "numbers_time_002", "de": "halb zehn"}
+      ]
+    },
+    {
+      "de": "Anna sucht Gleis vier. Sie fragt eine Frau: 'Entschuldigung, von welchem Gleis fährt der Zug?' Die Frau zeigt nach rechts: 'Von Gleis vier — dort drüben.' Anna findet den Zug und steigt ein. Geschafft!",
+      "en": "Anna looks for platform four. She asks a woman: 'Excuse me, which platform does the train leave from?' The woman points to the right: 'From platform four — over there.' Anna finds the train and gets on. She made it!",
+      "highlighted_phrases": [
+        {"phrase_id": "greetings_015", "de": "Entschuldigung"},
+        {"phrase_id": "transport_004", "de": "von welchem Gleis fährt der Zug"}
+      ]
+    }
+  ],
+  "vocab_spotlight": [
+    {"de": "der Hauptbahnhof (Hbf)", "en": "main train station", "note": "Haupt = main/principal. Every German city's main station is the Hbf."},
+    {"de": "die Stadtmitte", "en": "city centre", "note": "Stadt (city) + Mitte (middle/centre). Also: Innenstadt, Zentrum."},
+    {"de": "einsteigen", "en": "to get on (transport)", "note": "Separable verb: Ich steige ein. Opposite: aussteigen = to get off."},
+    {"de": "sich beeilen", "en": "to hurry", "note": "Reflexive: Ich beeile mich! = I must hurry! Very useful when running late."}
+  ],
+  "comprehension_questions": [
+    {
+      "question_de": "Wohin möchte Anna fahren?",
+      "question_en": "Where does Anna want to go?",
+      "answer_de": "Sie möchte in die Stadtmitte fahren.",
+      "answer_en": "She wants to go to the city centre."
+    },
+    {
+      "question_de": "Kauft Anna eine Hin-und-zurück-Fahrkarte?",
+      "question_en": "Does Anna buy a return ticket?",
+      "answer_de": "Nein, sie kauft eine einfache Fahrkarte.",
+      "answer_en": "No, she buys a single ticket."
+    },
+    {
+      "question_de": "Von welchem Gleis fährt der Zug?",
+      "question_en": "From which platform does the train leave?",
+      "answer_de": "Von Gleis vier.",
+      "answer_en": "From platform four."
+    }
+  ]
+}

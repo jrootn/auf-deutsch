@@ -1,0 +1,244 @@
+{
+  "pack_id": "numbers_basics",
+  "pack_name": "Numbers 1-100",
+  "level": "A1",
+  "situation": "Reading, hearing, and saying German numbers from 1 to 100",
+  "cover_emoji": "🔢",
+  "phrases": [
+    {
+      "id": "numbers_basics_001",
+      "de": "null",
+      "en": "zero",
+      "literal": "zero",
+      "usage": "Essential for phone numbers, room numbers, and dates.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Die Nummer beginnt mit null.", "en": "The number starts with zero."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_002", "numbers_basics_010"],
+      "grammar_note": "German says the digit names clearly in phone numbers: null, eins, zwei, drei...",
+      "tags": ["numbers", "basic"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_002",
+      "de": "eins",
+      "en": "one",
+      "literal": "one",
+      "usage": "The number one. In compounds you often hear 'ein': einundzwanzig.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich habe ein Kind.", "en": "I have one child."}
+      ],
+      "variations": [
+        {"de": "ein", "en": "one / a (used in compounds and before nouns)"}
+      ],
+      "related_ids": ["numbers_basics_009"],
+      "grammar_note": "Standalone number: eins. Before nouns or inside bigger numbers, often ein: einundzwanzig.",
+      "tags": ["numbers", "basic"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_003",
+      "de": "fünf",
+      "en": "five",
+      "literal": "five",
+      "usage": "Useful in prices, times, and quantities.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich brauche fünf Euro.", "en": "I need five euros."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_010"],
+      "grammar_note": "The umlaut in fünf is important when spelling or typing.",
+      "tags": ["numbers", "quantity"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_004",
+      "de": "zehn",
+      "en": "ten",
+      "literal": "ten",
+      "usage": "Base number for many patterns: zehn, zwanzig, dreißig.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Der Kurs beginnt um zehn Uhr.", "en": "The course begins at ten o'clock."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_007", "numbers_basics_010"],
+      "grammar_note": "zehn is the base for 13-19: dreizehn, vierzehn, fünfzehn...",
+      "tags": ["numbers", "time"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_005",
+      "de": "elf",
+      "en": "eleven",
+      "literal": "eleven",
+      "usage": "One of the irregular early numbers you should just memorize.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Mein Termin ist am elften Mai.", "en": "My appointment is on the eleventh of May."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_006"],
+      "grammar_note": "11 and 12 are irregular: elf, zwölf.",
+      "tags": ["numbers", "basic"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_006",
+      "de": "zwölf",
+      "en": "twelve",
+      "literal": "twelve",
+      "usage": "Useful for months, dates, and 12-hour clock references.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Es sind zwölf Monate im Jahr.", "en": "There are twelve months in a year."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_005"],
+      "grammar_note": "zwölf keeps its umlaut in compounds like zwölfte.",
+      "tags": ["numbers", "calendar"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_007",
+      "de": "zwanzig",
+      "en": "twenty",
+      "literal": "twenty",
+      "usage": "Key tens word for building bigger numbers.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Der Bus kommt in zwanzig Minuten.", "en": "The bus comes in twenty minutes."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_009", "numbers_basics_010"],
+      "grammar_note": "German tens: zwanzig, dreißig, vierzig, fünfzig...",
+      "tags": ["numbers", "tens"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_008",
+      "de": "dreißig",
+      "en": "thirty",
+      "literal": "thirty",
+      "usage": "Another key tens number for hearing times and ages.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich bin dreißig Jahre alt.", "en": "I am thirty years old."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_007"],
+      "grammar_note": "dreißig is written with ß, not ss.",
+      "tags": ["numbers", "age"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_009",
+      "de": "einundzwanzig",
+      "en": "twenty-one",
+      "literal": "one-and-twenty",
+      "usage": "Model number for the 21-99 pattern.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Ich wohne in der einundzwanzigsten Straße.", "en": "I live on 21st Street."}
+      ],
+      "variations": [
+        {"de": "siebenundvierzig", "en": "forty-seven"},
+        {"de": "achtundfünfzig", "en": "fifty-eight"}
+      ],
+      "related_ids": ["numbers_basics_002", "numbers_basics_007"],
+      "grammar_note": "From 21 to 99, German says the ones first: ein-und-zwanzig, drei-und-vierzig.",
+      "tags": ["numbers", "pattern"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_010",
+      "de": "hundert",
+      "en": "one hundred",
+      "literal": "hundred",
+      "usage": "Useful for addresses, prices, and larger numbers.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das kostet hundert Euro.", "en": "That costs one hundred euros."}
+      ],
+      "variations": [
+        {"de": "einhundert", "en": "one hundred"}
+      ],
+      "related_ids": ["numbers_basics_007", "numbers_basics_009"],
+      "grammar_note": "German can say hundert or einhundert. Both are correct.",
+      "tags": ["numbers", "large numbers"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_011",
+      "de": "eins Komma fünf",
+      "en": "one point five",
+      "literal": "one comma five",
+      "usage": "German uses 'Komma' when saying decimals out loud.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Das sind eins Komma fünf Liter.", "en": "That is one point five litres."}
+      ],
+      "variations": [
+        {"de": "drei Komma sieben", "en": "three point seven"}
+      ],
+      "related_ids": ["numbers_basics_012", "math_basics_006"],
+      "grammar_note": "Decimals are spoken with 'Komma' in German: 2.3 = zwei Komma drei.",
+      "tags": ["numbers", "decimals"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_012",
+      "de": "drei Komma sieben",
+      "en": "three point seven",
+      "literal": "three comma seven",
+      "usage": "Useful for measurements, ratings, and quantities with decimals.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Die Strecke ist drei Komma sieben Kilometer lang.", "en": "The route is three point seven kilometres long."}
+      ],
+      "variations": [],
+      "related_ids": ["numbers_basics_011", "math_basics_006"],
+      "grammar_note": "Each digit after the decimal is said separately: drei Komma sieben, zwei Komma null.",
+      "tags": ["numbers", "decimals"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_013",
+      "de": "fünfzig Prozent",
+      "en": "fifty percent",
+      "literal": "fifty percent",
+      "usage": "Important for discounts, batteries, grades, and statistics.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Heute gibt es fünfzig Prozent Rabatt.", "en": "Today there is a fifty percent discount."}
+      ],
+      "variations": [
+        {"de": "hundert Prozent", "en": "one hundred percent"}
+      ],
+      "related_ids": ["math_basics_008", "shopping_005"],
+      "grammar_note": "'Prozent' does not change in the plural after numbers: zehn Prozent, fünfzig Prozent.",
+      "tags": ["numbers", "percentages"],
+      "level": "A1"
+    },
+    {
+      "id": "numbers_basics_014",
+      "de": "Nummern liest man Ziffer für Ziffer.",
+      "en": "You read numbers digit by digit.",
+      "literal": "Numbers reads one digit for digit.",
+      "usage": "Helpful rule for phone numbers, codes, and room numbers.",
+      "register": "neutral",
+      "examples": [
+        {"de": "Telefonnummern liest man in Deutschland oft Ziffer für Ziffer.", "en": "In Germany phone numbers are often read digit by digit."}
+      ],
+      "variations": [],
+      "related_ids": ["alphabet_spelling_009", "alphabet_spelling_011"],
+      "grammar_note": "'Ziffer für Ziffer' means one digit at a time, which is common for codes and phone numbers.",
+      "tags": ["numbers", "phone", "practical"],
+      "level": "A1"
+    }
+  ]
+}
